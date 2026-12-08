@@ -1,0 +1,17 @@
+---
+title: "Student Work"
+listing: 
+- id: blog
+  contents: "student_work/blog_posts/*.qmd"
+  type: grid
+---
+
+Too often, class projects feel like contrived exercises that never see the light of day. Sharing high quality student work with the world values students' efforts and helps current students learn from past students.
+
+Below are examples of policy briefs on environmental health challenges developed by students in ENVS 3035.
+
+| Semester | Title | Authors |
+|-------------------|-----------------------------------------------------------------------|-----------------------------------------|
+| Spring 2026 | [Reducing Health Risks from Agricultural Pesticide Drift](student_work/policy_briefs/2026_pesticide_drift.pdf) | Ben Scherr, Matt McCarthy, Jack Walsh |
+| Spring 2026 | [Addressing Health Challenges from Urban Heat Island Effects in New Orleans](student_work/policy_briefs/2026_urban_heat_islands.pdf) | Ashley Briggs, Emma Thomure, Max Trujillo-Acevedo |
+| Spring 2026 | [Wildfire Risk in California](student_work/policy_briefs/2026_california_wildfires.pdf) | Aziz Alghatani, Joaquin Almeida, Lily Grill, Sommer Vermeil |

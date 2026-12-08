@@ -1,0 +1,36 @@
+---
+title: "Environmental Health in the News"
+format: html
+---
+Below is a running list of recent news articles showing examples of how and where environmental health issues show up in national dialogue, policy and politics, regulation, recent research, decision making, and more. 
+
+# Buildings & Health {#sec-building-health}
+
+# Nature Contact {#sec-nature}
+- [2026 - The surprising science-backed reason being in nature makes you feel good - Washington Post](https://wapo.st/4BpwBEH)
+- [2018 - Veteran discovers the healing power of fly fishing and passes it along to others - CBS](https://www.cbsnews.com/news/a-more-perfect-union-veteran-discovers-the-healing-power-of-fly-fishing/)
+
+# Pesticides {#sec-pesticides}
+
+- [2026 - New research finds 485 chemicals in US pesticide products linked to breast cancer - Guardian](https://www.theguardian.com/us-news/2026/sep/26/breast-cancer-us-pesticide-products)
+- [2026 - A Trump Order Protected a Weedkiller. And Also a Weapon of War - NYT](https://www.nytimes.com/2026/03/08/climate/bayer-white-phosphate-glyphosate-roundup-trump-executive-order-munition.html?unlocked_article_code=1.WVE.s4ch.dJUAHWm-KVW7&smid=url-share)
+- [2025 - Produce Without Pesticides - Consumer Reports](https://www.consumerreports.org/health/food-contaminants/produce-without-pesticides-a5260230325/)
+
+# Air Pollution
+
+- [2026 - Audit blasts pollution regulators - Denver Post](https://enewspaper.denverpost.com/shortcode/THE378/edition/321a08b6-ac73-4a42-b409-643a8c2dcdf7?page=7e20d9a1-4a88-4374-b711-247b2f3b073a&)
+- [2026 - How Trump Gave the Worst Polluters a Free Pass - NYT](https://www.nytimes.com/2026/10/24/climate/trump-epa-chemical-air-pollution.html)
+
+# Water Quality
+
+# Climate & Health
+
+- [2026 - Bigger and more-frequent wildfires threaten water supplies across the US - Associated Press](https://apnews.com/article/wildfires-drinking-water-contamination-7b99f1b2657c4b9d6ac3d6e07dcf8cbc)
+
+# Energy Policy
+
+- [2026 - Trump says he’s ending restrictions on climate-warming methane from oil drilling - Associated Press](https://apnews.com/article/trump-methane-oil-climate-change-257f28c07cda5146a40dbf7a2c8ba790)
+
+# Urban Planning
+
+# Environmental Justice

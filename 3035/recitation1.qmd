@@ -1,0 +1,67 @@
+---
+title: "Week 1"
+format: html
+---
+
+# Getting Started in R
+
+In this course, we will use the coding language **R** to explore the data you and your classmates generate during the Environmental Health Diary Study assignment. In the process, you will learn a practical skill for managing, analyzing and visualizing large data sets.
+
+There are three main steps to getting started with **R:**
+
+1.  **Install R.**
+
+2.  **Install RStudio.**
+
+3.  **Install R packages.**
+
+# Install R
+
+Before you can start using **R** for data analysis, first the programming language itself needs to be installed on your computer. To do so, go to [`https://www.r-project.org`](https://www.r-project.org), or click the direct install link below based on your operating system:
+
+| Operating System | Installer Link | R Version |
+|----|----|----|
+| Windows | [`https://cran.r-project.org/bin/windows/base/R-4.6.2-win.exe`](https://cran.r-project.org/bin/windows/base/R-4.6.2-win.exe) | 4.6.2 |
+| MacOS | [`https://cran.r-project.org/bin/macosx/sonoma-arm64/base/R-4.6.2-arm64.pkg`](https://cran.r-project.org/bin/macosx/sonoma-arm64/base/R-4.6.2-arm64.pkg) | 4.6.2 |
+
+# Install RStudio
+
+Once **R** itself is installed, you also need to install another piece of software that serves as the user interface to interact with **R**. This is also called an Integrated Development Environment or IDE. The most common IDE for working in **R** is RStudio. To install RStudio, go to [`https://docs.posit.co/ide/user/download.html`](https://docs.posit.co/ide/user/download.html) or click the direct install link below based on your operating system:
+
+| Operating System | Installer Link | RStudio Version |
+|----|----|----|
+| Windows | [`https://download1.rstudio.org/electron/windows/RStudio-2026.11.1-204.exe`](https://download1.rstudio.org/electron/windows/RStudio-2026.11.1-204.exe) | 2026.11.1 |
+| MacOS | [`https://download1.rstudio.org/electron/macos/RStudio-2026.11.1-204.dmg`](https://download1.rstudio.org/electron/macos/RStudio-2026.11.1-204.dmg) | 2026.11.1 |
+
+# Install R Packages
+
+Once you've installed **R** and RStudio, it is time to install some **R** packages. One of the most powerful aspects of **R** is that it is a completely open-source language, meaning that contributors from all across the world can add to the software and develop new packages for specific data manipulation, visualization, or analysis functions.
+
+The most commonly used packages have been bundled together into a collection of packages called the `tidyverse`. The `tidyverse` includes several important packages that we will use for analyzing data in this class including `dplyr` for data transformatio and `ggplot2` for data visualization. But for now, all you need to do is install `tidyverse`.
+
+First, open RStudio. The `tidyverse` package can be installed using the IDE by clicking "Tools" and then "Install Packages" in the toolbar and search for "tidyverse." Or, it can be installed by typing the following into the console:
+
+``` r
+install.packages("tidyverse")
+```
+
+Once `tidyverse` is installed, the functions within the package need to be loaded to be used in the current working session. To load the `tidyverse` functions type the following into console:
+
+``` r
+library(tidyverse)
+```
+
+When you load the `tidyverse` package, you will see an output in the console like this, showing the different packages that come with it.
+
+``` r
+── Attaching core tidyverse packages ────────────────────────────────── tidyverse 2.0.0 ──
+✔ dplyr     1.1.4     ✔ readr     2.2.0
+✔ forcats   1.0.0     ✔ stringr   1.5.1
+✔ ggplot2   4.0.2     ✔ tibble    3.2.1
+✔ lubridate 1.9.4     ✔ tidyr     1.3.1
+✔ purrr     1.0.4  
+```
+
+# Visualize Some Data
+
+Now that **R** and RStudio are installed, let's try visualizing some data right away. You might think that you need to

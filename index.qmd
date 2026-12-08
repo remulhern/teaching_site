@@ -1,0 +1,20 @@
+---
+title: "Welcome"
+---
+
+::: {style="float: left; margin-right: 15px; margin-bottom: 10px;"}
+![](images/rm_hex_logo.png){fig-align="left" width="140"}
+:::
+
+Welcome. You've landed on my teaching site. Here you will find syllabi and other materials for classes I teach in Environmental Studies at the University of Colorado Boulder. If you are a current student, please bookmark this site to reference during the semester as course information may change.
+
+If you're looking for info related to my research instead, you can learn more my group's work and follow our updates at [`www.equalwaterlab.com`](https://www.equalwaterlab.com/).
+
+
+# Contact info
+
+**Email me:** [`riley.mulhern@colorado.edu`](mailto:riley.mulhern@colorado.edu)
+
+**Come find me:** 4001 Discovery Drive, Boulder, CO |  Sustainability, Energy, and Environment Community building (SEEC) | S237A
+
+**Set up a meeting with me:** [`zcal.co/rmulherncu`](https://zcal.co/rmulherncu)

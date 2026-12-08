@@ -1,0 +1,29 @@
+---
+title: "BPA in Water: Should You Be Concerned?"
+author: "Peter Bernot"
+date: "March 5, 2025"
+---
+
+![Source: https://www.greenmatters.com/p/bpa-free](images/clipboard-1474615703.png)
+
+Walking down the isle of my local supermarket, I pass thousands of products wrapped in plastic. I have been trying to be more aware of my plastic consumption, as I know with microplastic research that it is not the best option for me or the planet. When I eventually reach the canned vegetables, I am happy to buy them because I think they are safer and plastic free. When I pick up a can of black beans, I notice a “BPA Free” tag in the right corner; “What is BPA?” I think, unaware of the major risks that lie in canned products and the world of BPA chemicals.
+
+Bisphenol A or BPA is a popular, massively produced chemical used in a wide range of products to produce polycarbonate plastics (Vandenberg et al., 2007). With six billion pounds produced each year, there is no shortage of this chemical (Vandenberg et al., 2007). Some of the goods that use polycarbonate plastics and epoxy resins that BPA can be found in include: linings of cans, toys, medical equipment, and water bottles (Vandenberg et al., 2007). It is also a widely used chemical to produce plastic food containers that have direct contact with food (Konieczna et al., 2015). This can create concern for the endocrine-disrupting properties of BPA. Endocrine-disrupting chemicals impact hormones in the body that can lead to infertility in men and women, early onset of puberty, and sometimes cancer (Konieczna et al., 2015). Thermal paper, such as receipts after shopping, is also the other major way BPA can transport itself inside the human body. Touching this thermal paper and then either your mouth or food with unwashed hands is a way to transport the chemical into your system (Konieczna et al., 2015).
+
+Because BPA is such a widespread chemical, there are not definitive groups that are more susceptible than others. However, mothers and children should be wary of their product use with BPA, as they are vulnerable groups for endocrine-disrupting chemicals. Also, cashiers at store who handle receipts daily are more likely to have higher BPA concentrations in their system (Konieczna et al., 2015).
+
+**What About BPA in Our Water?**
+
+Should we be concerned with BPA in our drinking water? BPA is currently on the fifth iteration of the Contaminant Candidate List put out by the United States Environmental Protection Agency as a possible contaminant to be monitored in our waterways. It is currently not being monitored by the EPA but could be in the future if the evidence presents itself as a major concern. With the known health effects, I would hope that some water mandates would be put in place to protect citizens.
+
+I wanted to know what professionals thought about BPA and if they had concerns with it being in our waterways. I reached out to Peder Sandhei, a “Safe Product Chemistry Coordinator” and pollution expert at the Minnesota Pollution Control Agency to ask about my BPA concerns. Peder told me his primary concern with BPA is serving as an endocrine disruptor, “mimicking the way hormones function the way in the body.” However, Peder did not think there was a major concern for BPA in our waterways, as almost all BPA contact comes through plastic packaging and other plastic-based products. Peder did point out that although BPA is not a major concern in our waterways, many “BPA Free” products are being replaced with BPS, an almost identical chemical that can cause the same effects. I think it is important to add to Peder’s thoughts that much of this plastic waste can leach into our waterways, especially around landfills, which gives me concerns.
+
+I was also able to talk to Jianlong Wang, a scientist at the Lab of Environmental Technology at Tsinghua University in Beijing, China. Jianlong had a different point of view when it came to BPA in our waterways. He mentioned that although our primary contact with these chemicals is through plastic products, the production and discharge from industrial settings can move these chemicals into our waterways. Jianlang gave me many notes about why BPA is a concern in our waterways including a known widespread presence in surface water and the known detrimental health properties of the chemical. He also mentioned that modern water treatment procedures often fail to remove all the BPA out of water.
+
+It is important to take a precautionary approach for these known hormone-disrupting effects. Even though the levels could be low in water in some areas, it is better to be safe. As discussed by both professionals, it would be beneficial to stop BPA from getting into people’s bodies through all potential manners. The best step however is reducing the production of them in the first place. To show concern for BPA, you can contact your local representative and avoid products with BPA, often tagged with a “BPA Free” label. Next time when you are shopping, if it is not needed, say “No thanks!” to the receipt after checking out.
+
+**References:**
+
+Konieczna, A., Rutkowska, A., & Rachoń, D. (2015). Health risk of exposure to Bisphenol A (BPA). *Roczniki Panstwowego Zakladu Higieny*, *66*(1), 5–11.
+
+Vandenberg, L. N., Hauser, R., Marcus, M., Olea, N., & Welshons, W. V. (2007). Human exposure to bisphenol A (BPA). *Reproductive Toxicology*, *24*(2), 139–177. https://doi.org/10.1016/j.reprotox.2007.07.010

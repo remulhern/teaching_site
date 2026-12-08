@@ -1,0 +1,26 @@
+---
+title: "Student Work"
+listing: 
+- id: blog
+  contents: "4809/blog_posts/*.qmd"
+  type: grid
+---
+
+Too often, class projects feel like contrived exercises that never see the light of day. Sharing high quality student work with the world values students’ efforts and helps current students learn from past students.
+
+## Blog Posts
+
+Below are examples of blog posts on water quality issues written by students in ENVS 4809. The goal of this assignment is to practice writing for a popular audience to become effective translators and communicators of scientific research.
+
+::: {#blog}
+:::
+
+## Water Safety Plans
+
+Below are examples of water safety plans on students' hometown water systems.
+
+| Semester    | Title | Author |
+|-------------|-------|--------|
+| Spring 2026 |       |        |
+| Spring 2026 |       |        |
+| Spring 2026 |       |        |
