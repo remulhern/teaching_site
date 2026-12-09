@@ -6,7 +6,7 @@ project:
     
 website:
   navbar:
-    logo: images/rm_hex_logo.png
+    logo: images/hex_logo.png
     search: true
 
     
@@ -47,12 +47,13 @@ website:
       contents:
         - 4809/syllabus.qmd
         - 4809/schedule.qmd
-        - 4809/student_work.qmd
+        - 4809/student_work.qmd 
         # navigation items
         
   page-footer: 
-    left: "Copyright 2026, Riley Mulhern" 
-  
+    left: "Copyright © 2026 Riley Mulhern"
+    right: "Built with ☕, late nights, and [Quarto](https://quarto.org/)"
+    
   google-analytics: "G-ZMYSDL4HQ8"
 
 
@@ -69,7 +70,11 @@ format:
     fontsize: 1.1em
     linestretch: 1.6
 
-editor: visual
+editor:
+  mode: source
+  markdown:
+    canonical: false
+    wrap: none
 
 
 

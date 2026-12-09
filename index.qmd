@@ -3,7 +3,7 @@ title: "Welcome"
 ---
 
 ::: {style="float: left; margin-right: 15px; margin-bottom: 10px;"}
-![](images/rm_hex_logo.png){fig-align="left" width="140"}
+![](images/hex_logo.png){fig-align="left" width="140"}
 :::
 
 Welcome. You've landed on my teaching site. Here you will find syllabi and other materials for classes I teach in Environmental Studies at the University of Colorado Boulder. If you are a current student, please bookmark this site to reference during the semester as course information may change.

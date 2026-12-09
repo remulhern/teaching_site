@@ -1,1 +1,7 @@
 /* css styles */
+
+/* Highlight table rows on hover */
+
+.quarto-document-content table tbody tr:hover > * {
+  background-color: rgba(128, 128, 128, 0.12);
+}

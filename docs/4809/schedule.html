@@ -2,17 +2,23 @@
 <html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
 
 <meta charset="utf-8">
-<meta name="generator" content="quarto-1.8.26">
+<meta name="generator" content="quarto-1.11.9">
 
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
 
 <title>Schedule</title>
 <style>
-code{white-space: pre-wrap;}
+/* Default styles provided by pandoc.
+** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
+*/
 span.smallcaps{font-variant: small-caps;}
-div.columns{display: flex; gap: min(4vw, 1.5em);}
-div.column{flex: auto; overflow-x: auto;}
+div.columns{display: flex; gap: 1.5em;}
+div.column{flex: auto;}
+@media screen {
+div.columns{gap: min(4vw, 1.5em);}
+div.column{overflow-x: auto;}
+}
 div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
 ul.task-list{list-style: none;}
 ul.task-list li input[type="checkbox"] {
@@ -32,19 +38,19 @@ ul.task-list li input[type="checkbox"] {
 <meta name="quarto:offset" content="../">
 <script src="../site_libs/quarto-html/quarto.js" type="module"></script>
 <script src="../site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
-<script src="../site_libs/quarto-html/axe/axe-check.js" type="module"></script>
+<script src="../site_libs/quarto-html/scrollable-regions/scrollable-regions.js" type="module"></script>
 <script src="../site_libs/quarto-html/popper.min.js"></script>
 <script src="../site_libs/quarto-html/tippy.umd.min.js"></script>
 <script src="../site_libs/quarto-html/anchor.min.js"></script>
 <link href="../site_libs/quarto-html/tippy.css" rel="stylesheet">
-<link href="../site_libs/quarto-html/quarto-syntax-highlighting-587c61ba64f3a5504c4d52d930310e48.css" rel="stylesheet" class="quarto-color-scheme" id="quarto-text-highlighting-styles">
-<link href="../site_libs/quarto-html/quarto-syntax-highlighting-dark-b758ccaa5987ceb1b75504551e579abf.css" rel="stylesheet" class="quarto-color-scheme quarto-color-alternate" id="quarto-text-highlighting-styles">
-<link href="../site_libs/quarto-html/quarto-syntax-highlighting-587c61ba64f3a5504c4d52d930310e48.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
+<link href="../site_libs/quarto-html/quarto-syntax-highlighting-63b5708e65d6cd79cd7618c58d0c21e7.css" rel="stylesheet" class="quarto-color-scheme" id="quarto-text-highlighting-styles">
+<link href="../site_libs/quarto-html/quarto-syntax-highlighting-dark-447e42e69aaa9833c0ba1b986f430b20.css" rel="stylesheet" class="quarto-color-scheme quarto-color-alternate" id="quarto-text-highlighting-styles">
+<link href="../site_libs/quarto-html/quarto-syntax-highlighting-63b5708e65d6cd79cd7618c58d0c21e7.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
 <script src="../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="../site_libs/bootstrap/bootstrap-6f064fc690e3367d4bc6e93430451ba4.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
-<link href="../site_libs/bootstrap/bootstrap-dark-a64503d754303a8d78aca78617ce9461.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
-<link href="../site_libs/bootstrap/bootstrap-6f064fc690e3367d4bc6e93430451ba4.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-f6a64a010e7a4900c109fd4d35f51174.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-dark-a38a32aa707f81b93ad9c0b0ad2701e9.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
+<link href="../site_libs/bootstrap/bootstrap-f6a64a010e7a4900c109fd4d35f51174.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": false,
@@ -86,7 +92,7 @@ gtag('config', 'G-ZMYSDL4HQ8', { 'anonymize_ip': true});
 <link rel="stylesheet" href="../styles.css">
 </head>
 
-<body class="nav-sidebar docked nav-fixed quarto-light"><script id="quarto-html-before-body" type="application/javascript">
+<body class="nav-sidebar docked nav-fixed quarto-light"><a id="quarto-skip-link" class="visually-hidden-focusable" href="#quarto-document-content">Skip to main content</a><script id="quarto-html-before-body" type="application/javascript">
     const toggleBodyColorMode = (bsSheetEl) => {
       const mode = bsSheetEl.getAttribute("data-mode");
       const bodyEl = window.document.querySelector("body");
@@ -109,6 +115,7 @@ gtag('config', 'G-ZMYSDL4HQ8', { 'anonymize_ip': true});
       for (let i=0; i < toggles.length; i++) {
         const toggle = toggles[i];
         if (toggle) {
+          toggle.setAttribute("aria-checked", alternate ? "true" : "false");
           if (alternate) {
             toggle.classList.add("alternate");
           } else {
@@ -138,13 +145,19 @@ gtag('config', 'G-ZMYSDL4HQ8', { 'anonymize_ip': true});
       manageTransitions('#quarto-margin-sidebar .nav-link', true);
       // Switch the toggles
       setColorSchemeToggle(alternate)
-      // Hack to workaround the fact that safari doesn't
-      // properly recolor the scrollbar when toggling (#1455)
+    }
+    // Hack to workaround the fact that safari doesn't
+    // properly recolor the scrollbar when toggling (#1455).
+    // Not run on load: stylesheets are set before first paint there, and
+    // scrolling would undo the scroll to a URL fragment (#14973).
+    // The one pixel nudge keeps the reader where they were.
+    const refreshSafariScrollbar = () => {
       if (navigator.userAgent.indexOf('Safari') > 0 && navigator.userAgent.indexOf('Chrome') == -1) {
         manageTransitions("body", false);
-        window.scrollTo(0, 1);
+        const scrollY = window.scrollY;
+        window.scrollTo(0, scrollY > 0 ? scrollY - 1 : 1);
         setTimeout(() => {
-          window.scrollTo(0, 0);
+          window.scrollTo(0, scrollY);
           manageTransitions("body", true);
         }, 40);
       }
@@ -238,6 +251,7 @@ gtag('config', 'G-ZMYSDL4HQ8', { 'anonymize_ip': true});
       // Read the current dark / light value
       let toAlternate = !hasAlternateSentinel();
       toggleColorMode(toAlternate);
+      refreshSafariScrollbar();
       setStyleSentinel(toAlternate);
       toggleGiscusIfUsed(toAlternate, darkModeDefault);
       window.dispatchEvent(new Event('resize'));
@@ -252,16 +266,15 @@ gtag('config', 'G-ZMYSDL4HQ8', { 'anonymize_ip': true});
 
 <div id="quarto-search-results"></div>
   <header id="quarto-header" class="headroom fixed-top">
-    <nav class="navbar navbar-expand-lg " data-bs-theme="dark">
+    <nav class="navbar navbar-expand-lg " data-bs-theme="dark" aria-label="Site">
       <div class="navbar-container container-fluid">
       <div class="navbar-brand-container mx-auto">
     <a href="../index.html" class="navbar-brand navbar-brand-logo">
-    <img src="../images/rm_hex_logo.png" alt="" class="navbar-logo light-content">
-    <img src="../images/rm_hex_logo.png" alt="" class="navbar-logo dark-content">
+    <img src="../images/hex_logo.png" alt="" class="navbar-logo light-content">
+    <img src="../images/hex_logo.png" alt="" class="navbar-logo dark-content">
     </a>
   </div>
-            <div id="quarto-search" class="" title="Search"></div>
-          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse" aria-controls="navbarCollapse" role="menu" aria-expanded="false" aria-label="Toggle navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse" aria-controls="navbarCollapse" aria-expanded="false" aria-label="Toggle navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
   <span class="navbar-toggler-icon"></span>
 </button>
           <div class="collapse navbar-collapse" id="navbarCollapse">
@@ -283,17 +296,18 @@ gtag('config', 'G-ZMYSDL4HQ8', { 'anonymize_ip': true});
             <div class="quarto-navbar-tools tools-wide">
     <a href="https://github.com/remulhern" title="" class="quarto-navigation-tool px-1" aria-label=""><i class="bi bi-github"></i></a>
     <a href="https://www.equalwaterlab.com/" title="" class="quarto-navigation-tool px-1" aria-label=""><i class="bi bi-substack"></i></a>
-  <a href="" class="quarto-color-scheme-toggle quarto-navigation-tool  px-1" onclick="window.quartoToggleColorScheme(); return false;" title="Toggle dark mode"><i class="bi"></i></a>
+  <button type="button" role="switch" aria-checked="false" class="quarto-color-scheme-toggle quarto-navigation-tool  px-1" onclick="window.quartoToggleColorScheme(); return false;" title="Toggle dark mode" aria-label="Toggle dark mode"><i class="bi"></i></button>
 </div>
+            <div id="quarto-search" class="" title="Search"></div>
       </div> <!-- /container-fluid -->
     </nav>
-  <nav class="quarto-secondary-nav">
+  <nav class="quarto-secondary-nav" aria-label="Toolbar">
     <div class="container-fluid d-flex">
       <button type="button" class="quarto-btn-toggle btn" data-bs-toggle="collapse" role="button" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Toggle sidebar navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
         <i class="bi bi-layout-text-sidebar-reverse"></i>
       </button>
-        <nav class="quarto-page-breadcrumbs" aria-label="breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="../4809/schedule.html">Schedule</a></li></ol></nav>
-        <a class="flex-grow-1" role="navigation" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Toggle sidebar navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">      
+        <nav class="quarto-page-breadcrumbs" aria-label="Breadcrumbs"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="../4809/schedule.html">Schedule</a></li></ol></nav>
+        <a class="flex-grow-1" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">      
         </a>
       <button type="button" class="btn quarto-search-button" aria-label="Search" onclick="window.quartoOpenSearch();">
         <i class="bi bi-search"></i>
@@ -304,7 +318,7 @@ gtag('config', 'G-ZMYSDL4HQ8', { 'anonymize_ip': true});
 <!-- content -->
 <div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article page-navbar">
 <!-- sidebar -->
-  <nav id="quarto-sidebar" class="sidebar collapse collapse-horizontal quarto-sidebar-collapse-item sidebar-navigation docked overflow-auto">
+  <nav id="quarto-sidebar" class="sidebar collapse collapse-horizontal quarto-sidebar-collapse-item sidebar-navigation docked overflow-auto" aria-label="Section">
         <div class="mt-2 flex-shrink-0 align-items-center">
         <div class="sidebar-search">
         <div id="quarto-search" class="" title="Search"></div>
@@ -336,14 +350,13 @@ gtag('config', 'G-ZMYSDL4HQ8', { 'anonymize_ip': true});
 <div id="quarto-sidebar-glass" class="quarto-sidebar-collapse-item" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item"></div>
 <!-- margin-sidebar -->
     <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
-        <nav id="TOC" role="doc-toc" class="toc-active" data-toc-expanded="99">
+        <nav id="TOC" role="doc-toc" aria-labelledby="toc-title" class="toc-active" data-toc-expanded="99">
     <h2 id="toc-title">On this page</h2>
    
   <ul>
   <li><a href="#introduction" id="toc-introduction" class="nav-link active" data-scroll-target="#introduction">Introduction</a>
   <ul class="collapse">
   <li><a href="#week-1" id="toc-week-1" class="nav-link" data-scroll-target="#week-1">Week 1</a></li>
-  </ul></li>
   <li><a href="#part-1-understanding-drinking-water-systems" id="toc-part-1-understanding-drinking-water-systems" class="nav-link" data-scroll-target="#part-1-understanding-drinking-water-systems">Part 1: Understanding Drinking Water Systems</a>
   <ul class="collapse">
   <li><a href="#week-2" id="toc-week-2" class="nav-link" data-scroll-target="#week-2">Week 2</a></li>
@@ -368,17 +381,18 @@ gtag('config', 'G-ZMYSDL4HQ8', { 'anonymize_ip': true});
   <li><a href="#week-15" id="toc-week-15" class="nav-link" data-scroll-target="#week-15">Week 15</a></li>
   <li><a href="#week-16" id="toc-week-16" class="nav-link" data-scroll-target="#week-16">Week 16</a></li>
   </ul></li>
+  </ul></li>
   </ul>
 </nav>
     </div>
 <!-- main -->
-<main class="content" id="quarto-document-content">
+<main class="content" id="quarto-document-content" tabindex="-1">
 
 
 <header id="title-block-header" class="quarto-title-block default">
 <div class="quarto-title">
 <h1 class="title">Schedule</h1>
-<p class="subtitle lead">ENVS 4800 | Water Quality &amp; Health Risks | Spring 2026</p>
+<p class="subtitle lead">ENVS 4809 | Water Quality &amp; Health Risks | Spring 2026</p>
 </div>
 
 
@@ -395,8 +409,8 @@ gtag('config', 'G-ZMYSDL4HQ8', { 'anonymize_ip': true});
 </header>
 
 
-<section id="introduction" class="level2">
-<h2 class="anchored" data-anchor-id="introduction">Introduction</h2>
+<section id="introduction" class="level1">
+<h1>Introduction</h1>
 <section id="week-1" class="level3">
 <h3 class="anchored" data-anchor-id="week-1">Week 1</h3>
 <table class="caption-top table">
@@ -405,34 +419,31 @@ gtag('config', 'G-ZMYSDL4HQ8', { 'anonymize_ip': true});
 <col style="width: 20%">
 <col style="width: 60%">
 </colgroup>
+<thead>
+<tr class="header">
+<th>Date</th>
+<th>Topic</th>
+<th>Readings &amp; Assignments</th>
+</tr>
+</thead>
 <tbody>
 <tr class="odd">
-<td><strong>Date</strong></td>
-<td><strong>Topic</strong></td>
-<td><strong>Readings &amp; Assignments</strong></td>
+<td><p><strong>Monday, January 12</strong></p></td>
+<td><p>Course Intro</p></td>
+<td><p><strong>Read:</strong> Cloud, John. 2009. <a href="https://time.com/archive/6933247/study-doodling-helps-you-pay-attention/">“Study: Doodling Helps You Pay Attention.”</a></p>
+<p><strong>Read:</strong> Morris, Giles. 2009. <a href="https://www.theguardian.com/money/2009/oct/05/avoid-multitasking">“If you only do one thing this week, avoid multitasking.”</a></p></td>
 </tr>
 <tr class="even">
-<td><strong>Monday, January 12</strong></td>
-<td>Course Intro</td>
-<td><ul>
-<li><u><strong>Read</strong></u><strong><em>:</em></strong> Cloud, John. 2009. “Study: Doodling Helps You Pay Attention.” <a href="https://time.com/archive/6933247/study-doodling-helps-you-pay-attention/" class="uri">https://time.com/archive/6933247/study-doodling-helps-you-pay-attention/</a></li>
-<li><u><strong>Read</strong></u><strong><em>:</em></strong> Morris, Giles. 2009. “If you only do one thing this week, avoid multitasking.” <a href="https://www.theguardian.com/money/2009/oct/05/avoid-multitasking" class="uri">https://www.theguardian.com/money/2009/oct/05/avoid-multitasking</a></li>
-</ul></td>
-</tr>
-<tr class="odd">
 <td><strong>Wednesday, January 14</strong></td>
 <td>Intro to Water Safety Planning</td>
-<td><ul>
-<li><p><u><strong>Read</strong></u>:</p>
+<td><strong>Read:</strong>
 <ul>
-<li><p>WHO. “Water safety planning: an overview and guide to success.” In: <em>Water safety plan manual</em>. 2023. <strong>pp.&nbsp;8-12</strong></p></li>
-<li><p>WHO. “Introduction.” In: <em>A Guide to Equitable Water Safety Planning</em>. 2019. <strong>pp.&nbsp;1-7.</strong></p></li>
-</ul></li>
+<li>WHO. “Water safety planning: an overview and guide to success.” In: <em>Water safety plan manual</em>. 2023. <strong>pp.&nbsp;8-12</strong></li>
+<li>WHO. “Introduction.” In: <em>A Guide to Equitable Water Safety Planning</em>. 2019. <strong>pp.&nbsp;1-7.</strong></li>
 </ul></td>
 </tr>
 </tbody>
 </table>
-</section>
 </section>
 <section id="part-1-understanding-drinking-water-systems" class="level2">
 <h2 class="anchored" data-anchor-id="part-1-understanding-drinking-water-systems">Part 1: Understanding Drinking Water Systems</h2>
@@ -448,21 +459,17 @@ gtag('config', 'G-ZMYSDL4HQ8', { 'anonymize_ip': true});
 <tr class="odd">
 <td><strong>Monday, January 19</strong></td>
 <td>No class - Martin Luther King Jr.&nbsp;day</td>
-<td><ul>
-<li>None</li>
-</ul></td>
+<td>None</td>
 </tr>
 <tr class="even">
 <td><strong>Wednesday, January 21</strong></td>
 <td>John Snow and the Origins of Sanitary Engineering</td>
-<td><ul>
-<li><p><u><strong>Watch</strong></u><strong>:</strong></p>
+<td><strong>Watch:</strong>
 <ul>
-<li><p>“The 1850s map that changed how we fight outbreaks.” <a href="https://www.youtube.com/watch?v=VJ86D_DtyWg" class="uri">https://www.youtube.com/watch?v=VJ86D_DtyWg</a></p></li>
-<li><p>“John Snow and the 1854 Broad Street cholera outbreak.” <a href="https://www.youtube.com/watch?v=lNjrAXGRda4" class="uri">https://www.youtube.com/watch?v=lNjrAXGRda4</a></p></li>
-</ul></li>
-<li><p><u><strong>Read:</strong></u> Snow, John. “Dr.&nbsp;Snow’s Report.” 1855. In: <em>Report on the Cholera Outbreak in the Parish of St.&nbsp;James, Westminster, during the Autumn of 1854.</em></p></li>
-</ul></td>
+<li><a href="https://www.youtube.com/watch?v=VJ86D_DtyWg">“The 1850s map that changed how we fight outbreaks.”</a></li>
+<li><a href="https://www.youtube.com/watch?v=lNjrAXGRda4">“John Snow and the 1854 Broad Street cholera outbreak.”</a></li>
+</ul>
+<strong>Read:</strong> Snow, John. “Dr.&nbsp;Snow’s Report.” 1855. In: <em>Report on the Cholera Outbreak in the Parish of St.&nbsp;James, Westminster, during the Autumn of 1854.</em></td>
 </tr>
 </tbody>
 </table>
@@ -479,19 +486,15 @@ gtag('config', 'G-ZMYSDL4HQ8', { 'anonymize_ip': true});
 <tr class="odd">
 <td><strong>Monday, January 26</strong></td>
 <td>Water and Public Health</td>
-<td><ul>
-<li><u><strong>Read</strong></u><strong>:</strong> Cutler and Miller. “The Role of Public Health Improvements in Health Advances: The Twentieth-Century United States.” 2005. <em>Demography.</em></li>
-</ul></td>
+<td><strong>Read:</strong> Cutler and Miller. “The Role of Public Health Improvements in Health Advances: The Twentieth-Century United States.” 2005. <em>Demography.</em></td>
 </tr>
 <tr class="even">
 <td><strong>Wednesday, January 28</strong></td>
 <td>WSP Workday: Equity &amp; Representation in Water Systems</td>
-<td><ul>
-<li><p><u><strong>Read</strong></u>:</p>
+<td><strong>Read:</strong>
 <ul>
-<li><p>WHO. “Module 1: Assembling the WSP team.” In: <em>Water safety plan manual</em>. 2023. <strong>pp.&nbsp;20-28</strong></p></li>
-<li><p>WHO. “Assembling the WSP Team.” In: <em>A Guide to Equitable Water Safety Planning</em>. <strong>pp.&nbsp;8-11.</strong></p></li>
-</ul></li>
+<li>WHO. “Module 1: Assembling the WSP team.” In: <em>Water safety plan manual</em>. 2023. <strong>pp.&nbsp;20-28</strong></li>
+<li>WHO. “Assembling the WSP Team.” In: <em>A Guide to Equitable Water Safety Planning</em>. <strong>pp.&nbsp;8-11.</strong></li>
 </ul></td>
 </tr>
 </tbody>
@@ -509,17 +512,13 @@ gtag('config', 'G-ZMYSDL4HQ8', { 'anonymize_ip': true});
 <tr class="odd">
 <td><strong>Monday, February 2</strong></td>
 <td>U.S. Water &amp; Wastewater Regulations</td>
-<td><ul>
-<li><u><strong>Read:</strong></u> Siegel. “Chapter 3: An Endless Road to Nowhere.” 2019. In: <em>Troubled Water.</em></li>
-</ul></td>
+<td><strong>Read:</strong> Siegel. “Chapter 3: An Endless Road to Nowhere.” 2019. In: <em>Troubled Water.</em></td>
 </tr>
 <tr class="even">
-<td><strong>Wednesday, February 4</strong></td>
-<td>Water System Governance</td>
-<td><ul>
-<li><p><u><strong>Read:</strong></u> McFarlane &amp; Harris. “Small systems, big challenges: review of small drinking water system governance.” 2018. <em>Environmental Reviews.</em></p></li>
-<li><p>WSP Module 1 Draft <u><strong>due</strong></u> Sunday February 8 by midnight</p></li>
-</ul></td>
+<td><p><strong>Wednesday, February 4</strong></p></td>
+<td><p>Water System Governance</p></td>
+<td><p><strong>Read:</strong> McFarlane &amp; Harris. “Small systems, big challenges: review of small drinking water system governance.” 2018. <em>Environmental Reviews.</em></p>
+<p>WSP Module 1 Draft <strong>due</strong> Sunday February 8 by midnight</p></td>
 </tr>
 </tbody>
 </table>
@@ -536,19 +535,15 @@ gtag('config', 'G-ZMYSDL4HQ8', { 'anonymize_ip': true});
 <tr class="odd">
 <td><strong>Monday, February 9</strong></td>
 <td>Benefits of Water Safety Planning</td>
-<td><ul>
-<li><u><strong>Read</strong></u><strong>:</strong> Baum et al.&nbsp;“An examination of the potential added value of water safety plans to the United States national drinking water legislation.” 2015. <em>International Journal of Hygiene and Environmental Health.</em></li>
-</ul></td>
+<td><strong>Read:</strong> Baum et al.&nbsp;“An examination of the potential added value of water safety plans to the United States national drinking water legislation.” 2015. <em>International Journal of Hygiene and Environmental Health.</em></td>
 </tr>
 <tr class="even">
 <td><strong>Wednesday, February 11</strong></td>
 <td>WSP Workday: Water Treatment Processes</td>
-<td><ul>
-<li><u><strong>Read</strong></u><strong>:</strong>
+<td><strong>Read:</strong>
 <ul>
-<li><p>WHO. “Module 2: Describing the system.” In: <em>Water safety plan manual</em>. 2023. <strong>pp.&nbsp;29-38</strong></p></li>
-<li><p>WHO. “Describing the System.” In: <em>A Guide to Equitable Water Safety Planning</em>. 2019. <strong>pp.&nbsp;12-17.</strong></p></li>
-</ul></li>
+<li>WHO. “Module 2: Describing the system.” In: <em>Water safety plan manual</em>. 2023. <strong>pp.&nbsp;29-38</strong></li>
+<li>WHO. “Describing the System.” In: <em>A Guide to Equitable Water Safety Planning</em>. 2019. <strong>pp.&nbsp;12-17.</strong></li>
 </ul></td>
 </tr>
 </tbody>
@@ -569,22 +564,18 @@ gtag('config', 'G-ZMYSDL4HQ8', { 'anonymize_ip': true});
 <tr class="odd">
 <td><strong>Monday, February 16</strong></td>
 <td>Waterborne Disease Outbreaks</td>
-<td><ul>
-<li><p><u><strong>Read</strong></u><strong>:</strong></p>
+<td><strong>Read:</strong>
 <ul>
-<li><p><strong>Last name starts with A – G:</strong> Piarroux et al.&nbsp;“Understanding the cholera epidemic, Haiti.” 2011. <em>Emerging Infectious Diseases.</em></p></li>
-<li><p><strong>Last name starts with H – Z:</strong> MacKenzie et al.&nbsp;“A Massive Outbreak in Milwaukee of Cryptosporidium Infection Transmitted Through the Public Water Supply.” 1994. <em>The New England Journal of Medicine.</em></p></li>
-</ul></li>
+<li><strong>Last name starts with A – G:</strong> Piarroux et al.&nbsp;“Understanding the cholera epidemic, Haiti.” 2011. <em>Emerging Infectious Diseases.</em></li>
+<li><strong>Last name starts with H – Z:</strong> MacKenzie et al.&nbsp;“A Massive Outbreak in Milwaukee of Cryptosporidium Infection Transmitted Through the Public Water Supply.” 1994. <em>The New England Journal of Medicine.</em></li>
 </ul></td>
 </tr>
 <tr class="even">
-<td><strong>Wednesday, February 18</strong></td>
+<td><p><strong>Wednesday, February 18</strong></p></td>
 <td><p><strong>Field Trip</strong></p>
 <p>Drinking Water Treatment Plant Tour</p></td>
-<td><ul>
-<li><p><u><strong>Due:</strong></u> Field trip waiver</p></li>
-<li><p>WSP Module 2 Draft <u><strong>due</strong></u> Sunday February 22 by midnight</p></li>
-</ul></td>
+<td><p><strong>Due:</strong> Field trip waiver</p>
+<p>WSP Module 2 Draft <strong>due</strong> Sunday February 22 by midnight</p></td>
 </tr>
 </tbody>
 </table>
@@ -599,19 +590,15 @@ gtag('config', 'G-ZMYSDL4HQ8', { 'anonymize_ip': true});
 </colgroup>
 <tbody>
 <tr class="odd">
-<td><strong>Monday, February 23</strong></td>
-<td>Carcinogens</td>
-<td><ul>
-<li><u><strong>Read:</strong></u> Steingraber. “Chapter 9: water.” 2010. In: <em>Living Downstream</em>.</li>
-<li><a href="https://o365coloradoedu-my.sharepoint.com/:p:/g/personal/rimu9311_colorado_edu/IQB6Kyf99M_QQ7Pvd0ck_z1ZAWcg_LJnmRi_VrnDJ9KoPjI?e=oEmvtg">In class activity</a></li>
-</ul></td>
+<td><p><strong>Monday, February 23</strong></p></td>
+<td><p>Carcinogens</p></td>
+<td><p><strong>Read:</strong> Steingraber. “Chapter 9: water.” 2010. In: <em>Living Downstream</em>.</p>
+<p><a href="https://o365coloradoedu-my.sharepoint.com/:p:/g/personal/rimu9311_colorado_edu/IQB6Kyf99M_QQ7Pvd0ck_z1ZAWcg_LJnmRi_VrnDJ9KoPjI?e=oEmvtg">In class activity</a></p></td>
 </tr>
 <tr class="even">
 <td><strong>Wednesday, February 25</strong></td>
 <td>Lead</td>
-<td><ul>
-<li><u><strong>Read</strong></u><strong>:</strong> Hanna-Attisha et al.&nbsp;“Elevated Blood Lead Levels in Children Associated With the Flint Drinking Water Crisis: A Spatial Analysis of Risk and Public Health Response.” 2016. <em>American Journal of Public Health.</em></li>
-</ul></td>
+<td><strong>Read:</strong> Hanna-Attisha et al.&nbsp;“Elevated Blood Lead Levels in Children Associated With the Flint Drinking Water Crisis: A Spatial Analysis of Risk and Public Health Response.” 2016. <em>American Journal of Public Health.</em></td>
 </tr>
 </tbody>
 </table>
@@ -626,22 +613,18 @@ gtag('config', 'G-ZMYSDL4HQ8', { 'anonymize_ip': true});
 </colgroup>
 <tbody>
 <tr class="odd">
-<td><strong>Monday, March 2</strong></td>
-<td>Lead</td>
-<td><ul>
-<li><p>1st half of class to bring water samples for analysis</p></li>
-<li><p><u><strong>2nd half of class read</strong></u><strong>:</strong> Adhikara et al.&nbsp;“Influence of point-of-use dispensers on lead level assessment in drinking water of a lead pipe-free campus.” 2022. <em>npj Clean Water</em>.</p></li>
-<li><p>In-class activity - Develop Part 1 of EHS results report</p></li>
-</ul></td>
+<td><p><strong>Monday, March 2</strong></p></td>
+<td><p>Lead</p></td>
+<td><p>1st half of class to bring water samples for analysis</p>
+<p><strong>2nd half of class read:</strong> Adhikara et al.&nbsp;“Influence of point-of-use dispensers on lead level assessment in drinking water of a lead pipe-free campus.” 2022. <em>npj Clean Water</em>.</p>
+<p>In-class activity - Develop Part 1 of EHS results report</p></td>
 </tr>
 <tr class="even">
-<td><strong>Wednesday, March 4</strong></td>
-<td>Lead</td>
-<td><ul>
-<li><p>2nd half of class to bring water samples for analysis</p></li>
-<li><p><u><strong>1st half of class read</strong></u><strong>:</strong> Adhikara et al.&nbsp;“Influence of point-of-use dispensers on lead level assessment in drinking water of a lead pipe-free campus.” 2022. <em>npj Clean Water</em>.</p></li>
-<li><p>In-class activity - Develop Part 2 of EHS results report</p></li>
-</ul></td>
+<td><p><strong>Wednesday, March 4</strong></p></td>
+<td><p>Lead</p></td>
+<td><p>2nd half of class to bring water samples for analysis</p>
+<p><strong>1st half of class read:</strong> Adhikara et al.&nbsp;“Influence of point-of-use dispensers on lead level assessment in drinking water of a lead pipe-free campus.” 2022. <em>npj Clean Water</em>.</p>
+<p>In-class activity - Develop Part 2 of EHS results report</p></td>
 </tr>
 </tbody>
 </table>
@@ -658,24 +641,20 @@ gtag('config', 'G-ZMYSDL4HQ8', { 'anonymize_ip': true});
 <tr class="odd">
 <td><strong>Monday, March 9</strong></td>
 <td>WSP Workday - Hazards &amp; Risks</td>
-<td><ul>
-<li><u><strong>Read:</strong></u>
+<td><strong>Read:</strong>
 <ul>
-<li><p>WHO. “Module 3: Identifying hazards and hazardous events.” In: <em>Water safety plan manual</em>. 2023. <strong>pp.&nbsp;39-46</strong></p></li>
-<li><p>WHO. “Module 4: Validating existing control measures and assessing risks.” In: <em>Water safety plan manual</em>. 2023. <strong>pp.&nbsp;47-58 and 132-133</strong></p></li>
-<li><p>WHO. “Identifying Hazardous Events.” In: <em>A Guide to Equitable Water Safety Planning</em>. 2019. <strong>pp.&nbsp;17-18.</strong></p></li>
-</ul></li>
+<li>WHO. “Module 3: Identifying hazards and hazardous events.” In: <em>Water safety plan manual</em>. 2023. <strong>pp.&nbsp;39-46</strong></li>
+<li>WHO. “Module 4: Validating existing control measures and assessing risks.” In: <em>Water safety plan manual</em>. 2023. <strong>pp.&nbsp;47-58 and 132-133</strong></li>
+<li>WHO. “Identifying Hazardous Events.” In: <em>A Guide to Equitable Water Safety Planning</em>. 2019. <strong>pp.&nbsp;17-18.</strong></li>
 </ul></td>
 </tr>
 <tr class="even">
-<td><strong>Wednesday, March 11</strong></td>
+<td><p><strong>Wednesday, March 11</strong></p></td>
 <td><p>PFAS</p>
 <p><strong>Guest lecture:</strong> Dr.&nbsp;Kelsey Schreiber, Colorado Department of Public Health &amp; Environment</p></td>
-<td><ul>
-<li><u><strong>Read:</strong></u> Baluja et al.&nbsp;“PFAS-contaminated drinking water harms infants.” 2025. <em>PNAS.</em></li>
-<li><u><strong>Read:</strong></u> Teodoro et al.&nbsp;“<a href="https://www.wateronline.com/doc/opinion-why-policymakers-should-read-past-the-abstract-0001?utm_source=linkedin&amp;utm_medium=social&amp;utm_campaign=connect-fte-022526">Opinion: Why PFAS Policymakers Should Read Past The Abstract</a>.” 2025. <em>Water Online.</em></li>
-<li>Blog post assignment <u><strong>due</strong></u> Sunday March 15 by midnight</li>
-</ul></td>
+<td><p><strong>Read:</strong> Baluja et al.&nbsp;“PFAS-contaminated drinking water harms infants.” 2025. <em>PNAS.</em></p>
+<p><strong>Read:</strong> Teodoro et al.&nbsp;“<a href="https://www.wateronline.com/doc/opinion-why-policymakers-should-read-past-the-abstract-0001?utm_source=linkedin&amp;utm_medium=social&amp;utm_campaign=connect-fte-022526">Opinion: Why PFAS Policymakers Should Read Past The Abstract</a>.” 2025. <em>Water Online.</em></p>
+<p>Blog post assignment <strong>due</strong> Sunday March 15 by midnight</p></td>
 </tr>
 </tbody>
 </table>
@@ -692,16 +671,12 @@ gtag('config', 'G-ZMYSDL4HQ8', { 'anonymize_ip': true});
 <tr class="odd">
 <td><strong>Monday, March 16</strong></td>
 <td>SPRING BREAK</td>
-<td><ul>
-<li>None</li>
-</ul></td>
+<td>None</td>
 </tr>
 <tr class="even">
 <td><strong>Wednesday, March 18</strong></td>
 <td>SPRING BREAK</td>
-<td><ul>
-<li>None</li>
-</ul></td>
+<td>None</td>
 </tr>
 </tbody>
 </table>
@@ -716,21 +691,17 @@ gtag('config', 'G-ZMYSDL4HQ8', { 'anonymize_ip': true});
 </colgroup>
 <tbody>
 <tr class="odd">
-<td><strong>Monday, March 23</strong></td>
-<td>Wastewater Impacts on Drinking Water</td>
-<td><ul>
-<li><u><strong>Read</strong></u><strong>:</strong> Focazio et al.&nbsp;“A national reconnaissance for pharmaceuticals and other organic wastewater contaminants in the United States — II) Untreated drinking water sources.” 2008. <em>Science of the Total Environment.</em></li>
-<li>In class activity <a href="https://docs.google.com/spreadsheets/d/1GZu6jFdaMHvQDNb37rGeoY5Kh1062Nnm5raJaiHvlwk/edit?usp=sharing">link</a></li>
-</ul></td>
+<td><p><strong>Monday, March 23</strong></p></td>
+<td><p>Wastewater Impacts on Drinking Water</p></td>
+<td><p><strong>Read:</strong> Focazio et al.&nbsp;“A national reconnaissance for pharmaceuticals and other organic wastewater contaminants in the United States — II) Untreated drinking water sources.” 2008. <em>Science of the Total Environment.</em></p>
+<p>In class activity <a href="https://docs.google.com/spreadsheets/d/1GZu6jFdaMHvQDNb37rGeoY5Kh1062Nnm5raJaiHvlwk/edit?usp=sharing">link</a></p></td>
 </tr>
 <tr class="even">
-<td><strong>Wednesday, March 25</strong></td>
+<td><p><strong>Wednesday, March 25</strong></p></td>
 <td><p><strong>Field Trip</strong></p>
 <p>Wastewater Treatment Plant Tour</p></td>
-<td><ul>
-<li><u><strong>Due:</strong></u> Field trip waiver</li>
-<li>WSP Module 3/4 <u><strong>due</strong></u>Sunday March 29 by midnight</li>
-</ul></td>
+<td><p><strong>Due:</strong> Field trip waiver</p>
+<p>WSP Module 3/4 <strong>due</strong> Sunday March 29 by midnight</p></td>
 </tr>
 </tbody>
 </table>
@@ -745,19 +716,15 @@ gtag('config', 'G-ZMYSDL4HQ8', { 'anonymize_ip': true});
 </colgroup>
 <tbody>
 <tr class="odd">
-<td><strong>Monday, March 30</strong></td>
-<td>Microplastics</td>
-<td><ul>
-<li>In class activity <a href="https://o365coloradoedu-my.sharepoint.com/:b:/g/personal/rimu9311_colorado_edu/IQC7yZAlVQ09R59I7AqUMbHAAf9cZS-Eb9UsFrdG-HD8DiY?e=UdsZhM">instructions</a></li>
-<li>Whiteboard <a href="https://o365coloradoedu-my.sharepoint.com/:wb:/g/personal/rimu9311_colorado_edu/IQCrphE8hZ1dQbES716NFuo_AUsVnc01FotPqk9xbnTQ2rU?e=PXo60s">link</a></li>
-</ul></td>
+<td><p><strong>Monday, March 30</strong></p></td>
+<td><p>Microplastics</p></td>
+<td><p>In class activity <a href="https://o365coloradoedu-my.sharepoint.com/:b:/g/personal/rimu9311_colorado_edu/IQC7yZAlVQ09R59I7AqUMbHAAf9cZS-Eb9UsFrdG-HD8DiY?e=UdsZhM">instructions</a></p>
+<p>Whiteboard <a href="https://o365coloradoedu-my.sharepoint.com/:wb:/g/personal/rimu9311_colorado_edu/IQCrphE8hZ1dQbES716NFuo_AUsVnc01FotPqk9xbnTQ2rU?e=PXo60s">link</a></p></td>
 </tr>
 <tr class="even">
 <td><strong>Wednesday, April 1</strong></td>
 <td>Fluoride</td>
-<td><ul>
-<li><u><strong>Read</strong></u><strong>:</strong> Taylor et al.&nbsp;“Fluoride Exposure and Children’s IQ Scores: A Systematic Review and Meta-Analysis.” 2025. <em>JAMA Pediatrics.</em></li>
-</ul></td>
+<td><strong>Read:</strong> Taylor et al.&nbsp;“Fluoride Exposure and Children’s IQ Scores: A Systematic Review and Meta-Analysis.” 2025. <em>JAMA Pediatrics.</em></td>
 </tr>
 </tbody>
 </table>
@@ -777,24 +744,20 @@ gtag('config', 'G-ZMYSDL4HQ8', { 'anonymize_ip': true});
 <tr class="odd">
 <td><strong>Monday, April 6</strong></td>
 <td>WSP Workday - Improvements</td>
-<td><ul>
-<li><p><u><strong>Read</strong></u><strong>:</strong></p>
+<td><strong>Read:</strong>
 <ul>
-<li><p>WHO. “Module 5: Planning for improvement.” In: <em>Water safety plan manual</em>. 2023. <strong>pp.&nbsp;59-66</strong></p></li>
-<li><p>WHO. “Improvement Planning.” In: <em>A Guide to Equitable Water Safety Planning</em>. 2019. <strong>pp.&nbsp;19-23.</strong></p></li>
-</ul></li>
+<li>WHO. “Module 5: Planning for improvement.” In: <em>Water safety plan manual</em>. 2023. <strong>pp.&nbsp;59-66</strong></li>
+<li>WHO. “Improvement Planning.” In: <em>A Guide to Equitable Water Safety Planning</em>. 2019. <strong>pp.&nbsp;19-23.</strong></li>
 </ul></td>
 </tr>
 <tr class="even">
 <td><strong>Wednesday, April 8</strong></td>
 <td>Technology, Innovation, &amp; Investment</td>
-<td><ul>
-<li><p><u><strong>Read</strong></u><strong>:</strong></p>
+<td><strong>Read:</strong>
 <ul>
-<li><p>Sedlak. “How Development of America’s Water Infrastructure Has Lurched Through History.” 2019. <em>Trend Magazine.</em></p></li>
-<li><p>Water reuse (TBD)</p></li>
-<li><p>WSP Module 5 <u><strong>due</strong></u>Sunday April 12 by midnight</p></li>
-</ul></li>
+<li>Sedlak. “How Development of America’s Water Infrastructure Has Lurched Through History.” 2019. <em>Trend Magazine.</em></li>
+<li>Water reuse (TBD)</li>
+<li>WSP Module 5 <strong>due</strong> Sunday April 12 by midnight</li>
 </ul></td>
 </tr>
 </tbody>
@@ -812,22 +775,18 @@ gtag('config', 'G-ZMYSDL4HQ8', { 'anonymize_ip': true});
 <tr class="odd">
 <td><strong>Monday, April 13</strong></td>
 <td>POU/POE Systems</td>
-<td><ul>
-<li><u><strong>Read:</strong></u>
+<td><strong>Read:</strong>
 <ul>
 <li>Mulhern. “<a href="https://www.equalwaterlab.com/p/should-i-filter-my-water">Should I filter my water?</a>” 2025.</li>
 <li>Mulhern et al.&nbsp;“User experience of point-of-use water treatment for private wells in North Carolina: Implications for outreach and well stewardship.” 2022.</li>
-</ul></li>
 </ul></td>
 </tr>
 <tr class="even">
-<td><strong>Wednesday, April 15</strong></td>
-<td>Pick a Question</td>
-<td><ul>
-<li>Sign up for a question <a href="https://o365coloradoedu-my.sharepoint.com/:x:/g/personal/rimu9311_colorado_edu/IQBLs9YtNN3nTq3TV-eAB_tlATAZV43E5LQZF0DvAPUrpzk">here</a></li>
-<li>Create one slide answering your question <a href="https://o365coloradoedu-my.sharepoint.com/:p:/g/personal/rimu9311_colorado_edu/IQAMQdtKqaeKTJtSGiOKR-c8Adly8OSOm7hPq2J6M8nMUs0">here</a></li>
-<li>WSP Lightning Talk slides <u><strong>due</strong></u> Sunday April 19 by midnight</li>
-</ul></td>
+<td><p><strong>Wednesday, April 15</strong></p></td>
+<td><p>Pick a Question</p></td>
+<td><p>Sign up for a question <a href="https://o365coloradoedu-my.sharepoint.com/:x:/g/personal/rimu9311_colorado_edu/IQBLs9YtNN3nTq3TV-eAB_tlATAZV43E5LQZF0DvAPUrpzk">here</a></p>
+<p>Create one slide answering your question <a href="https://o365coloradoedu-my.sharepoint.com/:p:/g/personal/rimu9311_colorado_edu/IQAMQdtKqaeKTJtSGiOKR-c8Adly8OSOm7hPq2J6M8nMUs0">here</a></p>
+<p>WSP Lightning Talk slides <strong>due</strong> Sunday April 19 by midnight</p></td>
 </tr>
 </tbody>
 </table>
@@ -868,15 +827,14 @@ gtag('config', 'G-ZMYSDL4HQ8', { 'anonymize_ip': true});
 <p>4:30 - 7:00 p.m.</p></td>
 <td><p>Final Exam Period</p>
 <p>Lightning Talk Presentations</p></td>
-<td><ul>
-<li>Sign up <a href="https://o365coloradoedu-my.sharepoint.com/:x:/g/personal/rimu9311_colorado_edu/IQBczEjbMFz1T5poMeDgmF7cAYpXAiYHEBr6-uKC97G16RE">here</a></li>
-<li><u><strong>Due:</strong></u> Final written Water Safety Plan report</li>
-</ul></td>
+<td><p>Sign up <a href="https://o365coloradoedu-my.sharepoint.com/:x:/g/personal/rimu9311_colorado_edu/IQBczEjbMFz1T5poMeDgmF7cAYpXAiYHEBr6-uKC97G16RE">here</a></p>
+<p><strong>Due:</strong> Final written Water Safety Plan report</p></td>
 </tr>
 </tbody>
 </table>
 
 
+</section>
 </section>
 </section>
 
@@ -885,15 +843,50 @@ gtag('config', 'G-ZMYSDL4HQ8', { 'anonymize_ip': true});
   window.document.addEventListener("DOMContentLoaded", function (event) {
     // Ensure there is a toggle, if there isn't float one in the top right
     if (window.document.querySelector('.quarto-color-scheme-toggle') === null) {
-      const a = window.document.createElement('a');
-      a.classList.add('top-right');
-      a.classList.add('quarto-color-scheme-toggle');
-      a.href = "";
-      a.onclick = function() { try { window.quartoToggleColorScheme(); } catch {} return false; };
+      const toggle = window.document.createElement('button');
+      toggle.type = "button";
+      toggle.setAttribute("role", "switch");
+      toggle.setAttribute("aria-checked", "false");
+      toggle.classList.add('top-right');
+      toggle.classList.add('quarto-color-scheme-toggle');
+      toggle.setAttribute("aria-label", "Toggle dark mode");
+      toggle.onclick = function() { try { window.quartoToggleColorScheme(); } catch {} return false; };
       const i = window.document.createElement("i");
       i.classList.add('bi');
-      a.appendChild(i);
-      window.document.body.appendChild(a);
+      toggle.appendChild(i);
+      // Put the toggle in a landmark of its own, so that landmark navigation
+      // can reach it.
+      //
+      // The container is always a fresh direct child of body, and the toggle is
+      // never moved into page furniture that the theme or the author controls.
+      // The toggle is positioned against the page, so any ancestor that
+      // establishes a containing block captures it: a positioned element or a
+      // grid for position: absolute, and transform, filter, will-change or
+      // contain for position: fixed. A direct child of body has none of these
+      // to inherit, and the shift when one appears is silent and visual.
+      //
+      // ARIA says a document should have at most one banner, and axe reports a
+      // duplicate whether or not the banners carry distinct labels. So use a
+      // header when the page has no banner yet, and a named region otherwise.
+      //
+      // A header is a banner wherever it sits, unless it is inside sectioning
+      // content, so this cannot just look at the children of body: a custom
+      // page layout wraps the title block header in a plain div. An explicit
+      // role="banner" always counts.
+      const sectioning = 'article, aside, main, nav, section, [role="article"], [role="complementary"], [role="main"], [role="navigation"], [role="region"]';
+      const hasBanner = Array.from(
+        window.document.querySelectorAll('header:not([role]), [role="banner"]')
+      ).some(function(el) {
+        return el.hasAttribute("role") || el.closest(sectioning) === null;
+      });
+      const container = window.document.createElement(hasBanner ? "div" : "header");
+      if (hasBanner) {
+        container.setAttribute("role", "region");
+        container.setAttribute("aria-label", "Toggle dark mode");
+      }
+      container.classList.add('quarto-color-scheme-toggle-container');
+      container.appendChild(toggle);
+      window.document.body.appendChild(container);
     }
     setColorSchemeToggle(hasAlternateSentinel())
     const icon = "";
@@ -972,7 +965,8 @@ gtag('config', 'G-ZMYSDL4HQ8', { 'anonymize_ip': true});
           return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
       }
       // Inspect non-navigation links and adorn them if external
-     var links = window.document.querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+      window.quartoDecorateExternalLinks = function (root) {
+     var links = (root || window.document).querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
       for (var i=0; i<links.length; i++) {
         const link = links[i];
         if (!isInternal(link.href)) {
@@ -981,8 +975,69 @@ gtag('config', 'G-ZMYSDL4HQ8', { 'anonymize_ip': true});
           if (link.dataset.originalHref !== undefined) {
             link.href = link.dataset.originalHref;
           }
+          if (!link.classList.contains('no-external-icon')) {
+          }
         }
       }
+      };
+      window.quartoDecorateExternalLinks(window.document);
+    // Esc closes the popup (WCAG 1.4.13) and focus leaving both trigger and
+    // popup closes it (WCAG 2.4.11); tippy handles neither for interactive popups.
+    const hideOnEscAndFocusOut = {
+      name: 'hideOnEscAndFocusOut',
+      defaultValue: true,
+      fn(instance) {
+        const dismiss = () => {
+          // A show scheduled by the trigger delay would otherwise reopen it
+          instance.clearDelayTimeouts();
+          instance.hide();
+        };
+        const onKeyDown = (event) => {
+          if (event.key !== 'Escape') {
+            return;
+          }
+          // Keep Esc from also reaching page handlers (e.g. reveal.js overview),
+          // except an open reveal.js slide menu, which Esc should close too.
+          // The menu handles keys only when its keyboard option is on.
+          const menuHandlesEsc = window.Reveal?.getPlugin?.('menu')?.isOpen() &&
+            window.Reveal.getConfig().menu?.keyboard !== false;
+          if (!menuHandlesEsc) {
+            event.stopPropagation();
+          }
+          if (instance.popper.contains(window.document.activeElement)) {
+            // Disabled while refocusing so the focus trigger does not reopen it
+            instance.disable();
+            instance.reference.focus();
+            instance.enable();
+          }
+          dismiss();
+        };
+        const onFocusOut = (event) => {
+          const target = event.relatedTarget;
+          if (target && !instance.reference.contains(target) &&
+              !instance.popper.contains(target)) {
+            dismiss();
+          }
+        };
+        // On the trigger too: a click trigger (code-annotations: select) has no
+        // blur handling. Attached for the instance's lifetime so leaving the
+        // trigger also cancels a show still pending on the trigger delay.
+        instance.reference.addEventListener('focusout', onFocusOut);
+        return {
+          onShow() {
+            window.document.addEventListener('keydown', onKeyDown, true);
+            instance.popper.addEventListener('focusout', onFocusOut);
+          },
+          onHide() {
+            window.document.removeEventListener('keydown', onKeyDown, true);
+            instance.popper.removeEventListener('focusout', onFocusOut);
+          },
+          onDestroy() {
+            instance.reference.removeEventListener('focusout', onFocusOut);
+          },
+        };
+      },
+    };
     function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
       const config = {
         allowHTML: true,
@@ -996,6 +1051,7 @@ gtag('config', 'G-ZMYSDL4HQ8', { 'anonymize_ip': true});
         interactiveBorder: 10,
         theme: 'quarto',
         placement: 'bottom-start',
+        plugins: [hideOnEscAndFocusOut],
       };
       if (contentFn) {
         config.content = contentFn;
@@ -1158,44 +1214,54 @@ gtag('config', 'G-ZMYSDL4HQ8', { 'anonymize_ip': true});
           const lineIds = lines.map((line) => {
             return targetCell + "-" + line;
           })
-          let top = null;
-          let height = null;
-          let parent = null;
+          // Each band is positioned against its own containing block, which is
+          // not the offsetParent of the lines, so place it from client rects.
+          const placeBand = (band, firstEl, lastEl, codeBlock) => {
+            const container = band.offsetParent;
+            if (container === null) {
+              return;
+            }
+            const containerRect = container.getBoundingClientRect();
+            // Reveal.js scales slides with a transform, so convert client
+            // pixels back to the CSS pixels of the container.
+            const scale = containerRect.height / container.offsetHeight || 1;
+            const firstRect = firstEl.getBoundingClientRect();
+            const lastRect = lastEl.getBoundingClientRect();
+            const top = (firstRect.top - containerRect.top) / scale - container.clientTop + container.scrollTop;
+            const height = (lastRect.bottom - firstRect.top) / scale;
+            band.style.top = top - 2 + "px";
+            band.style.height = height + 4 + "px";
+            if (codeBlock) {
+              // Without the copy button wrapper, the containing block is wider
+              // than the code block, so span the code block explicitly.
+              const blockRect = codeBlock.getBoundingClientRect();
+              band.style.left = (blockRect.left - containerRect.left) / scale - container.clientLeft + container.scrollLeft + "px";
+              band.style.width = blockRect.width / scale + "px";
+            }
+          };
           if (lineIds.length > 0) {
-              //compute the position of the single el (top and bottom and make a div)
-              const el = window.document.getElementById(lineIds[0]);
-              top = el.offsetTop;
-              height = el.offsetHeight;
-              parent = el.parentElement.parentElement;
-            if (lineIds.length > 1) {
-              const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
-              const bottom = lastEl.offsetTop + lastEl.offsetHeight;
-              height = bottom - top;
+            const el = window.document.getElementById(lineIds[0]);
+            const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+            const parent = el.parentElement.parentElement;
+            // cook up a div (if necessary) and position it
+            let div = window.document.getElementById("code-annotation-line-highlight");
+            if (div === null) {
+              div = window.document.createElement("div");
+              div.setAttribute("id", "code-annotation-line-highlight");
+              div.style.position = 'absolute';
+              parent.appendChild(div);
             }
-            if (top !== null && height !== null && parent !== null) {
-              // cook up a div (if necessary) and position it 
-              let div = window.document.getElementById("code-annotation-line-highlight");
-              if (div === null) {
-                div = window.document.createElement("div");
-                div.setAttribute("id", "code-annotation-line-highlight");
-                div.style.position = 'absolute';
-                parent.appendChild(div);
-              }
-              div.style.top = top - 2 + "px";
-              div.style.height = height + 4 + "px";
-              div.style.left = 0;
-              let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
-              if (gutterDiv === null) {
-                gutterDiv = window.document.createElement("div");
-                gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
-                gutterDiv.style.position = 'absolute';
-                const codeCell = window.document.getElementById(targetCell);
-                const gutter = codeCell.querySelector('.code-annotation-gutter');
-                gutter.appendChild(gutterDiv);
-              }
-              gutterDiv.style.top = top - 2 + "px";
-              gutterDiv.style.height = height + 4 + "px";
+            placeBand(div, el, lastEl, parent.closest("div.sourceCode") || parent);
+            let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+            if (gutterDiv === null) {
+              gutterDiv = window.document.createElement("div");
+              gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+              gutterDiv.style.position = 'absolute';
+              const codeCell = window.document.getElementById(targetCell);
+              const gutter = codeCell.querySelector('.code-annotation-gutter');
+              gutter.appendChild(gutterDiv);
             }
+            placeBand(gutterDiv, el, lastEl);
             selectedAnnoteEl = annoteEl;
           }
         };
@@ -1294,18 +1360,21 @@ gtag('config', 'G-ZMYSDL4HQ8', { 'anonymize_ip': true});
     }
   });
   </script>
+  <script type="application/javascript">
+  window.quartoScrollableRegionsLabels = {"code":"Scrollable code","output":"Scrollable output"};
+  </script>
 </div> <!-- /content -->
 <footer class="footer">
   <div class="nav-footer">
     <div class="nav-footer-left">
-<p>Copyright 2026, Riley Mulhern</p>
+<p>Copyright © 2026 Riley Mulhern</p>
 </div>   
     <div class="nav-footer-center">
       &nbsp;
     </div>
     <div class="nav-footer-right">
-      &nbsp;
-    </div>
+<p>Built with ☕, late nights, and <a href="https://quarto.org/">Quarto</a></p>
+</div>
   </div>
 </footer>
 

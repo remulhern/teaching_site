@@ -2,7 +2,7 @@
 title: "Student Work"
 listing: 
 - id: blog
-  contents: "4809/blog_posts/*.qmd"
+  contents: "blog_posts/*.qmd"
   type: grid
 ---
 
