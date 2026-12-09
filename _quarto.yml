@@ -9,10 +9,9 @@ website:
     logo: images/hex_logo.png
     search: true
 
-    
     tools: 
       - icon: github
-        href: https://github.com/remulhern
+        href: https://github.com/remulhern/teaching_site
       - icon: substack
         href: https://www.equalwaterlab.com/
         
@@ -29,8 +28,9 @@ website:
     - title: "ENVS 3035"
       style: "docked"
       search: true
-      collapse-level: 2
+      collapse-level: 1
       contents:
+        - ai_policy.qmd
         - 3035/syllabus.qmd
         - 3035/schedule.qmd
         - section: "Recitations"
@@ -45,6 +45,7 @@ website:
             
     - title: "ENVS 4809"
       contents:
+        - ai_policy.qmd
         - 4809/syllabus.qmd
         - 4809/schedule.qmd
         - 4809/student_work.qmd 

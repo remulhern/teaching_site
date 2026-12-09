@@ -11,132 +11,176 @@ tbl-colwidths: [20,20,60]
 
 ### Week 1
 
-::: {.list-table}
-* - Date
+::: list-table
+- 
+
+  - Date
   - Topic
   - Readings & Assignments
 
-* - **Monday, January 11**
-  - Course Intro
-  - **Read:** Cloud, John. 2009. [“Study: Doodling Helps You Pay Attention.”](https://time.com/archive/6933247/study-doodling-helps-you-pay-attention/)
-  
-    **Read:** Morris, Giles. 2009. [“If you only do one thing this week, avoid multitasking.”](https://www.theguardian.com/money/2009/oct/05/avoid-multitasking)
+- 
 
-* - **Wednesday, January 13**
+  - **Monday, January 11**
+
+  - Course Intro
+
+  - **Read:** Pick one (or all three!):
+    - Cloud, John. 2009. [“Study: Doodling Helps You Pay Attention.”](https://time.com/archive/6933247/study-doodling-helps-you-pay-attention/)
+    - Morris, Giles. 2009. [“If you only do one thing this week, avoid multitasking.”](https://www.theguardian.com/money/2009/oct/05/avoid-multitasking)
+    - Burkeman, Oliver. 2023. ["Stop Multitasking. No, Really - Just Stop It.](https://www.nytimes.com/2023/07/29/opinion/do-one-thing-at-a-time-management.html?unlocked_article_code=1.WlE.AKyZ.gMfxxhm_WZE0&smid=url-share)
+
+- 
+
+  - **Wednesday, January 13**
   - Intro to Environmental Health
   - **Read:** Frumkin, Chapter 1
-      - Print: pp. 3-20
-      - PDF: pp. 45-61
+    - Print: pp. 3-20
+    - PDF: pp. 45-61
 
-* - **Recitation**
+- 
+
+  - **Recitation**
   - Getting Started in R
   - **Read:** Hadley et al. 2019. ["Welcome to the Tidyverse."](https://joss.theoj.org/papers/10.21105/joss.01686)
 :::
-
 
 ## Part 1: Environmental Exposures in Daily Life
 
 ### Week 2
 
-::: {.list-table header-rows=0}
+::: {.list-table header-rows="0"}
+- 
 
-* - **Monday, January 18**
+  - **Monday, January 18**
   - No class - Martin Luther King Jr. day
   - None
-  
-* - **Wednesday, January 20**
+
+- 
+
+  - **Wednesday, January 20**
   - Exposure Science
   - **Read:** Frumkin, Chapter 8
     - Print: pp. 181-196
     - PDF: pp. 207-220
-    
-* - **Recitation**
-  -
-  -
+
+- 
+
+  - **Recitation**
+  - 
+  - 
 :::
 
 ### Week 3
 
-::: {.list-table header-rows=0}
+::: {.list-table header-rows="0"}
+- 
 
-* - **Monday, January 25**
+  - **Monday, January 25**
+
   - Buildings & Health
+
   - **Read:** Frumkin, Chapter 20
-      - Print: pp. 539-568
-      - PDF: pp. 542-569
+
+    - Print: pp. 539-568
+    - PDF: pp. 542-569
 
     **Read:** Choose [one article](in_the_news.qmd#sec-building-health)
 
-* - **Wednesday, January 27**
+- 
+
+  - **Wednesday, January 27**
   - Intro to Diary Studies
   - **Read:** Radcliffe & Spencer, Chapter 1. "An Introduction to Qualitative Diary Methods."
 
-* - **Recitation**
-  -
-  -
+- 
+
+  - **Recitation**
+  - 
+  - 
 :::
 
 ### Week 4
 
-::: {.list-table header-rows=0}
+::: {.list-table header-rows="0"}
+- 
 
-* - **Monday, February 1**
+  - **Monday, February 1**
+
   - Nature Contact
+
   - **Read:** Frumkin, Chapter 25
-      - Print: pp. 693-712
-      - PDF: pp. 686-704
+
+    - Print: pp. 693-712
+    - PDF: pp. 686-704
 
     **Read:** Choose [one article]()
 
     **Begin** diary study entries (10 days)
 
-* - **Wednesday, February 3**
+- 
+
+  - **Wednesday, February 3**
+
   - Pesticides
+
   - **Read:** Frumkin, Chapter 18
-      - Print: pp. 477-496
-      - PDF: pp. 483-501
+
+    - Print: pp. 477-496
+    - PDF: pp. 483-501
 
     **Read:** Choose [one article]()
 
-* - **Recitation**
+- 
+
+  - **Recitation**
   - TBD
-  -
+  - 
 :::
 
 ### Week 5
 
-::: {.list-table header-rows=0}
+::: {.list-table header-rows="0"}
+- 
 
-* - **Monday, February 8**
+  - **Monday, February 8**
   - Risk Assessment
   - **Read:** Frumkin, Chapter 27
-      - Print: pp. 747-764
-      - PDF: pp. 736-751
+    - Print: pp. 747-764
+    - PDF: pp. 736-751
 
-* - **Wednesday, February 10**
+- 
+
+  - **Wednesday, February 10**
   - Risk Assessment
   - **End** diary study entries
 
-* - **Recitation**
+- 
+
+  - **Recitation**
   - Diary Study Analysis
   - **Read:** Radcliffe & Spencer, Chapter 6. "Analyzing Data from QDMs."
 :::
 
 ### Week 6
 
-::: {.list-table header-rows=0}
+::: {.list-table header-rows="0"}
+- 
 
-* - **Monday, February 15**
+  - **Monday, February 15**
   - Risk Communication
-  - **Read:** Frumkin, Chapter 28 
-      - Print: pp. 769-786
-      - PDF: pp. 756-770
+  - **Read:** Frumkin, Chapter 28
+    - Print: pp. 769-786
+    - PDF: pp. 756-770
 
-* - **Wednesday, February 17**
+- 
+
+  - **Wednesday, February 17**
   - Risk Communication
-  -
+  - 
 
-* - **Recitation**
+- 
+
+  - **Recitation**
   - Diary Study Analysis
   - Group analysis work time
 :::
@@ -145,76 +189,98 @@ tbl-colwidths: [20,20,60]
 
 ### Week 7
 
-::: {.list-table header-rows=0}
+::: {.list-table header-rows="0"}
+- 
 
-* - **Monday, February 22**
+  - **Monday, February 22**
   - Ecology and Ecosystem Services
   - **Read:** Frumkin, Chapter 2
-      - Print: pp. 27-49
-      - PDF: pp. 68-89
+    - Print: pp. 27-49
+    - PDF: pp. 68-89
 
-* - **Wednesday, February 24**
+- 
+
+  - **Wednesday, February 24**
   - Systems Thinking
-  -
+  - 
 
-* - **Recitation**
+- 
+
+  - **Recitation**
+
   - Reading day
+
   - No recitations this week
 
-    **Due Sunday March 1 @ 11:59 pm**: Diary study group synthesis
+    **Due Sunday March 1 \@ 11:59 pm**: Diary study group synthesis
 :::
 
 ### Week 8
 
-::: {.list-table header-rows=0}
+::: {.list-table header-rows="0"}
+- 
 
-* - **Monday, March 1**
+  - **Monday, March 1**
   - Air Pollution
   - **Read:** Frumkin, Chapter 13
-      - Print: pp. 319-339
-      - PDF: pp. 332-350
+    - Print: pp. 319-339
+    - PDF: pp. 332-350
 
-* - **Wednesday, March 3**
-  -
-  -
+- 
 
-* - **Recitation**
+  - **Wednesday, March 3**
+  - 
+  - 
+
+- 
+
+  - **Recitation**
   - TBD
-  -
+  - 
 :::
 
 ### Week 9
 
-::: {.list-table header-rows=0}
+::: {.list-table header-rows="0"}
+- 
 
-* - **Monday, March 8**
+  - **Monday, March 8**
   - Water and Health
   - **Read:** Frumkin, Chapter 16
-      - Print: pp. 413-422
-      - PDF: pp. 421-449
+    - Print: pp. 413-422
+    - PDF: pp. 421-449
 
-* - **Wednesday, March 10**
-  -
-  -
+- 
 
-* - **Recitation**
+  - **Wednesday, March 10**
+  - 
+  - 
+
+- 
+
+  - **Recitation**
   - TBD
-  -
+  - 
 :::
 
 ### Week 10
 
-::: {.list-table header-rows=0}
+::: {.list-table header-rows="0"}
+- 
 
-* - **Monday, March 15**
+  - **Monday, March 15**
   - SPRING BREAK
   - None
 
-* - **Wednesday, March 17**
+- 
+
+  - **Wednesday, March 17**
   - SPRING BREAK
   - None
 
-* - **Recitation**
+- 
+
+  - **Recitation**
   - SPRING BREAK
   - None
 :::
@@ -223,110 +289,144 @@ tbl-colwidths: [20,20,60]
 
 ### Week 11
 
-::: {.list-table header-rows=0}
+::: {.list-table header-rows="0"}
+- 
 
-* - **Monday, March 22**
+  - **Monday, March 22**
   - Environmental Health Policy
   - **Read:** Frumkin, Chapter 26
-      - Print: pp. 725-740
-      - PDF: pp. 717-729
+    - Print: pp. 725-740
+    - PDF: pp. 717-729
 
-* - **Wednesday, March 24**
+- 
+
+  - **Wednesday, March 24**
   - Student Presentations - Systems Analysis
-  -
+  - 
 
-* - **Recitation**
-  -
-  - **Due Sunday March 29 @ 11:59 pm:** Group policy brief topic proposal
+- 
+
+  - **Recitation**
+  - 
+  - **Due Sunday March 29 \@ 11:59 pm:** Group policy brief topic proposal
 :::
 
 ### Week 12
 
-::: {.list-table header-rows=0}
+::: {.list-table header-rows="0"}
+- 
 
-* - **Monday, March 29**
+  - **Monday, March 29**
   - Climate and Health
   - **Read:** Frumkin, Chapter 12
-      - Print: pp. 275-304
-      - PDF: pp. 290-316
+    - Print: pp. 275-304
+    - PDF: pp. 290-316
 
-* - **Wednesday, March 31**
+- 
+
+  - **Wednesday, March 31**
   - Student Presentations - Systems Analysis
-  -
+  - 
 
-* - **Recitation**
-  -
-  - **Due Sunday April 5 @ 11:59 pm:** Policy brief Intro & Overview draft
+- 
+
+  - **Recitation**
+  - 
+  - **Due Sunday April 5 \@ 11:59 pm:** Policy brief Intro & Overview draft
 :::
 
 ### Week 13
 
-::: {.list-table header-rows=0}
+::: {.list-table header-rows="0"}
+- 
 
-* - **Monday, April 5**
+  - **Monday, April 5**
   - Energy Policy
   - **Read:** Frumkin, Chapter 14
-      - Print: pp. 345-365
-      - PDF: pp. 355-373
+    - Print: pp. 345-365
+    - PDF: pp. 355-373
 
-* - **Wednesday, April 7**
+- 
+
+  - **Wednesday, April 7**
   - Student Presentations - Systems Analysis
-  -
+  - 
 
-* - **Recitation**
-  -
-  - **Due Sunday April 12 @ 11:59 pm:** Policy brief Analysis and Recommendations draft
+- 
+
+  - **Recitation**
+  - 
+  - **Due Sunday April 12 \@ 11:59 pm:** Policy brief Analysis and Recommendations draft
 :::
 
 ### Week 14
 
-::: {.list-table header-rows=0}
+::: {.list-table header-rows="0"}
+- 
 
-* - **Monday, April 12**
+  - **Monday, April 12**
+
   - Urban Planning
+
   - **Read:** Frumkin, Chapter 15
-      - Print: pp. 377-400
-      - PDF: pp. 388-409
+
+    - Print: pp. 377-400
+    - PDF: pp. 388-409
 
     [In-class activity](https://o365coloradoedu-my.sharepoint.com/:x:/g/personal/rimu9311_colorado_edu/IQC0kr7CHdDsRZjITENna26zAXum7NV93tXcCnKIwsGzbso)
 
-* - **Wednesday, April 14**
-  - Student Presentations - Systems Analysis
-  -
+- 
 
-* - **Recitation**
-  -
-  -
+  - **Wednesday, April 14**
+  - Student Presentations - Systems Analysis
+  - 
+
+- 
+
+  - **Recitation**
+  - 
+  - 
 :::
 
 ### Week 15
 
-::: {.list-table header-rows=0}
+::: {.list-table header-rows="0"}
+- 
 
-* - **Monday, April 19**
+  - **Monday, April 19**
+
   - Environmental Justice part I
+
   - **Read:** Frumkin, Chapter 11
-      - Print: pp. 251-266
-      - PDF: pp. 267-282
+
+    - Print: pp. 251-266
+    - PDF: pp. 267-282
 
     [In-class activity](https://o365coloradoedu-my.sharepoint.com/:p:/g/personal/rimu9311_colorado_edu/IQAwUQxRvVXTQZ0YAITlODRXAUCyoihhhSk8u0Fys5A4Rko): Working with EJSCREEN
 
-* - **Wednesday, April 21**
-  - Student Presentations - Systems Analysis
-  -
+- 
 
-* - **Recitation**
-  -
-  - **Due Sunday April 26 @ 11:59 pm:** Final policy brief
+  - **Wednesday, April 21**
+  - Student Presentations - Systems Analysis
+  - 
+
+- 
+
+  - **Recitation**
+  - 
+  - **Due Sunday April 26 \@ 11:59 pm:** Final policy brief
 :::
 
 ### Week 16
 
-::: {.list-table header-rows=0}
+::: {.list-table header-rows="0"}
+- 
 
-* - **Wednesday April 28**
+  - **Wednesday April 28**
 
     4:30 p.m. - 7:00 p.m.
+
   - Final Exam Period
+
   - **Due:** Group policy analysis poster presentation
 :::

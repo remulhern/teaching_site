@@ -1,12 +1,14 @@
 ---
-title: "Environmental Health in the News"
+title: "Environmental Health IRL"
 format: html
 ---
-Below is a running list of recent news articles showing examples of how and where environmental health issues show up in national dialogue, policy and politics, regulation, recent research, decision making, and more. 
+
+Below is a running list of recent news articles showing examples of how and where environmental health issues show up in national dialogue, policy and politics, regulation, recent research, decision making, and more.
 
 # Buildings & Health {#sec-building-health}
 
 # Nature Contact {#sec-nature}
+
 - [2026 - The surprising science-backed reason being in nature makes you feel good - Washington Post](https://wapo.st/4BpwBEH)
 - [2018 - Veteran discovers the healing power of fly fishing and passes it along to others - CBS](https://www.cbsnews.com/news/a-more-perfect-union-veteran-discovers-the-healing-power-of-fly-fishing/)
 
