@@ -60,7 +60,7 @@ format:
     #  - cosmo
     #  - brand
     css: styles.css
-    mainfont: "Atkinson Hyperlegible"
+    mainfont: '"Atkinson Hyperlegible", Arial, sans-serif'
     page-layout: article
     toc: true
     theme:
