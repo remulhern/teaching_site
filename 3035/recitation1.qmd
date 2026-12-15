@@ -47,7 +47,8 @@ install.packages("tidyverse")
 
 Once `tidyverse` is installed, the functions within the package need to be loaded to be used in the current working session. To load the `tidyverse` functions type the following into console:
 
-``` r
+```{r}
+#| output: false
 library(tidyverse)
 ```
 
@@ -64,4 +65,113 @@ When you load the `tidyverse` package, you will see an output in the console lik
 
 # Visualize Some Data
 
-Now that **R** and RStudio are installed, let's try visualizing some data right away. You might think that you need to
+Now that **R** and RStudio are installed, let's try visualizing some data right away. The best way to learn to code is to code! You don't need to know everything before you begin. 
+
+## U.S. precipitation data
+Let's use some of **R**'s built-in data to practice. **R** has a data set called `precip` that shows the average amount of annual rainfall for 70 U.S. cities. 
+
+This type of data might be relevant to environmental health researchers exploring differences in health outcomes across different cities. Perhaps we hypothesize that emergency department visits related to gastrointestinal illness might be higher in cities with more rainfall due to flooding. First we'd want to visualize the variability in rainfall across those cities. 
+
+To view the rainfall data set in **R**, all you have to do is type the data set's name into the console.
+
+```r
+precip
+```
+Which shows you this output:
+``` r
+             Mobile              Juneau             Phoenix         Little Rock         Los Angeles          Sacramento 
+               67.0                54.7                 7.0                48.5                14.0                17.2 
+      San Francisco              Denver            Hartford          Wilmington          Washington        Jacksonville 
+               20.7                13.0                43.4                40.2                38.9                54.5 
+              Miami             Atlanta            Honolulu               Boise             Chicago              Peoria 
+               59.8                48.3                22.9                11.5                34.4                35.1 
+       Indianapolis          Des Moines             Wichita          Louisville         New Orleans            Portland 
+               38.7                30.8                30.6                43.1                56.8                40.8 
+          Baltimore              Boston             Detroit    Sault Ste. Marie              Duluth Minneapolis/St Paul 
+               41.8                42.5                31.0                31.7                30.2                25.9 
+            Jackson         Kansas City            St Louis         Great Falls               Omaha                Reno 
+               49.2                37.0                35.9                15.0                30.2                 7.2 
+            Concord       Atlantic City         Albuquerque              Albany             Buffalo            New York 
+               36.2                45.5                 7.8                33.4                36.1                40.2 
+          Charlotte             Raleigh             Bismark          Cincinnati           Cleveland            Columbus 
+               42.7                42.5                16.2                39.0                35.0                37.0 
+      Oklahoma City            Portland        Philadelphia           Pittsburg          Providence            Columbia 
+               31.4                37.6                39.9                36.2                42.8                46.4 
+        Sioux Falls             Memphis           Nashville              Dallas             El Paso             Houston 
+               24.7                49.1                46.0                35.9                 7.8                48.2 
+     Salt Lake City          Burlington             Norfolk            Richmond      Seattle Tacoma             Spokane 
+               15.2                32.5                44.7                42.6                38.8                17.4 
+         Charleston           Milwaukee            Cheyenne            San Juan 
+               40.8                29.1                14.6                59.2
+```
+Interesting. But not very helpful yet. We want to make this into a graph using `ggplot2` to be able to quickly visualize these differences. But first, we need to rearrange the `precip` data so it's in a format that `ggplot2` can use. 
+
+## Understanding data frames and tibbles
+Collecting, cleaning, organizing, and rearranging data is all part of a process call **data wrangling**. This is a large part of being a researcher or scientist. Data is always messy and we always start by organizing the data to make it usable. Right now, the `precip` data is just a long list of numbers without any structure. We need to rearrange it into either a `data.frame` or a `tibble`. 
+
+A data frame is **R**'s version of a spreadsheet. It's a simple, structured table of data -- nothing to be afraid of -- as opposed to a list or more complex formats of nested data, which you don't need to worry about right now. And a tibble is just a fancy data frame used by `tidyverse` functions. Tibbles have a few features making them easier to read and use, but data frames and tibbles are generally interchangeable. We need to rearrange the `precip` data into a tibble or data frame to use it with `ggplot2`. Let's see the difference between the two.
+
+Here is how we would rearrange the `precip` data into a data frame and what it looks like:
+
+``` {r}
+rainfall_data <- data.frame(city = names(precip),
+                        rainfall = precip)
+print(rainfall_data)
+```
+
+Notice how we now have a more familiar-looking output in a table format. Yay - this is what we want. But notice, too, how **R** prints the entire list of data in a very long output. We can clean this up using a tibble instead. 
+
+``` {r}
+rainfall_data <- tibble(city = names(precip),
+                        rainfall = precip)
+print(rainfall_data)
+```
+
+Notice how now we have the same structure of data, but it only shows the first 10 rows of data for easier viewing, while specifying how many additional rows there are. It also specifies the type of data that each column consists of. The `city` column is labeled `<chr>` indicating the values are text characters, and the `rainfall` column is labeled `<dbl>` which means it is read by **R** as a number with decimals (as opposed to an integer value). 
+
+## Create a bar chart
+Now that we have our data in a `tibble`, let's create a bar chart using `ggplot2`. Look at the syntax of the code below.
+
+``` r
+ggplot(data = rainfall_data,
+       aes(x = city, y = rainfall))+
+  geom_col()
+```
+
+It first calls the function `ggplot` and defines where the data is. Then it defines the `x` and `y` variables using the `aes` function (which is short for aesthetics). This is sort of like opening up a new document before writing anything. We've created the basic ingredients for the chart, but have not told `ggplot` how to plot them. So, in the next line, we give it the instruction to create bars using the `geom_col` function. We leave the space inside the parentheses `()` blank to simply accept all the default settings for `geom_col` for now. We could tell it to create any number of different types of charts, but for now we want a simple bar chart. Let's see what it gives us:
+
+``` {r}
+#| echo: FALSE
+ggplot(data = rainfall_data,
+       aes(x = city, y = rainfall))+
+  geom_col()
+```
+
+Oof, that's pretty rough. There is not enough room on the x-axis on a standard page to view all 70 cities, so let's put the cities of the y-axis and the rainfall on the x-axis by simply switching the `x` and `y` definitions.
+
+``` {r}
+#| fig-height: 9
+ggplot(data = rainfall_data,
+       aes(y = city, x = rainfall))+
+  geom_col()
+```
+
+Much better! Now let's clean it up and style it. 
+
+``` {r}
+#| fig-height: 9
+ggplot(data = rainfall_data,
+       aes(y = city, x = rainfall))+
+  geom_col(fill = "goldenrod",
+           color = "black",
+           width = 0.7)+
+  labs(x = "Average annual rainfall (in)", y = "City")+
+  theme_minimal()
+```
+Now we can quickly see the variability in rainfall across these cities. If we wanted to go further we might want to group or color them by region of the country. For now, pat yourself on the back if this if your first `ggplot`. 
+
+# Test Yourself
+
+- Study the plot we of the precipitation data we made above. Which city in the U.S. does it show having the most annual rainfall on average? Does that make sense to you? What might be going on in the data to give us that result? What additional data cleaning and wrangling are required? 
+
+- Explore the other data sets pre-loaded in R by typing `data()` in the console. Pick one that looks interesting to you. Type `?[data-set-name]` into the console to learn more about it. Figure out the data structure. Try rearranging it into a `tibble` and creating another bar chart.  

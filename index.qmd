@@ -8,7 +8,7 @@ title: "Welcome"
 
 Welcome. You've landed on my teaching site. Here you will find syllabi and other materials for classes I teach in Environmental Studies at the University of Colorado Boulder. If you are a current student, please bookmark this site to reference during the semester as course information may change.
 
-If you're looking for info related to my research instead, you can learn more my group's work and follow our updates at [`www.equalwaterlab.com`](https://www.equalwaterlab.com/).
+If you're looking for info related to my research instead, you can learn about my group's work and follow our updates at [`www.equalwaterlab.com`](https://www.equalwaterlab.com/).
 
 
 # Contact info

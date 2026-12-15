@@ -1,7 +1,13 @@
 /* css styles */
 
-/* Highlight table rows on hover */
+@import url('https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400;1,700&display=swap');
 
-.quarto-document-content table tbody tr:hover > * {
-  background-color: rgba(128, 128, 128, 0.12);
+/* Reduce font size for all tables */
+table {
+  font-size: 0.85em;
+}
+
+/* Highlight table rows on hover */
+table tbody tr:hover > * {
+  background-color: rgba(128, 128, 128, 0.12) !important;
 }

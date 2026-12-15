@@ -26,7 +26,7 @@ website:
   sidebar:
   
     - title: "ENVS 3035"
-      style: "docked"
+      style: floating
       search: true
       collapse-level: 1
       contents:
@@ -36,10 +36,6 @@ website:
         - section: "Recitations"
           contents: 
             - 3035/recitation1.qmd
-            - 3035/recitation2.qmd
-            - 3035/recitation3.qmd
-            - 3035/recitation4.qmd
-            - 3035/recitation5.qmd
         - 3035/student_work.qmd
         - 3035/in_the_news.qmd
             
@@ -64,6 +60,8 @@ format:
     #  - cosmo
     #  - brand
     css: styles.css
+    mainfont: "Atkinson Hyperlegible"
+    page-layout: article
     toc: true
     theme:
       light: flatly

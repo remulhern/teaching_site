@@ -83,9 +83,9 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <link href="../site_libs/quarto-html/quarto-syntax-highlighting-63b5708e65d6cd79cd7618c58d0c21e7.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
 <script src="../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="../site_libs/bootstrap/bootstrap-f6a64a010e7a4900c109fd4d35f51174.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
-<link href="../site_libs/bootstrap/bootstrap-dark-a38a32aa707f81b93ad9c0b0ad2701e9.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
-<link href="../site_libs/bootstrap/bootstrap-f6a64a010e7a4900c109fd4d35f51174.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-751cbcf52471247ad5c51aa2cd42b7c6.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-dark-c7c2035a2c981df36fe0417e8e319aba.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
+<link href="../site_libs/bootstrap/bootstrap-751cbcf52471247ad5c51aa2cd42b7c6.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": false,
@@ -127,7 +127,7 @@ gtag('config', 'G-ZMYSDL4HQ8', { 'anonymize_ip': true});
 <link rel="stylesheet" href="../styles.css">
 </head>
 
-<body class="nav-sidebar docked nav-fixed quarto-light"><a id="quarto-skip-link" class="visually-hidden-focusable" href="#quarto-document-content">Skip to main content</a><script id="quarto-html-before-body" type="application/javascript">
+<body class="nav-sidebar floating nav-fixed quarto-light"><a id="quarto-skip-link" class="visually-hidden-focusable" href="#quarto-document-content">Skip to main content</a><script id="quarto-html-before-body" type="application/javascript">
     const toggleBodyColorMode = (bsSheetEl) => {
       const mode = bsSheetEl.getAttribute("data-mode");
       const bodyEl = window.document.querySelector("body");
@@ -353,7 +353,7 @@ gtag('config', 'G-ZMYSDL4HQ8', { 'anonymize_ip': true});
 <!-- content -->
 <div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article page-navbar">
 <!-- sidebar -->
-  <nav id="quarto-sidebar" class="sidebar collapse collapse-horizontal quarto-sidebar-collapse-item sidebar-navigation docked overflow-auto" aria-label="Section">
+  <nav id="quarto-sidebar" class="sidebar collapse collapse-horizontal quarto-sidebar-collapse-item sidebar-navigation floating overflow-auto" aria-label="Section">
         <div class="mt-2 flex-shrink-0 align-items-center">
         <div class="sidebar-search">
         <div id="quarto-search" class="" title="Search"></div>
@@ -391,30 +391,6 @@ gtag('config', 'G-ZMYSDL4HQ8', { 'anonymize_ip': true});
  <span class="menu-text">Week 1</span></a>
   </div>
 </li>
-          <li class="sidebar-item">
-  <div class="sidebar-item-container"> 
-  <a href="../3035/recitation2.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text">Week 2</span></a>
-  </div>
-</li>
-          <li class="sidebar-item">
-  <div class="sidebar-item-container"> 
-  <a href="../3035/recitation3.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text">Week 3</span></a>
-  </div>
-</li>
-          <li class="sidebar-item">
-  <div class="sidebar-item-container"> 
-  <a href="../3035/recitation4.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text">Week 4</span></a>
-  </div>
-</li>
-          <li class="sidebar-item">
-  <div class="sidebar-item-container"> 
-  <a href="../3035/recitation5.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text">Week 5</span></a>
-  </div>
-</li>
       </ul>
   </li>
         <li class="sidebar-item">
@@ -443,7 +419,13 @@ gtag('config', 'G-ZMYSDL4HQ8', { 'anonymize_ip': true});
   <li><a href="#install-r" id="toc-install-r" class="nav-link" data-scroll-target="#install-r">Install R</a></li>
   <li><a href="#install-rstudio" id="toc-install-rstudio" class="nav-link" data-scroll-target="#install-rstudio">Install RStudio</a></li>
   <li><a href="#install-r-packages" id="toc-install-r-packages" class="nav-link" data-scroll-target="#install-r-packages">Install R Packages</a></li>
-  <li><a href="#visualize-some-data" id="toc-visualize-some-data" class="nav-link" data-scroll-target="#visualize-some-data">Visualize Some Data</a></li>
+  <li><a href="#visualize-some-data" id="toc-visualize-some-data" class="nav-link" data-scroll-target="#visualize-some-data">Visualize Some Data</a>
+  <ul class="collapse">
+  <li><a href="#u.s.-precipitation-data" id="toc-u.s.-precipitation-data" class="nav-link" data-scroll-target="#u.s.-precipitation-data">U.S. precipitation data</a></li>
+  <li><a href="#understanding-data-frames-and-tibbles" id="toc-understanding-data-frames-and-tibbles" class="nav-link" data-scroll-target="#understanding-data-frames-and-tibbles">Understanding data frames and tibbles</a></li>
+  <li><a href="#create-a-bar-chart" id="toc-create-a-bar-chart" class="nav-link" data-scroll-target="#create-a-bar-chart">Create a bar chart</a></li>
+  </ul></li>
+  <li><a href="#test-yourself" id="toc-test-yourself" class="nav-link" data-scroll-target="#test-yourself">Test Yourself</a></li>
   </ul>
 </nav>
     </div>
@@ -537,7 +519,9 @@ gtag('config', 'G-ZMYSDL4HQ8', { 'anonymize_ip': true});
 <p>First, open RStudio. The <code>tidyverse</code> package can be installed using the IDE by clicking “Tools” and then “Install Packages” in the toolbar and search for “tidyverse.” Or, it can be installed by typing the following into the console:</p>
 <div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb1"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb1-1"><a href="#cb1-1" aria-hidden="true" tabindex="-1"></a><span class="fu">install.packages</span>(<span class="st">"tidyverse"</span>)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 <p>Once <code>tidyverse</code> is installed, the functions within the package need to be loaded to be used in the current working session. To load the <code>tidyverse</code> functions type the following into console:</p>
-<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb2"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb2-1"><a href="#cb2-1" aria-hidden="true" tabindex="-1"></a><span class="fu">library</span>(tidyverse)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="cell">
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb2"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb2-1"><a href="#cb2-1" aria-hidden="true" tabindex="-1"></a><span class="fu">library</span>(tidyverse)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+</div>
 <p>When you load the <code>tidyverse</code> package, you will see an output in the console like this, showing the different packages that come with it.</p>
 <div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb3"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb3-1"><a href="#cb3-1" aria-hidden="true" tabindex="-1"></a>── Attaching core tidyverse packages ────────────────────────────────── tidyverse <span class="dv">2</span>.<span class="fl">0.0</span> ──</span>
 <span id="cb3-2"><a href="#cb3-2" aria-hidden="true" tabindex="-1"></a>✔ dplyr     <span class="dv">1</span>.<span class="fl">1.4</span>     ✔ readr     <span class="dv">2</span>.<span class="fl">2.0</span></span>
@@ -548,7 +532,202 @@ gtag('config', 'G-ZMYSDL4HQ8', { 'anonymize_ip': true});
 </section>
 <section id="visualize-some-data" class="level1">
 <h1>Visualize Some Data</h1>
-<p>Now that <strong>R</strong> and RStudio are installed, let’s try visualizing some data right away. You might think that you need to</p>
+<p>Now that <strong>R</strong> and RStudio are installed, let’s try visualizing some data right away. The best way to learn to code is to code! You don’t need to know everything before you begin.</p>
+<section id="u.s.-precipitation-data" class="level2">
+<h2 class="anchored" data-anchor-id="u.s.-precipitation-data">U.S. precipitation data</h2>
+<p>Let’s use some of <strong>R</strong>’s built-in data to practice. <strong>R</strong> has a data set called <code>precip</code> that shows the average amount of annual rainfall for 70 U.S. cities.</p>
+<p>This type of data might be relevant to environmental health researchers exploring differences in health outcomes across different cities. Perhaps we hypothesize that emergency department visits related to gastrointestinal illness might be higher in cities with more rainfall due to flooding. First we’d want to visualize the variability in rainfall across those cities.</p>
+<p>To view the rainfall data set in <strong>R</strong>, all you have to do is type the data set’s name into the console.</p>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb4"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb4-1"><a href="#cb4-1" aria-hidden="true" tabindex="-1"></a>precip</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<p>Which shows you this output:</p>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb5"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb5-1"><a href="#cb5-1" aria-hidden="true" tabindex="-1"></a>             Mobile              Juneau             Phoenix         Little Rock         Los Angeles          Sacramento </span>
+<span id="cb5-2"><a href="#cb5-2" aria-hidden="true" tabindex="-1"></a>               <span class="fl">67.0</span>                <span class="fl">54.7</span>                 <span class="fl">7.0</span>                <span class="fl">48.5</span>                <span class="fl">14.0</span>                <span class="fl">17.2</span> </span>
+<span id="cb5-3"><a href="#cb5-3" aria-hidden="true" tabindex="-1"></a>      San Francisco              Denver            Hartford          Wilmington          Washington        Jacksonville </span>
+<span id="cb5-4"><a href="#cb5-4" aria-hidden="true" tabindex="-1"></a>               <span class="fl">20.7</span>                <span class="fl">13.0</span>                <span class="fl">43.4</span>                <span class="fl">40.2</span>                <span class="fl">38.9</span>                <span class="fl">54.5</span> </span>
+<span id="cb5-5"><a href="#cb5-5" aria-hidden="true" tabindex="-1"></a>              Miami             Atlanta            Honolulu               Boise             Chicago              Peoria </span>
+<span id="cb5-6"><a href="#cb5-6" aria-hidden="true" tabindex="-1"></a>               <span class="fl">59.8</span>                <span class="fl">48.3</span>                <span class="fl">22.9</span>                <span class="fl">11.5</span>                <span class="fl">34.4</span>                <span class="fl">35.1</span> </span>
+<span id="cb5-7"><a href="#cb5-7" aria-hidden="true" tabindex="-1"></a>       Indianapolis          Des Moines             Wichita          Louisville         New Orleans            Portland </span>
+<span id="cb5-8"><a href="#cb5-8" aria-hidden="true" tabindex="-1"></a>               <span class="fl">38.7</span>                <span class="fl">30.8</span>                <span class="fl">30.6</span>                <span class="fl">43.1</span>                <span class="fl">56.8</span>                <span class="fl">40.8</span> </span>
+<span id="cb5-9"><a href="#cb5-9" aria-hidden="true" tabindex="-1"></a>          Baltimore              Boston             Detroit    Sault Ste. Marie              Duluth Minneapolis<span class="sc">/</span>St Paul </span>
+<span id="cb5-10"><a href="#cb5-10" aria-hidden="true" tabindex="-1"></a>               <span class="fl">41.8</span>                <span class="fl">42.5</span>                <span class="fl">31.0</span>                <span class="fl">31.7</span>                <span class="fl">30.2</span>                <span class="fl">25.9</span> </span>
+<span id="cb5-11"><a href="#cb5-11" aria-hidden="true" tabindex="-1"></a>            Jackson         Kansas City            St Louis         Great Falls               Omaha                Reno </span>
+<span id="cb5-12"><a href="#cb5-12" aria-hidden="true" tabindex="-1"></a>               <span class="fl">49.2</span>                <span class="fl">37.0</span>                <span class="fl">35.9</span>                <span class="fl">15.0</span>                <span class="fl">30.2</span>                 <span class="fl">7.2</span> </span>
+<span id="cb5-13"><a href="#cb5-13" aria-hidden="true" tabindex="-1"></a>            Concord       Atlantic City         Albuquerque              Albany             Buffalo            New York </span>
+<span id="cb5-14"><a href="#cb5-14" aria-hidden="true" tabindex="-1"></a>               <span class="fl">36.2</span>                <span class="fl">45.5</span>                 <span class="fl">7.8</span>                <span class="fl">33.4</span>                <span class="fl">36.1</span>                <span class="fl">40.2</span> </span>
+<span id="cb5-15"><a href="#cb5-15" aria-hidden="true" tabindex="-1"></a>          Charlotte             Raleigh             Bismark          Cincinnati           Cleveland            Columbus </span>
+<span id="cb5-16"><a href="#cb5-16" aria-hidden="true" tabindex="-1"></a>               <span class="fl">42.7</span>                <span class="fl">42.5</span>                <span class="fl">16.2</span>                <span class="fl">39.0</span>                <span class="fl">35.0</span>                <span class="fl">37.0</span> </span>
+<span id="cb5-17"><a href="#cb5-17" aria-hidden="true" tabindex="-1"></a>      Oklahoma City            Portland        Philadelphia           Pittsburg          Providence            Columbia </span>
+<span id="cb5-18"><a href="#cb5-18" aria-hidden="true" tabindex="-1"></a>               <span class="fl">31.4</span>                <span class="fl">37.6</span>                <span class="fl">39.9</span>                <span class="fl">36.2</span>                <span class="fl">42.8</span>                <span class="fl">46.4</span> </span>
+<span id="cb5-19"><a href="#cb5-19" aria-hidden="true" tabindex="-1"></a>        Sioux Falls             Memphis           Nashville              Dallas             El Paso             Houston </span>
+<span id="cb5-20"><a href="#cb5-20" aria-hidden="true" tabindex="-1"></a>               <span class="fl">24.7</span>                <span class="fl">49.1</span>                <span class="fl">46.0</span>                <span class="fl">35.9</span>                 <span class="fl">7.8</span>                <span class="fl">48.2</span> </span>
+<span id="cb5-21"><a href="#cb5-21" aria-hidden="true" tabindex="-1"></a>     Salt Lake City          Burlington             Norfolk            Richmond      Seattle Tacoma             Spokane </span>
+<span id="cb5-22"><a href="#cb5-22" aria-hidden="true" tabindex="-1"></a>               <span class="fl">15.2</span>                <span class="fl">32.5</span>                <span class="fl">44.7</span>                <span class="fl">42.6</span>                <span class="fl">38.8</span>                <span class="fl">17.4</span> </span>
+<span id="cb5-23"><a href="#cb5-23" aria-hidden="true" tabindex="-1"></a>         Charleston           Milwaukee            Cheyenne            San Juan </span>
+<span id="cb5-24"><a href="#cb5-24" aria-hidden="true" tabindex="-1"></a>               <span class="fl">40.8</span>                <span class="fl">29.1</span>                <span class="fl">14.6</span>                <span class="fl">59.2</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<p>Interesting. But not very helpful yet. We want to make this into a graph using <code>ggplot2</code> to be able to quickly visualize these differences. But first, we need to rearrange the <code>precip</code> data so it’s in a format that <code>ggplot2</code> can use.</p>
+</section>
+<section id="understanding-data-frames-and-tibbles" class="level2">
+<h2 class="anchored" data-anchor-id="understanding-data-frames-and-tibbles">Understanding data frames and tibbles</h2>
+<p>Collecting, cleaning, organizing, and rearranging data is all part of a process call <strong>data wrangling</strong>. This is a large part of being a researcher or scientist. Data is always messy and we always start by organizing the data to make it usable. Right now, the <code>precip</code> data is just a long list of numbers without any structure. We need to rearrange it into either a <code>data.frame</code> or a <code>tibble</code>.</p>
+<p>A data frame is <strong>R</strong>’s version of a spreadsheet. It’s a simple, structured table of data – nothing to be afraid of – as opposed to a list or more complex formats of nested data, which you don’t need to worry about right now. And a tibble is just a fancy data frame used by <code>tidyverse</code> functions. Tibbles have a few features making them easier to read and use, but data frames and tibbles are generally interchangeable. We need to rearrange the <code>precip</code> data into a tibble or data frame to use it with <code>ggplot2</code>. Let’s see the difference between the two.</p>
+<p>Here is how we would rearrange the <code>precip</code> data into a data frame and what it looks like:</p>
+<div class="cell">
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb6"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb6-1"><a href="#cb6-1" aria-hidden="true" tabindex="-1"></a>rainfall_data <span class="ot">&lt;-</span> <span class="fu">data.frame</span>(<span class="at">city =</span> <span class="fu">names</span>(precip),</span>
+<span id="cb6-2"><a href="#cb6-2" aria-hidden="true" tabindex="-1"></a>                        <span class="at">rainfall =</span> precip)</span>
+<span id="cb6-3"><a href="#cb6-3" aria-hidden="true" tabindex="-1"></a><span class="fu">print</span>(rainfall_data)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="cell-output cell-output-stdout">
+<pre><code>                  city rainfall
+1               Mobile     67.0
+2               Juneau     54.7
+3              Phoenix      7.0
+4          Little Rock     48.5
+5          Los Angeles     14.0
+6           Sacramento     17.2
+7        San Francisco     20.7
+8               Denver     13.0
+9             Hartford     43.4
+10          Wilmington     40.2
+11          Washington     38.9
+12        Jacksonville     54.5
+13               Miami     59.8
+14             Atlanta     48.3
+15            Honolulu     22.9
+16               Boise     11.5
+17             Chicago     34.4
+18              Peoria     35.1
+19        Indianapolis     38.7
+20          Des Moines     30.8
+21             Wichita     30.6
+22          Louisville     43.1
+23         New Orleans     56.8
+24            Portland     40.8
+25           Baltimore     41.8
+26              Boston     42.5
+27             Detroit     31.0
+28    Sault Ste. Marie     31.7
+29              Duluth     30.2
+30 Minneapolis/St Paul     25.9
+31             Jackson     49.2
+32         Kansas City     37.0
+33            St Louis     35.9
+34         Great Falls     15.0
+35               Omaha     30.2
+36                Reno      7.2
+37             Concord     36.2
+38       Atlantic City     45.5
+39         Albuquerque      7.8
+40              Albany     33.4
+41             Buffalo     36.1
+42            New York     40.2
+43           Charlotte     42.7
+44             Raleigh     42.5
+45             Bismark     16.2
+46          Cincinnati     39.0
+47           Cleveland     35.0
+48            Columbus     37.0
+49       Oklahoma City     31.4
+50            Portland     37.6
+51        Philadelphia     39.9
+52           Pittsburg     36.2
+53          Providence     42.8
+54            Columbia     46.4
+55         Sioux Falls     24.7
+56             Memphis     49.1
+57           Nashville     46.0
+58              Dallas     35.9
+59             El Paso      7.8
+60             Houston     48.2
+61      Salt Lake City     15.2
+62          Burlington     32.5
+63             Norfolk     44.7
+64            Richmond     42.6
+65      Seattle Tacoma     38.8
+66             Spokane     17.4
+67          Charleston     40.8
+68           Milwaukee     29.1
+69            Cheyenne     14.6
+70            San Juan     59.2</code></pre>
+</div>
+</div>
+<p>Notice how we now have a more familiar-looking output in a table format. Yay - this is what we want. But notice, too, how <strong>R</strong> prints the entire list of data in a very long output. We can clean this up using a tibble instead.</p>
+<div class="cell">
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb8"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb8-1"><a href="#cb8-1" aria-hidden="true" tabindex="-1"></a>rainfall_data <span class="ot">&lt;-</span> <span class="fu">tibble</span>(<span class="at">city =</span> <span class="fu">names</span>(precip),</span>
+<span id="cb8-2"><a href="#cb8-2" aria-hidden="true" tabindex="-1"></a>                        <span class="at">rainfall =</span> precip)</span>
+<span id="cb8-3"><a href="#cb8-3" aria-hidden="true" tabindex="-1"></a><span class="fu">print</span>(rainfall_data)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="cell-output cell-output-stdout">
+<pre><code># A tibble: 70 × 2
+   city          rainfall
+   &lt;chr&gt;            &lt;dbl&gt;
+ 1 Mobile            67  
+ 2 Juneau            54.7
+ 3 Phoenix            7  
+ 4 Little Rock       48.5
+ 5 Los Angeles       14  
+ 6 Sacramento        17.2
+ 7 San Francisco     20.7
+ 8 Denver            13  
+ 9 Hartford          43.4
+10 Wilmington        40.2
+# ℹ 60 more rows</code></pre>
+</div>
+</div>
+<p>Notice how now we have the same structure of data, but it only shows the first 10 rows of data for easier viewing, while specifying how many additional rows there are. It also specifies the type of data that each column consists of. The <code>city</code> column is labeled <code>&lt;chr&gt;</code> indicating the values are text characters, and the <code>rainfall</code> column is labeled <code>&lt;dbl&gt;</code> which means it is read by <strong>R</strong> as a number with decimals (as opposed to an integer value).</p>
+</section>
+<section id="create-a-bar-chart" class="level2">
+<h2 class="anchored" data-anchor-id="create-a-bar-chart">Create a bar chart</h2>
+<p>Now that we have our data in a <code>tibble</code>, let’s create a bar chart using <code>ggplot2</code>. Look at the syntax of the code below.</p>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb10"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb10-1"><a href="#cb10-1" aria-hidden="true" tabindex="-1"></a><span class="fu">ggplot</span>(<span class="at">data =</span> rainfall_data,</span>
+<span id="cb10-2"><a href="#cb10-2" aria-hidden="true" tabindex="-1"></a>       <span class="fu">aes</span>(<span class="at">x =</span> city, <span class="at">y =</span> rainfall))<span class="sc">+</span></span>
+<span id="cb10-3"><a href="#cb10-3" aria-hidden="true" tabindex="-1"></a>  <span class="fu">geom_col</span>()</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<p>It first calls the function <code>ggplot</code> and defines where the data is. Then it defines the <code>x</code> and <code>y</code> variables using the <code>aes</code> function (which is short for aesthetics). This is sort of like opening up a new document before writing anything. We’ve created the basic ingredients for the chart, but have not told <code>ggplot</code> how to plot them. So, in the next line, we give it the instruction to create bars using the <code>geom_col</code> function. We leave the space inside the parentheses <code>()</code> blank to simply accept all the default settings for <code>geom_col</code> for now. We could tell it to create any number of different types of charts, but for now we want a simple bar chart. Let’s see what it gives us:</p>
+<div class="cell">
+<div class="cell-output-display">
+<div>
+<figure class="figure">
+<p><img src="recitation1_files/figure-html/unnamed-chunk-4-1.png" class="img-fluid figure-img" width="672"></p>
+</figure>
+</div>
+</div>
+</div>
+<p>Oof, that’s pretty rough. There is not enough room on the x-axis on a standard page to view all 70 cities, so let’s put the cities of the y-axis and the rainfall on the x-axis by simply switching the <code>x</code> and <code>y</code> definitions.</p>
+<div class="cell">
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb11"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb11-1"><a href="#cb11-1" aria-hidden="true" tabindex="-1"></a><span class="fu">ggplot</span>(<span class="at">data =</span> rainfall_data,</span>
+<span id="cb11-2"><a href="#cb11-2" aria-hidden="true" tabindex="-1"></a>       <span class="fu">aes</span>(<span class="at">y =</span> city, <span class="at">x =</span> rainfall))<span class="sc">+</span></span>
+<span id="cb11-3"><a href="#cb11-3" aria-hidden="true" tabindex="-1"></a>  <span class="fu">geom_col</span>()</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="cell-output-display">
+<div>
+<figure class="figure">
+<p><img src="recitation1_files/figure-html/unnamed-chunk-5-1.png" class="img-fluid figure-img" width="672"></p>
+</figure>
+</div>
+</div>
+</div>
+<p>Much better! Now let’s clean it up and style it.</p>
+<div class="cell">
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb12"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb12-1"><a href="#cb12-1" aria-hidden="true" tabindex="-1"></a><span class="fu">ggplot</span>(<span class="at">data =</span> rainfall_data,</span>
+<span id="cb12-2"><a href="#cb12-2" aria-hidden="true" tabindex="-1"></a>       <span class="fu">aes</span>(<span class="at">y =</span> city, <span class="at">x =</span> rainfall))<span class="sc">+</span></span>
+<span id="cb12-3"><a href="#cb12-3" aria-hidden="true" tabindex="-1"></a>  <span class="fu">geom_col</span>(<span class="at">fill =</span> <span class="st">"goldenrod"</span>,</span>
+<span id="cb12-4"><a href="#cb12-4" aria-hidden="true" tabindex="-1"></a>           <span class="at">color =</span> <span class="st">"black"</span>,</span>
+<span id="cb12-5"><a href="#cb12-5" aria-hidden="true" tabindex="-1"></a>           <span class="at">width =</span> <span class="fl">0.7</span>)<span class="sc">+</span></span>
+<span id="cb12-6"><a href="#cb12-6" aria-hidden="true" tabindex="-1"></a>  <span class="fu">labs</span>(<span class="at">x =</span> <span class="st">"Average annual rainfall (in)"</span>, <span class="at">y =</span> <span class="st">"City"</span>)<span class="sc">+</span></span>
+<span id="cb12-7"><a href="#cb12-7" aria-hidden="true" tabindex="-1"></a>  <span class="fu">theme_minimal</span>()</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="cell-output-display">
+<div>
+<figure class="figure">
+<p><img src="recitation1_files/figure-html/unnamed-chunk-6-1.png" class="img-fluid figure-img" width="672"></p>
+</figure>
+</div>
+</div>
+</div>
+<p>Now we can quickly see the variability in rainfall across these cities. If we wanted to go further we might want to group or color them by region of the country. For now, pat yourself on the back if this if your first <code>ggplot</code>.</p>
+</section>
+</section>
+<section id="test-yourself" class="level1">
+<h1>Test Yourself</h1>
+<ul>
+<li><p>Study the plot we of the precipitation data we made above. Which city in the U.S. does it show having the most annual rainfall on average? Does that make sense to you? What might be going on in the data to give us that result? What additional data cleaning and wrangling are required?</p></li>
+<li><p>Explore the other data sets pre-loaded in R by typing <code>data()</code> in the console. Pick one that looks interesting to you. Type <code>?[data-set-name]</code> into the console to learn more about it. Figure out the data structure. Try rearranging it into a <code>tibble</code> and creating another bar chart.</p></li>
+</ul>
 
 
 </section>
