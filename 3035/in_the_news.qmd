@@ -5,7 +5,7 @@ format: html
 
 Below is a running list of recent news articles that serve as good examples of how and where environmental health issues show up in national dialogue, policy and politics, regulation, recent research, decision making, and more.
 
-If you are a current student and you find an article you think should be highlighted on one of these lists, let me know!
+If you are a current student and you find an article you think should be highlighted in one of these lists, let me know!
 
 # 🏢️ Buildings & Health {#sec-building-health}
 
