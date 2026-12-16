@@ -12,7 +12,7 @@ Unless otherwise noted, original educational materials, including syllabi, lectu
 
 ## Source Code
 
-Original website infrastructure, configuration files, stylesheets, and reusable software code are licensed under the MIT License.
+Original website infrastructure, configuration files, and reusable software code are licensed under the MIT License.
 
 See LICENSE-CODE.md for details.
 

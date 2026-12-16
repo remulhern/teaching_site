@@ -10,11 +10,15 @@ Welcome. You've landed on my teaching site. Here you will find syllabi and other
 
 If you're looking for info related to my research instead, you can learn about my group's work and follow our updates at [`www.equalwaterlab.com`](https://www.equalwaterlab.com/).
 
-
 # Contact info
 
 **Email me:** [`riley.mulhern@colorado.edu`](mailto:riley.mulhern@colorado.edu)
 
-**Come find me:** 4001 Discovery Drive, Boulder, CO |  Sustainability, Energy, and Environment Community building (SEEC) | S237A
+**Come find me:** 4001 Discovery Drive, Boulder, CO \| Sustainability, Energy, and Environment Community building (SEEC) \| S237A
 
 **Set up a meeting with me:** [`zcal.co/rmulherncu`](https://zcal.co/rmulherncu)
+
+# License
+The educational content of this site is licensed under a Creative Commons Attribution-Non Commercial-Share Alike 4.0 International License (CC BY-NC-SA 4.0). More info the license is provided in the GitHub repository [here](https://github.com/remulhern/teaching_site/blob/main/LICENSE.md). 
+
+![](images/CU_ENVS.png){fig-align="center" width="400"}

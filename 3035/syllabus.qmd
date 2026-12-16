@@ -8,6 +8,10 @@ format:
 format-links: [pdf]
 ---
 
+::: callout-important
+Read the course AI policy [here](../ai_policy.qmd).
+:::
+
 > **en·​vi·​ron·​ment:**
 >
 > *the circumstances, objects, or conditions by which one is surrounded: the factors and influences that affect the growth, health, progress, functioning, etc., of someone or something*

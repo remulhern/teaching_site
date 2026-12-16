@@ -8,15 +8,26 @@ format:
 format-links: [pdf]
 ---
 
+::: callout-important
+Read the course AI policy [here](../ai_policy.qmd).
+:::
+
 > “*Our water resources, more perhaps than any other, illustrate the interaction of all parts of the environment... Everything that man himself injects into the biosphere - chemical, biological or physical - can ultimately find its way into the earth's water*.”
 >
 > \~[Charles C. Johnson, Jr.](https://dcp.psc.gov/OSG/engineer/history-cjohnson.aspx), Assistant Surgeon General of the United States, 1972
 
 ### Course Description
 
-Nowhere is the relationship between humans and the environment more evident than in the water we drink. Water is a fundamental good provided by nature; our bodies are made of nearly 60% water and our societies are largely arranged around sourcing, storing, and distributing it. And yet, the core functions of society—production of food, extraction of raw materials, manufacturing of products, generation of energy, construction of roads, etc.—generate waste that pollutes natural water bodies and threatens public health. Water quality is, thus, simultaneously a reflection of our impact on the environment and the environment’s impact on us. Or, as one writer put it, water has memory.
+#### What's the big question this course will answer?
+Should you trust your drinking water? Why or why not? Along the way we will ask, where does our water come from? What potential hazards and sources of contamination are there along its path from source to tap? How is drinking water deemed "safe"? 
 
-This course will explore this cycle of human impacts and dependence on water by examining the science behind different contaminants in drinking water supplies and their potential health risks. We will study where contaminants come from, how they get into our water supplies, what kind of risk they represent, how communities experience these risks, and what can be done about them. We will consider how engineered barriers mediate the relationship between environmental pollution and human health, and how/when such barriers fall short.  We will ask: where does our water come from? What potential hazards and sources of contamination are there along its path from source to tap? How is drinking water deemed "safe"? This course will help students develop a critical understanding of drinking water quality, provide hands-on training around collecting and analyzing water quality data, and equip students to make evidence-based recommendations to communities and stakeholders to reduce drinking water exposures and protect public health.
+#### How will this course challenge how I think? 
+
+Toni Morrison famously wrote, "All water has a perfect memory and is forever trying to get back to where it was." Although Morrison was writing about flooding, the idea of water's memory applies to water quality, too. The science of water quality reveals much about the relationship between humans and the environment. Water carries with it a record of its path, from its source all the way to the tap we drink from. This class will challenge you to think critically about water's journey along that whole path, including the hazards and risks along the way, the systems of governance and engineering that mediate that risk, and the implications of that circuitous journey on the health of the communities dependent on it. 
+
+#### What will I learn to *do* in this course?
+
+By the end of this course, you will learn how to independently plan, implement, and deliver a professional-quality, technical research report. You will learn to think and conduct yourself less like a student and more like an independent consultant to prepare you to be competent environmental professionals. 
 
 ### Instructors
 
@@ -24,9 +35,9 @@ This course will explore this cycle of human impacts and dependence on water by 
 
 ### Lecture
 
-- **Meeting time:** M/W 4:05 – 5:20 p.m.
+- **Meeting time:** T/Th 4:05 – 5:20 p.m.
 
-- **Location:** SEEC N126
+- **Location:** SEEC S265
 
 ### Required Text
 
@@ -159,7 +170,7 @@ One point will be subtracted for late submissions, with another one point subtra
 
 #### Email Policy
 
-The best way to receive help in this course is to set up an appointment during my office hours. If you have specific problems or questions that cannot be addressed during office hours, an urgent matter, or need a medical or religious accommodation, please email me with “ENVS 3030” and a brief keyword or two in the subject line. I will do my best to respond promptly to student emails but please be patient. Feel free to remind me if I have not gotten back to you within 72 hours. Please also check your CU email regularly to stay up to date with all course announcements following [CU’s student email policy](https://www.colorado.edu/compliance/policies/student-e-mail-policy).
+The best way to receive help in this course is to set up an appointment during my office hours. If you have specific problems or questions that cannot be addressed during office hours, an urgent matter, or need a medical or religious accommodation, please email me with “ENVS 4809” and a brief keyword or two in the subject line. I will do my best to respond promptly to student emails but please be patient. Feel free to remind me if I have not gotten back to you within 72 hours. Please also check your CU email regularly to stay up to date with all course announcements following [CU’s student email policy](https://www.colorado.edu/compliance/policies/student-e-mail-policy).
 
 #### Devices in Class
 
@@ -167,19 +178,13 @@ We all struggle these days with the ways in which our devices distract us. Resea
 
 #### Plagiarism
 
-All assignments for this course must be your original work. While I encourage you to talk about ideas and course materials with your classmates, all assignments must be your own. CU’s plagiarism software will automatically review online submissions to Canvas. If I determine that you have intentionally copied material from any source as if it were your own—including websites, periodicals, journals, publications, other students’ past work, **and/or AI-generated content**—you will be reported for academic dishonesty. Please see me and/or consult the resources below if you have questions about proper citation of your work to avoid plagiarism. I am happy to help with this!
+All assignments for this course must be your original work. While I encourage you to talk about ideas and course materials with your classmates, all assignments must be your own. CU’s plagiarism software will automatically review online submissions to Canvas. If I determine that you have intentionally copied material from any source as if it were your own—including websites, periodicals, journals, publications, other students’ past work, [**and/or AI-generated content**]{.underline}—you will be reported for academic dishonesty. See my policy on AI use in my classes [here](../ai_policy.qmd). Please see me and/or consult the resources below if you have questions about proper citation of your work to avoid plagiarism. I am happy to help with this!
 
 - [Harvard style guide](https://www5.open.ac.uk/library/referencing-and-plagiarism/quick-guide-to-harvard-referencing-cite-them-right) (this is a common citation style in academic environmental science journals and the citation style you will use for the capstone project)
 
 - [Best Practices to Avoid Plagiarism](https://owl.purdue.edu/owl/avoiding_plagiarism/best_practices.html)
 
 - [CU Writing Center](https://www.colorado.edu/program/writingcenter)
-
-#### AI Policy
-
-::: callout-important
-As noted above, turning in AI-generated content as if it were your own work will be considered plagiarism. It is a waste of your efforts, your intentions, and your money to circumvent the hard work of thinking/writing for yourself. **As such, you are responsible for resisting the use of AI tools for your original writing**. At the same time, I recognize the power of AI and LLM technology as a research and learning aid. You are allowed to use AI tools such as Microsoft Copilot, Google Gemini, Chat GPT, Claude or others in the same way that you use search engines to understand scientific concepts, find new resources, or explore new topics. However, **the content generated by these tools cannot be cited**; they should always lead you to a primary source.
-:::
 
 ### University Policies
 
