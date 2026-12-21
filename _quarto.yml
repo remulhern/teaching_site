@@ -1,7 +1,7 @@
 project:
   type: website
   resources:
-    -"*.pdf"
+    - "*.pdf"
   output-dir: ./docs
     
 website:

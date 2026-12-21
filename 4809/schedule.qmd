@@ -1,6 +1,6 @@
 ---
 title: "Schedule"
-subtitle: "ENVS 4809 | Water Quality & Health Risks | Spring 2026"
+subtitle: "ENVS 4809 | Water Quality & Health Risks | Spring 2027"
 format: 
   html:
     toc-expand: true
@@ -20,46 +20,36 @@ tbl-colwidths: [20,20,60]
 
 - 
 
-  - **Monday, January 12**
+  - **Thursday, January 7**
 
   - Course Intro
 
-  - **Read:** Cloud, John. 2009. [“Study: Doodling Helps You Pay Attention.”](https://time.com/archive/6933247/study-doodling-helps-you-pay-attention/)
+  - **Read:** Pick one (or all three!):
+    - Cloud, John. 2009. [“Study: Doodling Helps You Pay Attention.”](https://time.com/archive/6933247/study-doodling-helps-you-pay-attention/)
+    - Morris, Giles. 2009. [“If you only do one thing this week, avoid multitasking.”](https://www.theguardian.com/money/2009/oct/05/avoid-multitasking)
+    - Burkeman, Oliver. 2023. ["Stop Multitasking. No, Really - Just Stop It.](https://www.nytimes.com/2023/07/29/opinion/do-one-thing-at-a-time-management.html?unlocked_article_code=1.WlE.AKyZ.gMfxxhm_WZE0&smid=url-share)
 
-    **Read:** Morris, Giles. 2009. [“If you only do one thing this week, avoid multitasking.”](https://www.theguardian.com/money/2009/oct/05/avoid-multitasking)
-
-- 
-
-  - **Wednesday, January 14**
-  - Intro to Water Safety Planning
-  - **Read:**
-    - WHO. “Water safety planning: an overview and guide to success.” In: *Water safety plan manual*. 2023. **pp. 8-12**
-    - WHO. "Introduction.” In: *A Guide to Equitable Water Safety Planning*. 2019. **pp. 1-7.**
 :::
 
-## Part 1: Understanding Drinking Water Systems
+## Part 1: Cholera & the Specter of Waterborne Disease
 
 ### Week 2
 
 ::: {.list-table header-rows="0"}
 - 
 
-  - **Monday, January 19**
-  - No class - Martin Luther King Jr. day
-  - None
+  - **Tuesday, January 12**
+  - Intro to Water Safety Planning
+  - **Read:**
+    - WHO. “Water safety planning: an overview and guide to success.” In: *Water safety plan manual*. 2023. **pp. 8-12**.
+    - WHO. "Introduction.” In: *A Guide to Equitable Water Safety Planning*. 2019. **pp. 1-7**.
+    - Baum et al. “An examination of the potential added value of water safety plans to the United States national drinking water legislation.” 2015. *International Journal of Hygiene and Environmental Health.*
 
 - 
 
-  - **Wednesday, January 21**
-
-  - John Snow and the Origins of Sanitary Engineering
-
-  - **Watch:**
-
-    - [“The 1850s map that changed how we fight outbreaks.”](https://www.youtube.com/watch?v=VJ86D_DtyWg)
-    - [“John Snow and the 1854 Broad Street cholera outbreak.”](https://www.youtube.com/watch?v=lNjrAXGRda4)
-
-    **Read:** Snow, John. “Dr. Snow’s Report.” 1855. In: *Report on the Cholera Outbreak in the Parish of St. James, Westminster, during the Autumn of 1854.*
+  - **Thursday, January 14**
+  - Human Waste
+  - **Read:** "The Night-Soil Men" in *The Ghost Map*. 2006. **pp. 1-22**. 
 :::
 
 ### Week 3
@@ -67,17 +57,16 @@ tbl-colwidths: [20,20,60]
 ::: {.list-table header-rows="0"}
 - 
 
-  - **Monday, January 26**
+  - **Tuesday, January 19**
   - Water and Public Health
-  - **Read:** Cutler and Miller. “The Role of Public Health Improvements in Health Advances: The Twentieth-Century United States.” 2005. *Demography.*
+  - **Read:** "Eyes Sunk, Lips Dark Blue" in *The Ghost Map*. 2006.**pp. 25-55**. 
 
 - 
 
-  - **Wednesday, January 28**
-  - WSP Workday: Equity & Representation in Water Systems
-  - **Read:**
-    - WHO. “Module 1: Assembling the WSP team.” In: *Water safety plan manual*. 2023. **pp. 20-28**
-    - WHO. "Assembling the WSP Team.” In: *A Guide to Equitable Water Safety Planning*. **pp. 8-11.**
+  - **Thursday, January 21**
+  - John Snow
+  - **Read:** Snow, John. “Dr. Snow’s Report.” 1855. In: *Report on the Cholera Outbreak in the Parish of St. James, Westminster, during the Autumn of 1854.*
+
 :::
 
 ### Week 4
@@ -85,63 +74,64 @@ tbl-colwidths: [20,20,60]
 ::: {.list-table header-rows="0"}
 - 
 
-  - **Monday, February 2**
-  - U.S. Water & Wastewater Regulations
-  - **Read:** Siegel. “Chapter 3: An Endless Road to Nowhere.” 2019. In: *Troubled Water.*
+  - **Tuesday, January 26**
+  - WSP Workday: Equity & Representation in Water Systems
+  - **Read:**
+    - WHO. “Module 1: Assembling the WSP team.” In: *Water safety plan manual*. 2023. **pp. 20-28**
+    - WHO. "Assembling the WSP Team.” In: *A Guide to Equitable Water Safety Planning*. **pp. 8-11.**
 
 - 
 
-  - **Wednesday, February 4**
+  - **Thursday, January 28**
+  - Modern Day Outbreaks
+  - **Read:**
+    - **Last name starts with A – G:** Piarroux et al. “Understanding the cholera epidemic, Haiti.” 2011. *Emerging Infectious Diseases.*
+    - **Last name starts with H – Z:** MacKenzie et al. “A Massive Outbreak in Milwaukee of Cryptosporidium Infection Transmitted Through the Public Water Supply.” 1994. *The New England Journal of Medicine.*
 
-  - Water System Governance
-
-  - **Read:** McFarlane & Harris. “Small systems, big challenges: review of small drinking water system governance." 2018. *Environmental Reviews.*
-
-    WSP Module 1 Draft **due** Sunday February 8 by midnight
+    WSP Module 1 Draft **due** Sunday January 31 by midnight
+    
 :::
+
+## Part 2: Water Systems, Lead, & the Flint Water Crisis
 
 ### Week 5
 
 ::: {.list-table header-rows="0"}
 - 
 
-  - **Monday, February 9**
-  - Benefits of Water Safety Planning
-  - **Read:** Baum et al. “An examination of the potential added value of water safety plans to the United States national drinking water legislation.” 2015. *International Journal of Hygiene and Environmental Health.*
-
+  - **Tuesday, February 2**
+  - Drinking Water Treatment
+  - **Read:** "Prologue" and "Chapter 1: The Well" in *The Poisoned City*. 2018. **pp.1-30**. 
+    
 - 
 
-  - **Wednesday, February 11**
-  - WSP Workday: Water Treatment Processes
+  - **Thursday, February 4**
+  - Treatment Plant Tour
   - **Read:**
     - WHO. “Module 2: Describing the system.” In: *Water safety plan manual*. 2023. **pp. 29-38**
     - WHO. "Describing the System.” In: *A Guide to Equitable Water Safety Planning*. 2019. **pp. 12-17.**
+    **Due:** Field trip waiver
+  
 :::
-
-## Part 2: Understanding Drinking Water Risks
 
 ### Week 6
 
 ::: {.list-table header-rows="0"}
 - 
 
-  - **Monday, February 16**
-  - Waterborne Disease Outbreaks
-  - **Read:**
-    - **Last name starts with A – G:** Piarroux et al. “Understanding the cholera epidemic, Haiti.” 2011. *Emerging Infectious Diseases.*
-    - **Last name starts with H – Z:** MacKenzie et al. “A Massive Outbreak in Milwaukee of Cryptosporidium Infection Transmitted Through the Public Water Supply.” 1994. *The New England Journal of Medicine.*
+  - **Tuesday, February 9**
+  - Water Systems
+  - **Read:** "Chapter 2: Corrosion" and "Chapter 3: Revelations" in *The Poisoned City*. 2018. **pp.31-61**.
 
 - 
 
-  - **Wednesday, February 18**
+  - **Thursday, February 11**
+  - Disinfection Byproducts
+  - **Read:** 
+    - "Chapter 4: Saturation" in *The Poisoned City*. 2018. **pp.62-75**.
+    - DBPS - TBD
 
-  - **Field Trip**
 
-    Drinking Water Treatment Plant Tour
-
-  - **Due:** Field trip waiver
-
-    WSP Module 2 Draft **due** Sunday February 22 by midnight
 :::
 
 ### Week 7
@@ -149,19 +139,17 @@ tbl-colwidths: [20,20,60]
 ::: {.list-table header-rows="0"}
 - 
 
-  - **Monday, February 23**
-
-  - Carcinogens
-
-  - **Read:** Steingraber. “Chapter 9: water.” 2010. In: *Living Downstream*.
-
-    [In class activity](https://o365coloradoedu-my.sharepoint.com/:p:/g/personal/rimu9311_colorado_edu/IQB6Kyf99M_QQ7Pvd0ck_z1ZAWcg_LJnmRi_VrnDJ9KoPjI?e=oEmvtg)
+  - **Tuesday, February 16**
+  - Lead Pipes
+  - **Read:** "Chapter 5: Alchemy" in *The Poisoned City*. 2018. **pp.79-100**.
 
 - 
 
-  - **Wednesday, February 25**
-  - Lead
-  - **Read:** Hanna-Attisha et al. “Elevated Blood Lead Levels in Children Associated With the Flint Drinking Water Crisis: A Spatial Analysis of Risk and Public Health Response.” 2016. *American Journal of Public Health.*
+  - **Thursday, February 18**
+  - In-class Lead Analysis + WSP Workday: Describing the System
+  - **Read:** [Peiper, Tang, and Edwards. "Flint Water Crisis Caused By Interrupted Corrosion Control: Investigating 'Ground Zero' Home". 2017. *Environmental Science & Technology*.](https://doi.org/10.1021/acs.est.6b04034) 
+    **1st half of class to bring water samples for analysis**
+
 :::
 
 ### Week 8
@@ -169,27 +157,18 @@ tbl-colwidths: [20,20,60]
 ::: {.list-table header-rows="0"}
 - 
 
-  - **Monday, March 2**
-
-  - Lead
-
-  - 1st half of class to bring water samples for analysis
-
-    **2nd half of class read:** Adhikara et al. “Influence of point-of-use dispensers on lead level assessment in drinking water of a lead pipe-free campus.” 2022. *npj Clean Water*.
-
-    In-class activity - Develop Part 1 of EHS results report
+  - **Tuesday, February 23**
+  - In-class Lead Analysis 
+  - **Read:** Adhikara et al. “Influence of point-of-use dispensers on lead level assessment in drinking water of a lead pipe-free campus.” 2022. *npj Clean Water*.
+    **2nd half of class to bring water samples for analysis**
 
 - 
 
-  - **Wednesday, March 4**
+  - **Thursday, February 25**
+  - Midsemester Reading Day - No Class
+  - WSP Module 2 Draft **due** Sunday February 28 by midnight
 
-  - Lead
 
-  - 2nd half of class to bring water samples for analysis
-
-    **1st half of class read:** Adhikara et al. “Influence of point-of-use dispensers on lead level assessment in drinking water of a lead pipe-free campus.” 2022. *npj Clean Water*.
-
-    In-class activity - Develop Part 2 of EHS results report
 :::
 
 ### Week 9
@@ -197,42 +176,42 @@ tbl-colwidths: [20,20,60]
 ::: {.list-table header-rows="0"}
 - 
 
-  - **Monday, March 9**
-  - WSP Workday - Hazards & Risks
+  - **Tuesday, March 2**
+  - Lead Exposure
+  - **Read:** 
+    - "Chapter 8: Blood" in *The Poisoned City*. 2018. **pp. 138-149**.
+    - Hanna-Attisha et al. “Elevated Blood Lead Levels in Children Associated With the Flint Drinking Water Crisis: A Spatial Analysis of Risk and Public Health Response.” 2016. *American Journal of Public Health*. 
+    
+- 
+
+  - **Thursday, March 4**
+  - Risk Assessment
   - **Read:**
-    - WHO. “Module 3: Identifying hazards and hazardous events.” In: *Water safety plan manual*. 2023. **pp. 39-46**
+    -WHO. “Module 3: Identifying hazards and hazardous events.” In: *Water safety plan manual*. 2023. **pp. 39-46**
     - WHO. “Module 4: Validating existing control measures and assessing risks.” In: *Water safety plan manual*. 2023. **pp. 47-58 and 132-133**
     - WHO. "Identifying Hazardous Events.” In: *A Guide to Equitable Water Safety Planning*. 2019. **pp. 17-18.**
 
-- 
-
-  - **Wednesday, March 11**
-
-  - PFAS
-
-    **Guest lecture:** Dr. Kelsey Schreiber, Colorado Department of Public Health & Environment
-
-  - **Read:** Baluja et al. "PFAS-contaminated drinking water harms infants." 2025. *PNAS.*
-
-    **Read:** Teodoro et al. "[Opinion: Why PFAS Policymakers Should Read Past The Abstract](https://www.wateronline.com/doc/opinion-why-policymakers-should-read-past-the-abstract-0001?utm_source=linkedin&utm_medium=social&utm_campaign=connect-fte-022526)." 2025. *Water Online.*
-
-    Blog post assignment **due** Sunday March 15 by midnight
 :::
+
+## Part 3. PFAS and Emerging Water Quality Risks
 
 ### Week 10
 
 ::: {.list-table header-rows="0"}
 - 
 
-  - **Monday, March 16**
-  - SPRING BREAK
-  - None
+  - **Tuesday, March 9**
+  - Intro to Per- and polyfluoroalkyl substances 
+  - **Read:** "Introduction. Forever and Everywhere", "Chapter 1. A Glorious Future", and "Chapter 3. So Many Ailments" in *Poisoning the Well*. 2025. *pp. 1-32*. 
 
 - 
 
-  - **Wednesday, March 18**
-  - SPRING BREAK
-  - None
+  - **Thursday, March 11**
+  - PFAS & Landfills
+  - **Read:** 
+    - "Chapter 4. All Settled?" in *Poisoning the Well*. 2025. *pp. 47-63*. 
+    - Landfills: TBD
+
 :::
 
 ### Week 11
@@ -240,25 +219,17 @@ tbl-colwidths: [20,20,60]
 ::: {.list-table header-rows="0"}
 - 
 
-  - **Monday, March 23**
+  - **Tuesday, March 16**
+  - SPRING BREAK
+  - None
 
-  - Wastewater Impacts on Drinking Water
-
-  - **Read:** Focazio et al. “A national reconnaissance for pharmaceuticals and other organic wastewater contaminants in the United States — II) Untreated drinking water sources.” 2008. *Science of the Total Environment.*
-
-    In class activity [link](https://docs.google.com/spreadsheets/d/1GZu6jFdaMHvQDNb37rGeoY5Kh1062Nnm5raJaiHvlwk/edit?usp=sharing)
 
 - 
 
-  - **Wednesday, March 25**
+  - **Thursday, March 18**
+  - SPRING BREAK
+  - None
 
-  - **Field Trip**
-
-    Wastewater Treatment Plant Tour
-
-  - **Due:** Field trip waiver
-
-    WSP Module 3/4 **due** Sunday March 29 by midnight
 :::
 
 ### Week 12
@@ -266,29 +237,49 @@ tbl-colwidths: [20,20,60]
 ::: {.list-table header-rows="0"}
 - 
 
-  - **Monday, March 30**
-
-  - Microplastics
-
-  - In class activity [instructions](https://o365coloradoedu-my.sharepoint.com/:b:/g/personal/rimu9311_colorado_edu/IQC7yZAlVQ09R59I7AqUMbHAAf9cZS-Eb9UsFrdG-HD8DiY?e=UdsZhM)
-
-    Whiteboard [link](https://o365coloradoedu-my.sharepoint.com/:wb:/g/personal/rimu9311_colorado_edu/IQCrphE8hZ1dQbES716NFuo_AUsVnc01FotPqk9xbnTQ2rU?e=PXo60s)
+  - **Tuesday, March 23**
+  - WSP Workday: Hazards & Risks
+  - **Read:** Steingraber. “Chapter 9: water.” 2010. In: *Living Downstream*.
+    **Watch:** *The Devil We Know* (2018) or *Dark Waters* (2019)
 
 - 
 
-  - **Wednesday, April 1**
-  - Fluoride
-  - **Read:** Taylor et al. “Fluoride Exposure and Children’s IQ Scores: A Systematic Review and Meta-Analysis.” 2025. *JAMA Pediatrics.*
+  - **Thursday, March 25**
+  - PFAS and Firefighting Foam
+  -**Read:** 
+    - "Chapter 5. Miracle Foam" in *Poisoning the Well*. 2025. *pp. 65-80*. 
+    - Fire fighting foam: TBD
+    WSP Module 3/4 **due** Sunday March 28 by midnight
+    
 :::
-
-## Part 3. Improving Water Quality
 
 ### Week 13
 
 ::: {.list-table header-rows="0"}
 - 
 
-  - **Monday, April 6**
+  - **Tuesday, March 30**
+  - C8 Health Project
+  - **Read:**
+    -"Chapter 6. Boots on the Ground" in *Poisoning the Well*. 2025. **pp. 81-94**. 
+    -[Hoffman et al. "Private Drinking Water Wells as a Source of Exposure to Perfluorooctanoic Acid (PFOA) in Communities Surrounding a Fluoropolymer Production Facility." 2011. *Environmental Health Perspectives*.](https://pubs.acs.org/evhpaz/article/119/1/92/5241346/Private-Drinking-Water-Wells-as-a-Source-of)
+
+- 
+
+  - **Thursday, April 1**
+  - PFAS Community Responses
+  - **Read:**
+    - TBD
+:::
+
+## Part 4. Improving Water Quality
+
+### Week 14
+
+::: {.list-table header-rows="0"}
+- 
+
+  - **Tuesday, April 6**
   - WSP Workday - Improvements
   - **Read:**
     - WHO. “Module 5: Planning for improvement.” In: *Water safety plan manual*. 2023. **pp. 59-66**
@@ -296,36 +287,12 @@ tbl-colwidths: [20,20,60]
 
 - 
 
-  - **Wednesday, April 8**
-  - Technology, Innovation, & Investment
-  - **Read:**
-    - Sedlak. “How Development of America’s Water Infrastructure Has Lurched Through History.” 2019. *Trend Magazine.*
-    - Water reuse (TBD)
-    - WSP Module 5 **due** Sunday April 12 by midnight
-:::
-
-### Week 14
-
-::: {.list-table header-rows="0"}
-- 
-
-  - **Monday, April 13**
-  - POU/POE Systems
+  - **Thursday, April 8**
+  - POU/POE systems
   - **Read:**
     - Mulhern. "[Should I filter my water?](https://www.equalwaterlab.com/p/should-i-filter-my-water)" 2025.
     - Mulhern et al. "User experience of point-of-use water treatment for private wells in North Carolina: Implications for outreach and well stewardship." 2022.
-
-- 
-
-  - **Wednesday, April 15**
-
-  - Pick a Question
-
-  - Sign up for a question [here](https://o365coloradoedu-my.sharepoint.com/:x:/g/personal/rimu9311_colorado_edu/IQBLs9YtNN3nTq3TV-eAB_tlATAZV43E5LQZF0DvAPUrpzk)
-
-    Create one slide answering your question [here](https://o365coloradoedu-my.sharepoint.com/:p:/g/personal/rimu9311_colorado_edu/IQAMQdtKqaeKTJtSGiOKR-c8Adly8OSOm7hPq2J6M8nMUs0)
-
-    WSP Lightning Talk slides **due** Sunday April 19 by midnight
+    
 :::
 
 ### Week 15
@@ -333,15 +300,20 @@ tbl-colwidths: [20,20,60]
 ::: {.list-table header-rows="0"}
 - 
 
-  - **Monday, April 20**
-  - Lightning Talk Presentations
-  - Sign up [here](https://o365coloradoedu-my.sharepoint.com/:x:/g/personal/rimu9311_colorado_edu/IQBczEjbMFz1T5poMeDgmF7cAYpXAiYHEBr6-uKC97G16RE)
-
+  - **Tuesday, April 13**
+  - Book Club Day
+  - **Read:** Finish chosen book and come prepared to discuss
+  
 - 
 
-  - **Wednesday, April 22**
-  - Lighting Talk Presentations
-  - Sign up [here](https://o365coloradoedu-my.sharepoint.com/:x:/g/personal/rimu9311_colorado_edu/IQBczEjbMFz1T5poMeDgmF7cAYpXAiYHEBr6-uKC97G16RE)
+  - **Thursday, April 15**
+  - Pick a Question
+  - Sign up for a question [here](https://o365coloradoedu-my.sharepoint.com/:x:/g/personal/rimu9311_colorado_edu/IQBLs9YtNN3nTq3TV-eAB_tlATAZV43E5LQZF0DvAPUrpzk)
+
+    Create one slide answering your question [here](https://o365coloradoedu-my.sharepoint.com/:p:/g/personal/rimu9311_colorado_edu/IQAMQdtKqaeKTJtSGiOKR-c8Adly8OSOm7hPq2J6M8nMUs0)
+  
+    WSP Lightning Talk slides **due** Sunday April 18 by midnight
+
 :::
 
 ### Week 16
@@ -349,15 +321,28 @@ tbl-colwidths: [20,20,60]
 ::: {.list-table header-rows="0"}
 - 
 
-  - **Wednesday, April 29**
-
-    4:30 - 7:00 p.m.
-
-  - Final Exam Period
-
-    Lightning Talk Presentations
-
+  - **Tuesday, April 20**
+  - Lighting Talk Presentations
   - Sign up [here](https://o365coloradoedu-my.sharepoint.com/:x:/g/personal/rimu9311_colorado_edu/IQBczEjbMFz1T5poMeDgmF7cAYpXAiYHEBr6-uKC97G16RE)
+  
+-
 
+  - **Thursday, April 22**
+  - Lighting Talk Presentations
+  - Sign up [here](https://o365coloradoedu-my.sharepoint.com/:x:/g/personal/rimu9311_colorado_edu/IQBczEjbMFz1T5poMeDgmF7cAYpXAiYHEBr6-uKC97G16RE)
+  
+     Blog post assignment **due** Sunday May 2 by midnight
+  
+:::
+
+### Week 17
+
+::: {.list-table header-rows="0"}
+- 
+
+  - **Thursday, April 29**
+    4:30 - 7:00 p.m.
+  - Final Exam Period | Lightning Talk Presentations
+  - Sign up [here](https://o365coloradoedu-my.sharepoint.com/:x:/g/personal/rimu9311_colorado_edu/IQBczEjbMFz1T5poMeDgmF7cAYpXAiYHEBr6-uKC97G16RE)
     **Due:** Final written Water Safety Plan report
 :::
