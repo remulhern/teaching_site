@@ -92,7 +92,7 @@ tbl-colwidths: [20,20,60]
     
 :::
 
-## Part 2: Water Systems, Lead, & the Flint Water Crisis
+## Part 2: Aging Systems, Lead, & the Flint Water Crisis
 
 ### Week 5
 
@@ -148,6 +148,7 @@ tbl-colwidths: [20,20,60]
   - **Thursday, February 18**
   - In-class Lead Analysis + WSP Workday: Describing the System
   - **Read:** [Peiper, Tang, and Edwards. "Flint Water Crisis Caused By Interrupted Corrosion Control: Investigating 'Ground Zero' Home". 2017. *Environmental Science & Technology*.](https://doi.org/10.1021/acs.est.6b04034) 
+    
     **1st half of class to bring water samples for analysis**
 
 :::
@@ -160,6 +161,7 @@ tbl-colwidths: [20,20,60]
   - **Tuesday, February 23**
   - In-class Lead Analysis 
   - **Read:** Adhikara et al. “Influence of point-of-use dispensers on lead level assessment in drinking water of a lead pipe-free campus.” 2022. *npj Clean Water*.
+    
     **2nd half of class to bring water samples for analysis**
 
 - 
@@ -187,7 +189,7 @@ tbl-colwidths: [20,20,60]
   - **Thursday, March 4**
   - Risk Assessment
   - **Read:**
-    -WHO. “Module 3: Identifying hazards and hazardous events.” In: *Water safety plan manual*. 2023. **pp. 39-46**
+    - WHO. “Module 3: Identifying hazards and hazardous events.” In: *Water safety plan manual*. 2023. **pp. 39-46**
     - WHO. “Module 4: Validating existing control measures and assessing risks.” In: *Water safety plan manual*. 2023. **pp. 47-58 and 132-133**
     - WHO. "Identifying Hazardous Events.” In: *A Guide to Equitable Water Safety Planning*. 2019. **pp. 17-18.**
 
@@ -201,7 +203,7 @@ tbl-colwidths: [20,20,60]
 - 
 
   - **Tuesday, March 9**
-  - Intro to Per- and polyfluoroalkyl substances 
+  - Intro to PFAS
   - **Read:** "Introduction. Forever and Everywhere", "Chapter 1. A Glorious Future", and "Chapter 3. So Many Ailments" in *Poisoning the Well*. 2025. *pp. 1-32*. 
 
 - 
@@ -240,15 +242,17 @@ tbl-colwidths: [20,20,60]
   - **Tuesday, March 23**
   - WSP Workday: Hazards & Risks
   - **Read:** Steingraber. “Chapter 9: water.” 2010. In: *Living Downstream*.
+    
     **Watch:** *The Devil We Know* (2018) or *Dark Waters* (2019)
 
 - 
 
   - **Thursday, March 25**
   - PFAS and Firefighting Foam
-  -**Read:** 
+  - **Read:** 
     - "Chapter 5. Miracle Foam" in *Poisoning the Well*. 2025. *pp. 65-80*. 
     - Fire fighting foam: TBD
+    
     WSP Module 3/4 **due** Sunday March 28 by midnight
     
 :::
@@ -261,8 +265,8 @@ tbl-colwidths: [20,20,60]
   - **Tuesday, March 30**
   - C8 Health Project
   - **Read:**
-    -"Chapter 6. Boots on the Ground" in *Poisoning the Well*. 2025. **pp. 81-94**. 
-    -[Hoffman et al. "Private Drinking Water Wells as a Source of Exposure to Perfluorooctanoic Acid (PFOA) in Communities Surrounding a Fluoropolymer Production Facility." 2011. *Environmental Health Perspectives*.](https://pubs.acs.org/evhpaz/article/119/1/92/5241346/Private-Drinking-Water-Wells-as-a-Source-of)
+    - "Chapter 6. Boots on the Ground" in *Poisoning the Well*. 2025. **pp. 81-94**. 
+    - [Hoffman et al. "Private Drinking Water Wells as a Source of Exposure to Perfluorooctanoic Acid (PFOA) in Communities Surrounding a Fluoropolymer Production Facility." 2011. *Environmental Health Perspectives*.](https://pubs.acs.org/evhpaz/article/119/1/92/5241346/Private-Drinking-Water-Wells-as-a-Source-of)
 
 - 
 
@@ -292,6 +296,8 @@ tbl-colwidths: [20,20,60]
   - **Read:**
     - Mulhern. "[Should I filter my water?](https://www.equalwaterlab.com/p/should-i-filter-my-water)" 2025.
     - Mulhern et al. "User experience of point-of-use water treatment for private wells in North Carolina: Implications for outreach and well stewardship." 2022.
+    WSP Module 5 Draft **due** Sunday April 11 by midnight
+
     
 :::
 
@@ -308,9 +314,7 @@ tbl-colwidths: [20,20,60]
 
   - **Thursday, April 15**
   - Pick a Question
-  - Sign up for a question [here](https://o365coloradoedu-my.sharepoint.com/:x:/g/personal/rimu9311_colorado_edu/IQBLs9YtNN3nTq3TV-eAB_tlATAZV43E5LQZF0DvAPUrpzk)
-
-    Create one slide answering your question [here](https://o365coloradoedu-my.sharepoint.com/:p:/g/personal/rimu9311_colorado_edu/IQAMQdtKqaeKTJtSGiOKR-c8Adly8OSOm7hPq2J6M8nMUs0)
+  - Sign up for a question [here](https://o365coloradoedu-my.sharepoint.com/:x:/g/personal/rimu9311_colorado_edu/IQBLs9YtNN3nTq3TV-eAB_tlATAZV43E5LQZF0DvAPUrpzk) and create one slide answering your question [here](https://o365coloradoedu-my.sharepoint.com/:p:/g/personal/rimu9311_colorado_edu/IQAMQdtKqaeKTJtSGiOKR-c8Adly8OSOm7hPq2J6M8nMUs0)
   
     WSP Lightning Talk slides **due** Sunday April 18 by midnight
 
@@ -331,7 +335,7 @@ tbl-colwidths: [20,20,60]
   - Lighting Talk Presentations
   - Sign up [here](https://o365coloradoedu-my.sharepoint.com/:x:/g/personal/rimu9311_colorado_edu/IQBczEjbMFz1T5poMeDgmF7cAYpXAiYHEBr6-uKC97G16RE)
   
-     Blog post assignment **due** Sunday May 2 by midnight
+     Blog post assignment **due** Sunday April 25 by midnight
   
 :::
 
@@ -344,5 +348,6 @@ tbl-colwidths: [20,20,60]
     4:30 - 7:00 p.m.
   - Final Exam Period | Lightning Talk Presentations
   - Sign up [here](https://o365coloradoedu-my.sharepoint.com/:x:/g/personal/rimu9311_colorado_edu/IQBczEjbMFz1T5poMeDgmF7cAYpXAiYHEBr6-uKC97G16RE)
+  
     **Due:** Final written Water Safety Plan report
 :::
