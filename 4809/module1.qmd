@@ -1,0 +1,26 @@
+---
+title: "Module 1"
+---
+
+::: callout-important
+Read the complete project description first here: [Assignment Overview](./wsp-overview.qmd)
+:::
+
+# 🤝 Module 1 - Assemble the Team
+The first step of developing the Water Safety Plan is to assemble your team. Although you will ultimately carry out the whole Water Safety Plan on your own for the purposes of this class, think through who you would recruit to be on the team if you were developing this plan in real life. Research the key people who have a say in the provision, financing, regulation, operation, treatment, and use of the water supply. This could include the mayor, the director of the water treatment plant, county or state health officials, local water treatment operators, and others. Below are some pointers for going through this process. For additional guidance, refer to the WHO Water Safety Plan Manual, pages 21 through 28.
+
+- **Make it specific.** Think about the different users of water in your specific system and/or the catchment. Depending on the needs of your area, you may want to have stakeholders from different user groups (such as community groups, schools, hospitals, or homeowners) or industry groups that might impact water quality in the catchment (such as agriculture or manufacturing). Who you include in your team is up to you, but it should thoughtfully consider the unique needs of your town.
+
+- **Use a equity lens.** Make sure you consider equitable representation of all user groups to make sure important stakeholders aren't left out of the planning process. Consider who needs to be represented on the team for both **procedural** and **distributive** justice. 
+
+- **Find the little details.** Find out who these people are by name and identify their credentials and their role. This information will not always be online. You will likely need to call your water utility or local city mayor's office or whatever other entity. Ask who is in charge of water supply and water quality. Ask if you can talk with them and learn about what they do. Explain that you are a student doing a class project on water safety planning. 
+
+- **Justify each member on the team.** Include a few sentences or a short paragraph about each person included in the team, why they are included, and what their role would be in developing the plan.
+
+# Submission Requirements
+- Format your Module 1 draft as a Technical Memo using the template:
+  - Microsoft Word versionDownload Microsoft Word version
+  - Google Docs versionLinks to an external site. (Go to File / Make a copy)
+- Specify your "client" as the water supplier in your hometown that you are developing the Water Safety Plan for and include yourself as the WSP team lead. 
+- Develop a table like the one shown in the Module 1 Template of the WHO's Water Safety Planning "Toolbox" provided in Capstone Project Resources.
+- Submit your draft as a PDF on Canvas.

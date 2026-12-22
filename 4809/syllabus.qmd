@@ -23,7 +23,7 @@ Should you trust your drinking water? Why or why not? Along the way we will ask,
 
 #### How will this course challenge how I think? 
 
-Toni Morrison famously wrote, "All water has a perfect memory and is forever trying to get back to where it was." Although Morrison was writing about flooding, the idea of water's memory applies to water quality, too. The science of water quality reveals much about the relationship between humans and the environment. Water carries with it a record of its path, from its source all the way to the tap you drink from. This class will challenge you to think critically about water's journey along that whole path, including the hazards and risks along the way, the systems of governance and engineering that mediate that risk, and the implications of that circuitous journey on the health of the communities dependent on it. 
+Toni Morrison famously wrote, "All water has a perfect memory and is forever trying to get back to where it was." She was writing about flooding, but the idea of water's memory applies to water quality, too. The science of water quality reveals much about the relationship between humans and the environment. Water carries with it a record of its path, from its source all the way to the tap you drink from. This class will challenge you to think critically about water's journey along that whole path, including the hazards and risks along the way, the systems that mediate that risk, and the implications of that circuitous journey on the health of the communities dependent on it. 
 
 #### What will I learn to *do* in this course?
 
@@ -65,23 +65,24 @@ By the end of this course, you should be able to:
 
 #### Find my office!
 
-The easiest assignment of your life will be to simply [set up an appointment](https://zcal.co/rmulherncu/findme) and come introduce yourself (in person!) within the first three weeks of the semester (by January 30). The assignments in this class will be open ended and will require you to ask for help when you get stuck, so I want you to be familiar with where to find me and how to set up an appointment. You can also come visit in pairs or small groups. Just come say hello.
+[Set up an appointment](https://zcal.co/rmulherncu/findme) and come introduce yourself (in person!) within the first four weeks of the semester (by January 29). The assignments in this class will be open ended and will require you to ask for help when you get stuck, so I want you to be familiar with where to find me and how to set up an appointment. You can also come visit in pairs or small groups. Just come say hello.
 
-- **Due date:** January 30
+- **Due date:** January 29
 
 #### Readings
 
-There is an enormous amount of “noise” about water quality and health risks today. Water quality concerns frequently make the headlines, but news sources and social media often sensationalize the issues for the public without a thorough understanding of the science. In contrast, the readings in this course will mostly consist of peer-reviewed, scientific journal articles or other primary sources. Learning to read, interpret, and synthesize primary scientific research is itself an essential skill for environmental professionals today to cut through the noise and be trusted “translators” of technical scientific information. Thus, you will be expected to read and come to class prepared to discuss one full-length journal article or other scholarly work assigned each week.
+The readings in this course are mostly structured around the three books listed above that tell three different water quality "stories": cholera, lead, and PFAS. You will read chapters from these books, followed by scientific articles that dig deeper into the topic. This combination of journalistic and scholarly work is designed to help you think critically about both the story-telling and the science. You will choose one of these books to read in its entirety by the end of the semester. You will also be expected to read practitioner-focused documents around Water Safety Planning to support your capstone project. 
 
 #### In-Class Writing Assignments
 
 Daily in-class writing assignments will be given about each reading. These will consist of a few questions about the study and/or connections to other readings to prompt you to think reflect and critically about the day's material. These will provide the basis for in-class discussions and make up a large proportion of your participation grade. I will collect your reflections randomly during the semester and grade them for the quality of the reflections. 
 
+- **Required:** You are required to keep a dedicated notebook for the in-class reflections during this course. I will collect the whole notebook when I collect your reflections. 
 - **Due date:** Weekly (collected randomly)
 
 #### Campus Lead Testing Project \[In class\]
 
-As part of a module on lead in drinking water in this course, we will be working with CU Environmental Health and Safety (EHS) and Facilities Management to screen taps on campus for potential lead concerns. The class will work together to “crowdsource” water samples, analyze the results in class, and communicate the results with EHS and Facilities Management.
+As part of a module on lead in drinking water in this course, we will work with CU Environmental Health and Safety (EHS) and Facilities Management to screen taps on campus for potential lead concerns. The class will work together to “crowd source” water samples, analyze the results in class, and communicate the results with EHS and Facilities Management.
 
 - **Due date:** First half of class Thursday February 18 | Second half of class Tuesday February 23
 
@@ -112,31 +113,31 @@ You will be evaluated based on your participation in class, the blog post assign
 +--------------------------------------------------------+----------------------+
 |                                                        |                      |
 +========================================================+======================+
-| ##### **Informed Participation**                       | ##### **35 points**  |
+| ##### **Informed Participation**                       | ##### **50 points**  |
 +--------------------------------------------------------+----------------------+
 | Office hours visit                                     | 1 point              |
 +--------------------------------------------------------+----------------------+
-| Class attendance and active engagement                 | 10 points            |
+| Class attendance and active engagement                 | 25 points            |
 +--------------------------------------------------------+----------------------+
-| Graded in-class writing assignment (3 points each)     | 18 points            |
+| Graded in-class writing assignments                    | 20 points            |
 +--------------------------------------------------------+----------------------+
-| Lead in water sample collection & analysis             | 6 points             |
+| Lead in water sample collection & analysis             | 4 points             |
 +--------------------------------------------------------+----------------------+
-| ##### **Capstone Water Safety Plan (WSP)**             | ##### **65 points**  |
+| ##### **Capstone Water Safety Plan (WSP)**             | ##### **50 points**  |
 +--------------------------------------------------------+----------------------+
 | WSP Module 1 Draft - Assemble the Team                 | 5 points             |
 +--------------------------------------------------------+----------------------+
-| WSP Module 2 Draft - Describe the System               | 5 points             |
+| WSP Module 2 Draft - Describe the System               | 5  points            |
 +--------------------------------------------------------+----------------------+
-| WSP Module 3/4 Draft - Identify Hazards & Assess Risks | 10 points            |
+| WSP Module 3/4 Draft - Identify Hazards & Assess Risks | 5 points             |
 +--------------------------------------------------------+----------------------+
 | WSP Module 5 Draft - Improvement Plan                  | 5 points             |
 +--------------------------------------------------------+----------------------+
 | Final Written Water Safety Plan                        | 10 points            |
 +--------------------------------------------------------+----------------------+
-| Lightning Talk Presentation                            | 15 points            |
+| Lightning Talk Presentation                            | 10 points            |
 +--------------------------------------------------------+----------------------+
-| WSP Blog Post                                          | 15 points            |
+| WSP Blog Post                                          | 10 points            |
 +--------------------------------------------------------+----------------------+
 | ##### **TOTAL:**                                       | ##### **100 points** |
 +--------------------------------------------------------+----------------------+
@@ -162,7 +163,7 @@ The number of points you earn will be converted to a letter grade as follows:
 
 #### Attendance
 
-Attendance is included in your course participation grade. Please come on time and prepared. You are allowed [**three**]{.underline} absences for any reason over the course of the semester – no questions asked. Please do not email me regarding your three absences. If you need to miss additional class time beyond your three allowed absences for health-related reasons or religious observations, please let me know via email before class when possible.
+Attendance is included in your course participation grade. Please come on time and prepared. You are allowed [**two**]{.underline} absences for any reason over the course of the semester – no questions asked. Please do not email me regarding your three absences. If you need to miss additional class time beyond your three allowed absences for health-related reasons or religious observations, please let me know via email before class when possible.
 
 #### Late Work
 
@@ -174,7 +175,7 @@ The best way to receive help in this course is to set up an appointment during m
 
 #### Devices in Class
 
-We all struggle these days with the ways in which our devices distract us. Research shows that [distractions can significantly decrease IQ](https://www.scientificamerican.com/article/distractions-lower-our-iq/) and lead to worse academic performance. If you are in class while multitasking or checking social media, you are not actually *learning* anything at all. The technology policy in class is thus designed to support your attention to each other and the course material. Cell phones and laptops should be kept out of sight unless as directed for specific activities. If you have an academic accommodation or other specific reason that would require a device during class, I am happy to make exceptions. Please just come talk to me ahead of time. **You are strongly encouraged to keep a physical pen-and-paper notebook**. Pen and paper can’t distract you like a computer can and writing by hand has been shown to have [cognitive benefits](https://doi.org/10.17239/jowr-2015.07.02.1) that aid with memory and recall.
+We all struggle these days with the ways in which our devices distract us. Research shows that [distractions can significantly decrease IQ](https://www.scientificamerican.com/article/distractions-lower-our-iq/) and lead to worse academic performance. If you are in class while multitasking or checking social media, you are not actually *learning* anything at all. The technology policy in class is thus designed to support your attention to each other and the course material. Cell phones and laptops should be kept out of sight unless as directed for specific activities. Please just come talk to me ahead of time. **You are required to keep a physical pen-and-paper notebook**. Pen and paper can’t distract you like a computer can and writing by hand has been shown to have [cognitive benefits](https://doi.org/10.17239/jowr-2015.07.02.1) that aid with memory and recall. If you have an academic accommodation or other specific reason that would require a device during class, I am happy to make exceptions.
 
 #### Plagiarism
 

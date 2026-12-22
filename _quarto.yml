@@ -44,6 +44,10 @@ website:
         - ai_policy.qmd
         - 4809/syllabus.qmd
         - 4809/schedule.qmd
+        - section: "Water Safety Plan Project"
+          contents:
+            - 4809/wsp-overview.qmd
+            - 4809/module1.qmd
         - 4809/student_work.qmd 
         # navigation items
         
