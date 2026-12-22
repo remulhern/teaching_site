@@ -1,0 +1,82 @@
+---
+title: "Module 2"
+---
+
+::: callout-important
+Read the complete project description first here: [Assignment Overview](./wsp-overview.qmd)
+:::
+
+## Describe the System
+Once your team is assembled, the second step of any Water Safety Planning process is to "describe" the system. For this module, you will research the entire process that water goes through from source to tap. The "system" is more than just the water treatment plant or the pipes that bring it to households; it includes the natural environment as well. You need to be able to articulate and map out each of the steps to then systematically evaluate the hazards and risks at each of those steps in the subsequent modules.
+
+## Requirements
+
+Describing the system will look different for everyone, depending on the size and context of the system. A household on a private well will have a much simpler system than a household served by a major municipal water provider that serves millions of people. The process by which you seek out and gather this information will also look different for each type of system and context. However, the basic requirements remain the same. Module 2 should contain the following items:
+
+1. **An organized, written description of the system** documenting how the system works, and your sources of information. A complete list of details that can be included is on page 30 of the Water safety plan manualDownload Water safety plan manual and tips for what to look for for different system types can be found in the Module 2 supplementary checklistDownload Module 2 supplementary checklist. At a minimum, make sure to include information about:
+   - the size of the water system and general "service area" (i.e., who all does it include? how many people are served?)
+   - the major water users in the system (e.g., households, schools, hospitals, industry, etc.), following up on your research from Module 1
+   - the characteristics of the water source/catchment area -- where does the water come from? how big is the catchment? what is upstream?
+   - the various sources the system relies on (many water systems have several)
+   - the treatment processes used, if any
+   - the condition of the distribution system (or the household plumbing if a private well)
+   - water quality targets/requirements
+   - known or past problems (this could include climate change-related challenges with certain water sources)
+   - remaining uncertainties about parts of the system, i.e., if you can't find information about something, don't just leave it out, document what you were able to find, what the obstacles were, any assumptions you make, and the implications of the missing information in developing the Water Safety Plan. See p. 34 of the manual for guidance on handling uncertainty.
+
+2. **A system map** showing the following information. This can either be conceptual such as the example should in the Water safety plan manual Figure 2.1 (p. 32) or to scale using a mapping software such as Google Earth or ArcGIS.
+  - location of all sources and storage
+  - location of treatment plant(s)
+  - approximate service area
+  - location of key water users
+  - location of key hazards already known at this stage (to be continued in Module 3)
+  
+
+3. **A diagram of the system treatment processes**, if applicable, conceptually showing each treatment process that water goes through sequentially (see example in Figure 2.2 of the manual, p. 32). If no treatment is in place, such as could be the case for a private well, document that as well.
+
+4. **A statement defining the scope** of the WSP for the subsequent modules. If your hometown is served by a very large water utility with many different water sources (e.g., multiple groundwater sources, multiple reservoirs, purchasing water from a neighboring utility, etc.) then you may narrow the scope of your Water Safety Plan for the remaining modules (3, 4, and 5) to just one source. If you choose to do so, you must provide a statement in Module 2 to justify which source you choose and why. You may choose one source over another because of its importance to the system, or due to more information being available for that source. This statement is not necessary for small systems with a single water source and/or private wells.
+
+## Additional Guidelines
+
+As you compile this information, also follow the guidelines below:
+
+- Conduct an online literature review. Gather as much information as you can about the system from online documents. This could include engineering reports or a "Master Plan" published by the water provider, a Consumer Confidence Report sent to water customers, social media posts from water companies, blogs or reports from nonprofit groups that have a stake in the water supply, documents published state or county health agencies that oversee water quality, or even newspaper articles describing past changes to the water system or water quality events. Be exhaustive in your search. Do not just settle for one single document.
+
+- Ask questions. Follow up your online "literature review" with primary research of your own. Call your water utility or others who you identified on your "team" in Module 1 to ask about how the system works or clear up gaps. If you live nearby and have an opportunity to visit the water supply or the water treatment plant, do so! Take pictures and include them in your report if you can. If you are doing your project on a family well, try to obtain pictures of the bore hole, water line and any treatment that is installed. Ask your family members what they know and if they can take pictures for you if you live far away. This process will look different for everyone, but I expect you to make an effort to do some digging of your own and not just rely on what you can find online (see the ideas in section 2.2.2 on p. 32 of the manual on confirming the accuracy of the system description with site visits and follow up interview).
+
+- Consider equity. Be sure to include an equity lens in your description of the system. Ask -- who is potentially left out? Are there areas in your town that are not connected or are under served? What are those barriers to access?
+
+- Follow the guidance manual. Follow the tips on p. 34 of the guidance manual about minimizing duplicate information and data "dumping" with no analysis. Don't overwhelm the document with extraneous details. Be concise and zero in on the most important information relevant to water safety. Follow these General Tips from the guidance manual:
+
+::: list-table
+
+- 
+
+  - Avoid
+  - Instead
+  
+-
+
+  - Excessively long system descriptions that are unlikely to be read or used. 
+  - Maximize the use of images, diagram, and tables to succinctly provide the information
+  
+- 
+  
+  - Unnecessary information
+  - Ensure that everything in the system description helps to provide a realistic understanding of how the system works
+  
+-
+
+  - Omitting problems
+  - Be honest about known problems, because Modules 3 & 4 need this understanding
+  
+- 
+
+  - Limiting the description to physical assets
+  - Describe the process and management systems, in addition to the equipment and infrastructure
+  
+:::
+
+## Resources:
+
+- EPA's water system service area boundary map: https://www.epa.gov/ground-water-and-drinking-water/community-water-system-service-area-boundaries?tab=mapLinks to an external site.
