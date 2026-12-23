@@ -49,6 +49,8 @@ website:
             - 4809/wsp-overview.qmd
             - 4809/module1.qmd
             - 4809/module2.qmd
+            - 4809/module3-4.qmd
+            - 4809/module5.qmd
         - 4809/student_work.qmd 
         # navigation items
         

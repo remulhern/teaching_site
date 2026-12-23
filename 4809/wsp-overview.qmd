@@ -5,7 +5,7 @@ format:
     toc: true
 ---
 
-## 🚰 Summary
+## Summary
 
 Your capstone project will be to develop a Water Safety Plan for your hometown. A Water Safety Plan is a systematic framework developed by the World Health Organization (WHO) to assess and mitigate risks that could affect a drinking water supply system. It has been used in many countries around the world to improve the safety of drinking water supplies (although it is not often used in the U.S., as we will discuss). It is simple enough for any community to be able to complete while still being a rigorous framework that can be adapted to very complex systems.
 
@@ -17,17 +17,15 @@ Note on working in pairs: If you work in pairs, you must both be from (or have l
 
 Note on private wells: If you grew up in a rural area on a private well not connected to a community water system, you may choose to either develop a Water Safety Plan for your own home and think of it as its own system OR research the nearest community water system in the area. 
 
-## 📄 Deliverables
+## Deliverables
 This project will be structured as if it were a formal contract with an environmental consulting firm with specific deliverables. These often take the form of one final, summary report due at the end of the project, with smaller, intermediate reports (often called Technical Memos) due along the way to demonstrate progress toward the goal. You will thus turn in a draft "Technical Memo" for each module as we progress through the semester. Each module of the Water Safety Plan discussed below should be formatted according to the Tech Memo template provided in the Capstone Project Resources module. You should think of it like a formal deliverable to the town or water system as your client.
 
 Your final deliverable will consist of all your draft Tech Memos compiled into a polished report at the end of the semester. You will be provided feedback on your draft Tech Memos that you will be expected to incorporate into the final Water Safety Plan. Format the final report using the same Tech Memo template but title it "Final Water Safety Plan."
 
-## ✍️ Citations
-Cite all your sources using a reference manager such as Mendeley, Zotero, or other preferred tool. Using the Harvard citation style noted in the syllabus: Harvard style guideLinks to an external site.
-
 Click on the links below for specific instructions on each module:
-Module 1 - Assembling the Team
-Module 2 - Describe the System
-Module 3/4 - Identify Hazards & Assess Risks
-Module 5 - Improvement Plan
+
+  - **Module 1** - [Assemble the Team](./module1.qmd)
+  - **Module 2** - [Describe the System](./module2.qmd)
+  - **Module 3/4** - [Identify Hazards & Assess Risks](./module3-4.qmd)
+  - **Module 5** - [Improvement Plan](./module5.qmd)
 

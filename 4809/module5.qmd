@@ -1,0 +1,40 @@
+---
+title: "Module 5"
+---
+
+::: callout-important
+Read the complete project description first here: [Assignment Overview](./wsp-overview.qmd)
+:::
+
+## Improvement Planning
+The final step of your Water Safety Plan is to recommend potential strategies to minimize risks to the system and improve water quality. Following the guidance for Module 5 in the Water safety plan manual, you need to:
+
+1. Identify the highest priority hazards needing additional control measures based on your risk assessment in Module 4. As discussed in section 5.2.1 of the manual, you must select and document how you chose to prioritize risks, whether by your own "expert judgment" or by using threshold risk score/category. For this assignment, you must select at least 3 hazards for potential improvement.
+
+2. Develop a recommended improvement plan. As discussed in section 5.2.2 of the manual, "decide what new or strengthened control measures are required and develop an improvement plan." Your improvement plan does not need to include a specific timeline or estimated dollar amounts, but you must at least include the following for each proposed improvement action: 
+
+   - the specific improvement action needed;
+   - which issue the improvement arises from;
+   - the proposed agency or organization responsible for the improvements;
+   - the estimated cost of the improvement on a low, medium or high scale;
+   - the proposed timeline of the improvement actions (i.e., within how many months should the proposed action(s) take place?)
+   - validation notes for the proposed improvement action(s) (i.e., how do we know that the proposed approach will be effective? Cite any relevant scientific literature, data, or past reports indicating why the proposed action was chosen);
+   - any potential new risks that might need to be addressed as a result of the improvement (see the example on p. 61 of the manual);
+   - potential equity considerations of the proposed improvement and measures to avoid any unintentional harm or discrimination for vulnerable groups.
+
+## Additional Guidelines
+
+Two additional recommendations when considering and proposing potential improvement actions: First, as discussed in section 2e of the Guide to Equitable Water Safety Planning, try to recommend control measures that address the root causes of a hazard, especially when they are related to potential equity concerns. As it relates to equity, this requires you to understand (or at least infer, for the purposes of this assignment) the underlying causes of disparities, discrimination, or vulnerability within the system.
+
+Second, wherever possible consider whether a progressive or step-wise action plan would be appropriate. For example, are there any immediate "low-cost/no-cost" or "no-regret/low-regret" actions that could be taken to immediately mitigate the risks (or acute equity concerns) while a longer term plan is enacted that addresses root causes? Your proposed improvement plan for a single hazard may be a multi-part plan such as the example in box 5.1 of the manual (p. 65).
+
+## Submission Requirements
+Submit your work as a formal Technical Memo as you did for the previous modules. Do not yet compile all the previous modules together. I only want to see Modules 5 in this Technical Memo.
+
+- In the TM, you should have the following main sections:
+  - **Introduction:** Highlight the purpose and goals of the document 
+  - **Prioritization Approach:** Document the method used for prioritizing hazards for the improvement plan. Did you select all the "high" risk hazards? Did you select hazards based on a risk score cutoff? Did you use your judgment based on the local needs? Did you choose based on equity concerns?
+   - **Improvement Plans:** Document your proposed improvements. Make sure to clearly reference which hazard you are addressing in risk assessment table from Module 3/4. 
+- Submit your draft as a PDF.
+- Cite all your sources using a reference manager such as Mendeley, Zotero, or other preferred tool. Using the [Harvard citation style](www5.open.ac.uk/library/referencing-and-plagiarism/quick-guide-to-harvard-referencing-cite-them-right) noted in the syllabus. (A URL is not an author!)
+- Remember - it is not acceptable to use any AI-generated text as your own writing.

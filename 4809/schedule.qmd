@@ -21,9 +21,7 @@ tbl-colwidths: [20,20,60]
 - 
 
   - **Thursday, January 7**
-
   - Course Intro
-
   - **Read:** Pick one (or all three!):
     - Cloud, John. 2009. [“Study: Doodling Helps You Pay Attention.”](https://time.com/archive/6933247/study-doodling-helps-you-pay-attention/)
     - Morris, Giles. 2009. [“If you only do one thing this week, avoid multitasking.”](https://www.theguardian.com/money/2009/oct/05/avoid-multitasking)

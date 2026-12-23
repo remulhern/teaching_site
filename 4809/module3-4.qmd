@@ -1,0 +1,170 @@
+---
+title: "Module 3/4"
+---
+
+::: callout-important
+Read the complete project description first here: [Assignment Overview](./wsp-overview.qmd)
+:::
+
+## Identify Hazards and Assess Risks
+
+The next step of your Water Safety Plan is to identify potential hazards to drinking water quality throughout the system and to assess the level of risk posed by each of these threats. The instructions below follow the WHO process for Modules 3 and 4 to guide you in developing a semi-quantitative risk assessment to prioritize potential water safety problems. You will use the results of this assessment to inform your recommendations to the water system in Module 5.
+
+### Identify Hazards & Hazardous Events
+
+To start, systematically think about each of the steps that water goes through from source to tap that you outlined in Module 2, and consider potential hazards and hazardous events along the way. Hazardous events are anything that could go wrong within the system that could negatively affect the safety of the water supplied. Consider what, where, and how something could go wrong at each step in the system. Use hazardous events that have occurred in the past to also inform your thinking about what could go wrong in the future.
+
+Write out each of the hazards following the WHO's formula of "X happens because of Y." For example, it is not enough to write "Agricultural activity." You must be specific about what the hazard is and what causes it, i.e., "The source water is contaminated with pesticides (X) because of uncontrolled application in fields surrounding the reservoir and run-off following heavy rain (Y)." Specify whether it is a microbial, chemical, radiological, acceptability, or quantity-related hazard.
+
+Identify a total of at least 5 hazardous events, with at least one for every step of the water system you described in Module 2.
+
+### Assess Risks
+
+Once you have identified the list of key hazards in your area, develop a risk assessment table like the one shown on page 54 of the Water safety plan manualDownload Water safety plan manual. You can use the template in the WHO toolbox hereDownload here. To do so, first fill in the hazards you identified. Then consider what (if any) "control measures" are already in place. This is anything that is designed to mitigate, prevent, or reduce the chances of the hazard occurring. This could be a local watershed protection program, security fencing around a reservoir, water treatment steps, lead service line replacement programs, or anything else.
+
+You must also provide some documentation or evidence for why or how the "control measure" mitigates the hazard in the "Validation notes" column. While in practice, the validation method is often based on real-world observations from the Water Safety Plan team, in this case you will mainly have to rely on existing scientific literature to provide evidence for the control measure's effectiveness. Based on this research, mark whether the control measure is effective or not.
+
+Finally, consider how likely the hazard is to occur and the consequences of it occurring (the severity). Likelihood estimates can be based on past records of frequency, or assumed probabilities of occurrence. Severity can be estimated according to three factors: how much the water quality would be impacted by the event, for how long, and how many people would be exposed. Using a 5x5 risk assessment matrix like the one shown on page 52 of the manual and reproduced below, give a score from 1-5 for the likelihood and severity of each hazard with the control measures in place. Then calculate the final risk value by multiplying the likelihood and severity scores together to give the final risk score.
+
+#### Likelihood
+
+::: list-table
+- 
+
+  - Rating
+  - Description
+  - Definition
+
+- 
+
+  - 1
+  - Very Unlikely
+  - Has not occurred in the past, and it is highly improbable that it will happen in the future.
+
+- 
+
+  - 2
+  - Unlikely
+  - Is possible and cannot be ruled out completely
+
+- 
+
+  - 3
+  - Likely
+  - Is possible and under certain circumstances could happen
+
+- 
+
+  - 4
+  - Very likely
+  - Has occurred in the past and has the potential to happen again
+
+- 
+
+  - 5
+  - Almost certain
+  - Has occurred in the past and is expected to happen again
+  
+:::
+
+#### Severity
+
+::: list-table
+- 
+
+  - Rating
+  - Description
+  - Definition
+
+- 
+
+  - 1
+  - Insignificant
+  - Negligible impact on water quality, acceptability, or quantity
+
+- 
+
+  - 2
+  - Minor
+  - Short term or localized non-compliance, quantity or acceptability issue (not health related)
+
+- 
+
+  - 3
+  - Moderate
+  - Long-term or widespread non-compliance, quantity, or acceptability issue (not health related)
+
+- 
+
+  - 4
+  - Major
+  - Potential long-term health effects
+
+- 
+
+  - 5
+  - Catastrophic
+  - Potential illness or death
+  
+:::
+
+#### 5x5 Risk Assessment Matrix
+
+```{r}
+#| echo: false
+#| message: false
+#| warning: false
+
+library(tidyverse)
+
+likelihood <- tibble(likelihood = 1:5)
+severity <- tibble(severity = 1:5)
+risk_matrix <- cross_join(likelihood, severity)%>%
+  mutate(risk_score = likelihood * severity,
+         risk_category = case_when(risk_score <= 5 ~ "Low (<6)",
+                                   risk_score > 5 & risk_score <= 14 ~ "Medium (6-14)",
+                                   risk_score > 14 ~ "High (>14)"))
+
+risk_matrix%>%
+  mutate(risk_category = factor(risk_category, levels = c("High (>14)", "Medium (6-14)", "Low (<6)")))%>%
+  ggplot(aes(x = severity, y = likelihood))+
+  geom_tile(aes(fill = risk_category),
+            color = "black")+
+  geom_text(aes(label = risk_score),
+            size = 3)+
+  scale_fill_manual(values = c("#F04148", "#FAC84F", "#90BF6D"))+
+  theme_minimal()+
+  theme(axis.title = element_text(face = "bold"),
+        axis.text = element_text(face = "bold"),
+        legend.title = element_text(face = "bold"))+
+  labs(x = "Severity", y = "Likelihood", fill = "Risk Level")
+```
+
+## Resources & Suggestions
+
+For help identifying potential hazards, here are some suggestions:
+
+- Leverage the resources you used for Module 2. Many of you already started to identify hazards in your descriptions of the system.
+- Consult WHO's Module 3 supplementary tool: possible threats to the supply of safe drinking-water for ideas about potential hazards to consider at each step of the system.
+- Look up your watershed using EPA's [How's my waterway? tool](https://mywaterway.epa.gov/) (if in the U.S.).
+  - Look up your water system by zip code and navigate to the "Identified Issues" tab to view the Permitted Dischargers in your system's area.
+- Consider known hazardous waste sites in your watershed using EPA's Enforcement and Compliance History Online (ECHO) [map of hazardous waste facilities](https://echo.epa.gov/facilities/facility-search/results?mediaSelected=rcra).
+- Check out EPA's [Water Quality Indicators map](https://echo.epa.gov/maps/water-quality-indicators/wqimap) to identify known areas of pollution and easily view upstream polluters.
+  - Zoom in on your area and click a point. You can then select to view upstream discharge facilities.
+
+## Submission Requirements
+
+- Submit your work as a formal Technical Memo as you did for Modules 1 and 2. Do not yet compile all the previous modules together. I only want to see Modules 3 & 4 in this Technical Memo.
+- In the TM, you should have the following main sections:
+  - **Introduction:** Highlight the purpose and goals of the document
+  - **Approach:** Summarize the process and the tools you used to identify hazards in the system and briefly review the WHO semi-quantitative risk assessment method.
+  - **Hazards:** Review each of the hazards you identified in depth with local context for why this is a problem.
+  - **Risks:** Discuss the existing control measures for each of the hazards, how/why the likelihood and severity scores were assigned, and the overall results of the assessment.
+  - **Next Steps:** Briefly highlight how you plan to use the risk results in the next step of the Water Safety Plan process.
+- You must include the complete risk assessment table like the example shown in the Water safety plan manual.
+- Submit your draft as a PDF. Cite all your sources using a reference manager such as Mendeley, Zotero, or other preferred tool. Using the Harvard citation style noted in the syllabus: Harvard style guide. (Remember, a URL is not an author!)
+- Remember - it is not acceptable to use *any* AI-generated text in what you submit. While you may use these tools to aid your research and understanding of technical information, you cannot use any AI generated text as your own writing.
+
+## Peer Reviews
+
+You will all be assigned one of your peer's Technical Memos to review before I grade them. Peer reviews will be assigned on the due date and you will have 1 week to revise and resubmit based on your peer's comments. These will be open reviews (i.e., not anonymous) so be respectful and courteous in your comments to each other. In your review: - Check that the person has completed all the requirements and help point out anything missing. - Highlight what they have done well. Provide simple, concrete suggestions you think could strengthen the analysis or presentation.

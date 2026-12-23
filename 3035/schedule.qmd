@@ -33,9 +33,7 @@ tbl-colwidths: [20,20,60]
 
   - **Wednesday, January 13**
   - Intro to Environmental Health
-  - **Read:** Frumkin, Chapter 1
-    - Print: pp. 3-20
-    - PDF: pp. 45-61
+  - **Read:** Frumkin, Chapter 1 (Print: pp. 3-20 | PDF: pp. 45-61)
 
 - 
 
@@ -59,14 +57,12 @@ tbl-colwidths: [20,20,60]
 
   - **Wednesday, January 20**
   - Exposure Science
-  - **Read:** Frumkin, Chapter 8
-    - Print: pp. 181-196
-    - PDF: pp. 207-220
+  - **Read:** Frumkin, Chapter 8 (Print: pp. 181-196 | PDF: pp. 207-220)
 
 - 
 
   - **Recitation**
-  - 
+  - TBD
   - 
 :::
 
@@ -78,13 +74,9 @@ tbl-colwidths: [20,20,60]
   - **Monday, January 25**
 
   - Buildings & Health
-
-  - **Read:** Frumkin, Chapter 20
-
-    - Print: pp. 539-568
-    - PDF: pp. 542-569
-
-    **Read:** Choose [one article](in_the_news.qmd#sec-building-health)
+  - **Read:** 
+    - Frumkin, Chapter 20 (Print: pp. 539-568 | PDF: pp. 542-569)
+    - Choose [one article on building health](in_the_news.qmd#sec-building-health)
 
 - 
 
@@ -95,7 +87,7 @@ tbl-colwidths: [20,20,60]
 - 
 
   - **Recitation**
-  - 
+  - TBD
   - 
 :::
 
@@ -105,30 +97,20 @@ tbl-colwidths: [20,20,60]
 - 
 
   - **Monday, February 1**
-
   - Nature Contact
-
-  - **Read:** Frumkin, Chapter 25
-
-    - Print: pp. 693-712
-    - PDF: pp. 686-704
-
-    **Read:** Choose [one article]()
+  - **Read:** 
+    - Frumkin, Chapter 25 (Print: pp. 693-712 | PDF: pp. 686-704)
+    - Choose [one article on nature contact](in_the_news.qmd#sec-nature)
 
     **Begin** diary study entries (10 days)
 
 - 
 
   - **Wednesday, February 3**
-
   - Pesticides
-
-  - **Read:** Frumkin, Chapter 18
-
-    - Print: pp. 477-496
-    - PDF: pp. 483-501
-
-    **Read:** Choose [one article]()
+  - **Read:** 
+    - Frumkin, Chapter 18 (Print: pp. 477-496 | PDF: pp. 483-501)
+    - Choose [one article on pesticides](in_the_news.qmd#sec-pesticides)
 
 - 
 
@@ -144,21 +126,20 @@ tbl-colwidths: [20,20,60]
 
   - **Monday, February 8**
   - Risk Assessment
-  - **Read:** Frumkin, Chapter 27
-    - Print: pp. 747-764
-    - PDF: pp. 736-751
+  - **Read:** Frumkin, Chapter 27 (Print: pp. 747-764 | PDF: pp. 736-751)
 
 - 
 
   - **Wednesday, February 10**
   - Risk Assessment
-  - **End** diary study entries
+  - **Due:** Diary study entries
 
 - 
 
   - **Recitation**
-  - Diary Study Analysis
-  - **Read:** Radcliffe & Spencer, Chapter 6. "Analyzing Data from QDMs."
+  - TBD
+  -
+  
 :::
 
 ### Week 6
@@ -168,21 +149,22 @@ tbl-colwidths: [20,20,60]
 
   - **Monday, February 15**
   - Risk Communication
-  - **Read:** Frumkin, Chapter 28
-    - Print: pp. 769-786
-    - PDF: pp. 756-770
+  - **Read:** 
+    - Frumkin, Chapter 28 (Print: pp. 769-786 | PDF: pp. 756-770)
+    - Find and read one news article of your choice about an environmental health risk. Come prepared to discuss how the risk was communicated. 
 
 - 
 
   - **Wednesday, February 17**
   - Risk Communication
-  - 
+  - TBD
 
 - 
 
   - **Recitation**
-  - Diary Study Analysis
-  - Group analysis work time
+  - TBD
+  - **Due:** Diary study research question proposal
+  
 :::
 
 ## Part 2: Environmental Health Systems
@@ -194,25 +176,22 @@ tbl-colwidths: [20,20,60]
 
   - **Monday, February 22**
   - Ecology and Ecosystem Services
-  - **Read:** Frumkin, Chapter 2
-    - Print: pp. 27-49
-    - PDF: pp. 68-89
+  - **Read:** 
+    - Frumkin, Chapter 2 (Print: pp. 27-49 | PDF: pp. 68-89)
+    - Choose [one article on ecosystem services](in_the_news.qmd#sec-services)
 
 - 
 
   - **Wednesday, February 24**
   - Systems Thinking
-  - 
+  - TBD
 
 - 
 
   - **Recitation**
-
-  - Reading day
-
+  - Midsemester Reading Day
   - No recitations this week
-
-    **Due Sunday March 1 \@ 11:59 pm**: Diary study group synthesis
+  
 :::
 
 ### Week 8
@@ -222,14 +201,14 @@ tbl-colwidths: [20,20,60]
 
   - **Monday, March 1**
   - Air Pollution
-  - **Read:** Frumkin, Chapter 13
-    - Print: pp. 319-339
-    - PDF: pp. 332-350
+  - **Read:** 
+    - Frumkin, Chapter 13 (Print: pp. 319-339 | PDF: pp. 332-350)
+    - Choose [one article on air pollution](in_the_news.qmd#sec-air-pollution)
 
 - 
 
   - **Wednesday, March 3**
-  - 
+  - TBD
   - 
 
 - 
@@ -246,15 +225,15 @@ tbl-colwidths: [20,20,60]
 
   - **Monday, March 8**
   - Water and Health
-  - **Read:** Frumkin, Chapter 16
-    - Print: pp. 413-422
-    - PDF: pp. 421-449
+  - **Read:** 
+    - Frumkin, Chapter 16 (Print: pp. 413-422 | PDF: pp. 421-449)
+    - Choose [one article on water quality](in_the_news.qmd#sec-water-quality)
 
 - 
 
   - **Wednesday, March 10**
   - 
-  - 
+  - **Due:** Group policy brief topic proposal
 
 - 
 
@@ -294,9 +273,7 @@ tbl-colwidths: [20,20,60]
 
   - **Monday, March 22**
   - Environmental Health Policy
-  - **Read:** Frumkin, Chapter 26
-    - Print: pp. 725-740
-    - PDF: pp. 717-729
+  - **Read:** Frumkin, Chapter 26 (Print: pp. 725-740 | PDF: pp. 717-729)
 
 - 
 
@@ -307,8 +284,9 @@ tbl-colwidths: [20,20,60]
 - 
 
   - **Recitation**
-  - 
-  - **Due Sunday March 29 \@ 11:59 pm:** Group policy brief topic proposal
+  - TBD
+  - **Due:** Diary study draft code submission
+  
 :::
 
 ### Week 12
@@ -318,21 +296,21 @@ tbl-colwidths: [20,20,60]
 
   - **Monday, March 29**
   - Climate and Health
-  - **Read:** Frumkin, Chapter 12
-    - Print: pp. 275-304
-    - PDF: pp. 290-316
+  - **Read:** 
+    - Frumkin, Chapter 12 (Print: pp. 275-304 | PDF: pp. 290-316) 
+    - Choose [one article on climate and health](in_the_news.qmd#sec-climate-health)
 
 - 
 
   - **Wednesday, March 31**
   - Student Presentations - Systems Analysis
-  - 
+  - **Due:** Policy brief Intro & Overview draft
 
 - 
 
   - **Recitation**
+  - TBD
   - 
-  - **Due Sunday April 5 \@ 11:59 pm:** Policy brief Intro & Overview draft
 :::
 
 ### Week 13
@@ -342,21 +320,23 @@ tbl-colwidths: [20,20,60]
 
   - **Monday, April 5**
   - Energy Policy
-  - **Read:** Frumkin, Chapter 14
-    - Print: pp. 345-365
-    - PDF: pp. 355-373
+  - **Read:** 
+    - Frumkin, Chapter 14 (Print: pp. 345-365 | PDF: pp. 355-373)
+    - Choose [one article on energy policy](in_the_news.qmd#sec-energy)
 
 - 
 
   - **Wednesday, April 7**
   - Student Presentations - Systems Analysis
-  - 
+  - **Due:** Policy brief Analysis and Recommendations draft
+
 
 - 
 
   - **Recitation**
+  - TBD
   - 
-  - **Due Sunday April 12 \@ 11:59 pm:** Policy brief Analysis and Recommendations draft
+  
 :::
 
 ### Week 14
@@ -368,24 +348,23 @@ tbl-colwidths: [20,20,60]
 
   - Urban Planning
 
-  - **Read:** Frumkin, Chapter 15
-
-    - Print: pp. 377-400
-    - PDF: pp. 388-409
+  - **Read:** 
+    - Frumkin, Chapter 15 (Print: pp. 377-400 | PDF: pp. 388-409)
+    - Choose [one article on urban planning](in_the_news.qmd#sec-urban-planning)
 
     [In-class activity](https://o365coloradoedu-my.sharepoint.com/:x:/g/personal/rimu9311_colorado_edu/IQC0kr7CHdDsRZjITENna26zAXum7NV93tXcCnKIwsGzbso)
+
 
 - 
 
   - **Wednesday, April 14**
   - Student Presentations - Systems Analysis
   - 
-
 - 
 
   - **Recitation**
-  - 
-  - 
+  - TBD
+  - **Due:** Diary study final analysis and reflection
 :::
 
 ### Week 15
@@ -397,10 +376,9 @@ tbl-colwidths: [20,20,60]
 
   - Environmental Justice part I
 
-  - **Read:** Frumkin, Chapter 11
-
-    - Print: pp. 251-266
-    - PDF: pp. 267-282
+  - **Read:** 
+    - Frumkin, Chapter 11 (Print: pp. 251-266 | PDF: pp. 267-282)
+    - Choose [one article on environmental justice](in_the_news.qmd#sec-ej)
 
     [In-class activity](https://o365coloradoedu-my.sharepoint.com/:p:/g/personal/rimu9311_colorado_edu/IQAwUQxRvVXTQZ0YAITlODRXAUCyoihhhSk8u0Fys5A4Rko): Working with EJSCREEN
 
@@ -408,13 +386,13 @@ tbl-colwidths: [20,20,60]
 
   - **Wednesday, April 21**
   - Student Presentations - Systems Analysis
-  - 
+  - **Due:** Final policy brief
 
 - 
 
   - **Recitation**
+  - Final Exam Practice/Study Session
   - 
-  - **Due Sunday April 26 \@ 11:59 pm:** Final policy brief
 :::
 
 ### Week 16
@@ -423,10 +401,7 @@ tbl-colwidths: [20,20,60]
 - 
 
   - **Wednesday April 28**
-
     4:30 p.m. - 7:00 p.m.
-
   - Final Exam Period
-
   - **Due:** Group policy analysis poster presentation
 :::

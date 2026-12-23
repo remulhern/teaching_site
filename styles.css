@@ -16,3 +16,13 @@ table {
 table tbody tr:hover > * {
   background-color: rgba(128, 128, 128, 0.12) !important;
 }
+
+/* Remove space below a paragraph only when followed by a bullet list */
+p:has(+ ul) {
+  margin-bottom: 0;
+}
+
+/* Remove any top margin on the list itself */
+p + ul {
+  margin-top: 0;
+}

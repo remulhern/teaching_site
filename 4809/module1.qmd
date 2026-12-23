@@ -6,7 +6,7 @@ title: "Module 1"
 Read the complete project description first here: [Assignment Overview](./wsp-overview.qmd)
 :::
 
-## 🤝 Assemble the Team
+## Assemble the Team
 
 The first step of developing the Water Safety Plan is to assemble your team. Although you will ultimately carry out the whole Water Safety Plan on your own for the purposes of this class, think through who you would recruit to be on the team if you were developing this plan in real life. Research the key people who have a say in the provision, financing, regulation, operation, treatment, and use of the water supply. This could include the mayor, the director of the water treatment plant, county or state health officials, local water treatment operators, and others. Below are some pointers for going through this process. For additional guidance, refer to the WHO Water Safety Plan Manual, pages 21 through 28.
 
@@ -19,9 +19,7 @@ The first step of developing the Water Safety Plan is to assemble your team. Alt
 - **Justify each member on the team.** Include a few sentences or a short paragraph about each person included in the team, why they are included, and what their role would be in developing the plan.
 
 ## Submission Requirements
-- Format your Module 1 draft as a Technical Memo using the template:
-  - Microsoft Word versionDownload Microsoft Word version
-  - Google Docs versionLinks to an external site. (Go to File / Make a copy)
+- Format your Module 1 as a professional memo. 
 - Specify your "client" as the water supplier in your hometown that you are developing the Water Safety Plan for and include yourself as the WSP team lead. 
 - Develop a table like the one shown in the Module 1 Template of the WHO's Water Safety Planning "Toolbox" provided in Capstone Project Resources.
 - Submit your draft as a PDF on Canvas.
